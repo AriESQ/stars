@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T11:47:46.887151+00:00",
+  "last_updated": "2026-11-28T23:16:02.739465+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259069,7 +259069,9 @@
       }
     },
     "sapozhkov/ascii-lab-public": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 1467901572,
         "name": "ascii-lab-public",
@@ -259089,7 +259091,9 @@
       "last_updated": "2026-11-28T11:47:45.874937+00:00"
     },
     "Octonove/octorig-studio": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 1459290266,
         "name": "octorig-studio",
@@ -259109,7 +259113,9 @@
       "last_updated": "2026-11-28T11:47:46.213184+00:00"
     },
     "nv-tlabs/kimodo": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 1183645536,
         "name": "kimodo",
@@ -259129,7 +259135,10 @@
       "last_updated": "2026-11-28T11:47:46.538502+00:00"
     },
     "bartinstruments/open-source": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1220897076,
         "name": "open-source",
