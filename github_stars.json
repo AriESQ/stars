@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:16:02.739465+00:00",
+  "last_updated": "2026-11-28T23:16:42.670717+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259088,7 +259088,15 @@
         "pushed_at": "2026-11-26T23:02:17Z",
         "starred_at": "2026-11-28T04:40:16Z"
       },
-      "last_updated": "2026-11-28T11:47:45.874937+00:00"
+      "last_updated": "2026-11-28T11:47:45.874937+00:00",
+      "readme": {
+        "path": "readmes/sapozhkov+ascii-lab-public+README.md",
+        "etag": "W/\"d1604e44b85b76848155bf86235f3a4baf5164d3\"",
+        "sha": "d1604e44b85b76848155bf86235f3a4baf5164d3",
+        "size": 1492,
+        "fetched_at": "2026-11-28T23:16:42.668448+00:00",
+        "status": "ok"
+      }
     },
     "Octonove/octorig-studio": {
       "lists": [
@@ -259110,7 +259118,15 @@
         "pushed_at": "2026-11-15T22:31:50Z",
         "starred_at": "2026-11-27T16:52:20Z"
       },
-      "last_updated": "2026-11-28T11:47:46.213184+00:00"
+      "last_updated": "2026-11-28T11:47:46.213184+00:00",
+      "readme": {
+        "path": "readmes/Octonove+octorig-studio+README.md",
+        "etag": "W/\"6e502a0e2ebf03514779945798475ad99d0ee38d\"",
+        "sha": "6e502a0e2ebf03514779945798475ad99d0ee38d",
+        "size": 5363,
+        "fetched_at": "2026-11-28T23:16:41.907698+00:00",
+        "status": "ok"
+      }
     },
     "nv-tlabs/kimodo": {
       "lists": [
@@ -259132,7 +259148,15 @@
         "pushed_at": "2026-10-15T20:42:34Z",
         "starred_at": "2026-11-27T16:24:04Z"
       },
-      "last_updated": "2026-11-28T11:47:46.538502+00:00"
+      "last_updated": "2026-11-28T11:47:46.538502+00:00",
+      "readme": {
+        "path": "readmes/nv-tlabs+kimodo+README.md",
+        "etag": "W/\"4bf3cfae41f66ae131626282aaea018be40cab83\"",
+        "sha": "4bf3cfae41f66ae131626282aaea018be40cab83",
+        "size": 21544,
+        "fetched_at": "2026-11-28T23:16:42.429369+00:00",
+        "status": "ok"
+      }
     },
     "bartinstruments/open-source": {
       "lists": [
@@ -259155,7 +259179,11 @@
         "pushed_at": "2026-11-26T14:26:43Z",
         "starred_at": "2026-11-27T15:40:44Z"
       },
-      "last_updated": "2026-11-28T11:47:46.887032+00:00"
+      "last_updated": "2026-11-28T11:47:46.887032+00:00",
+      "readme": {
+        "fetched_at": "2026-11-28T23:16:42.150430+00:00",
+        "status": "missing"
+      }
     }
   },
   "last_processed_index": 0,
