@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T12:08:54.003867+00:00",
+  "last_updated": "2026-11-29T12:09:43.413884+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259206,7 +259206,15 @@
         "pushed_at": "2026-10-23T08:22:33Z",
         "starred_at": "2026-11-29T00:29:32Z"
       },
-      "last_updated": "2026-11-29T11:59:34.259025+00:00"
+      "last_updated": "2026-11-29T11:59:34.259025+00:00",
+      "readme": {
+        "path": "readmes/oosic8+avidemux-macos-build+README.md",
+        "etag": "W/\"19b78a4c2e1fb389f675325ccd9452a2e5267fbd\"",
+        "sha": "19b78a4c2e1fb389f675325ccd9452a2e5267fbd",
+        "size": 2133,
+        "fetched_at": "2026-11-29T12:09:43.150420+00:00",
+        "status": "ok"
+      }
     },
     "delthas/vegas-datamosh": {
       "lists": [
@@ -259228,7 +259236,15 @@
         "pushed_at": "2020-10-11T14:35:13Z",
         "starred_at": "2026-11-29T00:26:55Z"
       },
-      "last_updated": "2026-11-29T11:59:34.542117+00:00"
+      "last_updated": "2026-11-29T11:59:34.542117+00:00",
+      "readme": {
+        "path": "readmes/delthas+vegas-datamosh+README.md",
+        "etag": "W/\"e8d7ddc91ac036efda500c79fb7e657720267a28\"",
+        "sha": "e8d7ddc91ac036efda500c79fb7e657720267a28",
+        "size": 6146,
+        "fetched_at": "2026-11-29T12:09:42.580126+00:00",
+        "status": "ok"
+      }
     },
     "alesha-pro/llm.asm": {
       "lists": [
@@ -259250,7 +259266,15 @@
         "pushed_at": "2026-11-29T10:46:13Z",
         "starred_at": "2026-11-28T21:19:37Z"
       },
-      "last_updated": "2026-11-29T11:59:34.818700+00:00"
+      "last_updated": "2026-11-29T11:59:34.818700+00:00",
+      "readme": {
+        "path": "readmes/alesha-pro+llm.asm+README.md",
+        "etag": "W/\"9f3b294b23a164389ea2a8816fb3d43f0f3aa3a1\"",
+        "sha": "9f3b294b23a164389ea2a8816fb3d43f0f3aa3a1",
+        "size": 10711,
+        "fetched_at": "2026-11-29T12:09:42.286658+00:00",
+        "status": "ok"
+      }
     },
     "dylanroscover/Foresight": {
       "lists": [
@@ -259272,7 +259296,15 @@
         "pushed_at": "2023-07-20T23:02:14Z",
         "starred_at": "2026-10-18T03:26:53Z"
       },
-      "last_updated": "2026-11-29T11:59:35.304390+00:00"
+      "last_updated": "2026-11-29T11:59:35.304390+00:00",
+      "readme": {
+        "path": "readmes/dylanroscover+Foresight+README.md",
+        "etag": "W/\"bfcabe21a40da8c9c6ddaba53870762e3cbc4aba\"",
+        "sha": "bfcabe21a40da8c9c6ddaba53870762e3cbc4aba",
+        "size": 10925,
+        "fetched_at": "2026-11-29T12:09:42.821321+00:00",
+        "status": "ok"
+      }
     },
     "paperos-labs/sclient": {
       "lists": [
@@ -259298,7 +259330,15 @@
         "pushed_at": "2026-11-28T20:21:59Z",
         "starred_at": "2022-09-09T01:08:03Z"
       },
-      "last_updated": "2026-11-29T11:59:35.788470+00:00"
+      "last_updated": "2026-11-29T11:59:35.788470+00:00",
+      "readme": {
+        "path": "readmes/paperos-labs+sclient+README.md",
+        "etag": "W/\"f6d30103f698059ffb859854a0e636293cdbb5a7\"",
+        "sha": "f6d30103f698059ffb859854a0e636293cdbb5a7",
+        "size": 6806,
+        "fetched_at": "2026-11-29T12:09:43.410426+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
