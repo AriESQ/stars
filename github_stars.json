@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:16:42.670717+00:00",
+  "last_updated": "2026-11-29T11:59:35.788518+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259184,6 +259184,106 @@
         "fetched_at": "2026-11-28T23:16:42.150430+00:00",
         "status": "missing"
       }
+    },
+    "oosic8/avidemux-macos-build": {
+      "lists": [],
+      "metadata": {
+        "id": 1380847966,
+        "name": "avidemux-macos-build",
+        "full_name": "oosic8/avidemux-macos-build",
+        "description": "Build Avidemux from source on macOS Apple Silicon and generate a DMG installer.",
+        "url": "https://github.com/oosic8/avidemux-macos-build",
+        "homepage": "",
+        "language": "Shell",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-09-22T03:56:27Z",
+        "updated_at": "2026-11-29T00:29:33Z",
+        "pushed_at": "2026-10-23T08:22:33Z",
+        "starred_at": "2026-11-29T00:29:32Z"
+      },
+      "last_updated": "2026-11-29T11:59:34.259025+00:00"
+    },
+    "delthas/vegas-datamosh": {
+      "lists": [],
+      "metadata": {
+        "id": 127597989,
+        "name": "vegas-datamosh",
+        "full_name": "delthas/vegas-datamosh",
+        "description": "A Sony/MAGIX Vegas Pro datamoshing script, using FFmpeg and Avidemux",
+        "url": "https://github.com/delthas/vegas-datamosh",
+        "homepage": null,
+        "language": "C#",
+        "stars": 91,
+        "forks": 6,
+        "open_issues": 9,
+        "created_at": "2018-04-01T04:47:41Z",
+        "updated_at": "2026-11-29T00:26:55Z",
+        "pushed_at": "2020-10-11T14:35:13Z",
+        "starred_at": "2026-11-29T00:26:55Z"
+      },
+      "last_updated": "2026-11-29T11:59:34.542117+00:00"
+    },
+    "alesha-pro/llm.asm": {
+      "lists": [],
+      "metadata": {
+        "id": 1471422729,
+        "name": "llm.asm",
+        "full_name": "alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "homepage": null,
+        "language": "Assembly",
+        "stars": 3366,
+        "forks": 520,
+        "open_issues": 36,
+        "created_at": "2026-11-25T07:28:51Z",
+        "updated_at": "2026-11-29T11:59:17Z",
+        "pushed_at": "2026-11-29T10:46:13Z",
+        "starred_at": "2026-11-28T21:19:37Z"
+      },
+      "last_updated": "2026-11-29T11:59:34.818700+00:00"
+    },
+    "dylanroscover/Foresight": {
+      "lists": [],
+      "metadata": {
+        "id": 256874444,
+        "name": "Foresight",
+        "full_name": "dylanroscover/Foresight",
+        "description": "Modular sound visualization toolkit for TouchDesigner",
+        "url": "https://github.com/dylanroscover/Foresight",
+        "homepage": "",
+        "language": null,
+        "stars": 23,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2020-04-18T23:34:24Z",
+        "updated_at": "2026-11-28T21:52:37Z",
+        "pushed_at": "2023-07-20T23:02:14Z",
+        "starred_at": "2026-10-18T03:26:53Z"
+      },
+      "last_updated": "2026-11-29T11:59:35.304390+00:00"
+    },
+    "paperos-labs/sclient": {
+      "lists": [],
+      "metadata": {
+        "id": 306156862,
+        "name": "sclient",
+        "full_name": "paperos-labs/sclient",
+        "description": "Secure Client for exposing TLS (aka SSL) secured services as plain-text connections locally. Also ideal for multiplexing a single port with multiple protocols using SNI.",
+        "url": "https://github.com/paperos-labs/sclient",
+        "homepage": "https://webinstall.dev/sclient",
+        "language": "Go",
+        "stars": 20,
+        "forks": 3,
+        "open_issues": 1,
+        "created_at": "2020-10-21T21:55:27Z",
+        "updated_at": "2026-11-28T20:34:56Z",
+        "pushed_at": "2026-11-28T20:21:59Z",
+        "starred_at": "2022-09-09T01:08:03Z"
+      },
+      "last_updated": "2026-11-29T11:59:35.788470+00:00"
     }
   },
   "last_processed_index": 0,
@@ -259193,5 +259293,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"1aefb44b87cab00927c76a7ef933ef2545888db2cf1161053a64ea9e0b26cff0\""
+  "profile_etag": "W/\"5d349aa2bce11ea6b5ac9ac7f28c8378e0416587b0494cfb1b7ab35c7e3b5b7b\""
 }
