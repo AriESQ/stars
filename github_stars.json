@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:59:35.788518+00:00",
+  "last_updated": "2026-11-29T12:08:54.003867+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259186,7 +259186,10 @@
       }
     },
     "oosic8/avidemux-macos-build": {
-      "lists": [],
+      "lists": [
+        "Apple and M1 virtualization",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1380847966,
         "name": "avidemux-macos-build",
@@ -259206,7 +259209,9 @@
       "last_updated": "2026-11-29T11:59:34.259025+00:00"
     },
     "delthas/vegas-datamosh": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 127597989,
         "name": "vegas-datamosh",
@@ -259226,7 +259231,9 @@
       "last_updated": "2026-11-29T11:59:34.542117+00:00"
     },
     "alesha-pro/llm.asm": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1471422729,
         "name": "llm.asm",
@@ -259246,7 +259253,9 @@
       "last_updated": "2026-11-29T11:59:34.818700+00:00"
     },
     "dylanroscover/Foresight": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 256874444,
         "name": "Foresight",
@@ -259266,7 +259275,13 @@
       "last_updated": "2026-11-29T11:59:35.304390+00:00"
     },
     "paperos-labs/sclient": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "GoLang",
+        "Linux CLI Tools",
+        "Networking",
+        "PKI"
+      ],
       "metadata": {
         "id": 306156862,
         "name": "sclient",
