@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T21:18:41.017757+00:00",
+  "last_updated": "2026-12-01T21:19:06.489001+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259364,7 +259364,15 @@
         "pushed_at": "2026-11-30T11:16:37Z",
         "starred_at": "2026-12-01T03:40:36Z"
       },
-      "last_updated": "2026-12-01T21:07:16.087892+00:00"
+      "last_updated": "2026-12-01T21:07:16.087892+00:00",
+      "readme": {
+        "path": "readmes/usbarmory+tamago+README.md",
+        "etag": "W/\"bc9670ec8e8c165d6c24eb80c2086004b66e467f\"",
+        "sha": "bc9670ec8e8c165d6c24eb80c2086004b66e467f",
+        "size": 21341,
+        "fetched_at": "2026-12-01T21:19:06.487867+00:00",
+        "status": "ok"
+      }
     },
     "maam00/fujikit": {
       "lists": [
@@ -259387,7 +259395,15 @@
         "pushed_at": "2026-12-01T15:22:35Z",
         "starred_at": "2026-11-30T22:42:30Z"
       },
-      "last_updated": "2026-12-01T21:07:16.460887+00:00"
+      "last_updated": "2026-12-01T21:07:16.460887+00:00",
+      "readme": {
+        "path": "readmes/maam00+fujikit+README.md",
+        "etag": "W/\"4598776158bad08d42cd3788a7a041daed93e5d5\"",
+        "sha": "4598776158bad08d42cd3788a7a041daed93e5d5",
+        "size": 10578,
+        "fetched_at": "2026-12-01T21:19:05.922262+00:00",
+        "status": "ok"
+      }
     },
     "QuixiAI/nvdriver": {
       "lists": [
@@ -259409,7 +259425,15 @@
         "pushed_at": "2026-12-01T20:52:19Z",
         "starred_at": "2026-11-30T21:17:24Z"
       },
-      "last_updated": "2026-12-01T21:07:16.815532+00:00"
+      "last_updated": "2026-12-01T21:07:16.815532+00:00",
+      "readme": {
+        "path": "readmes/QuixiAI+nvdriver+README.md",
+        "etag": "W/\"bd5f400c5c7691558a8669afaf68353c74d23091\"",
+        "sha": "bd5f400c5c7691558a8669afaf68353c74d23091",
+        "size": 20839,
+        "fetched_at": "2026-12-01T21:19:03.249386+00:00",
+        "status": "ok"
+      }
     },
     "dwisiswant0/git-coworktree": {
       "lists": [
@@ -259432,7 +259456,15 @@
         "pushed_at": "2026-12-01T16:39:54Z",
         "starred_at": "2026-11-30T20:29:32Z"
       },
-      "last_updated": "2026-12-01T21:07:17.203332+00:00"
+      "last_updated": "2026-12-01T21:07:17.203332+00:00",
+      "readme": {
+        "path": "readmes/dwisiswant0+git-coworktree+README.md",
+        "etag": "W/\"ae591d5bf556653cdb248cf4c469396ef8a2ac91\"",
+        "sha": "ae591d5bf556653cdb248cf4c469396ef8a2ac91",
+        "size": 18602,
+        "fetched_at": "2026-12-01T21:19:05.429239+00:00",
+        "status": "ok"
+      }
     },
     "Shrey113/Adb-Device-Manager-2": {
       "lists": [
@@ -259454,7 +259486,15 @@
         "pushed_at": "2026-08-28T14:24:35Z",
         "starred_at": "2026-11-30T15:00:57Z"
       },
-      "last_updated": "2026-12-01T21:07:17.504990+00:00"
+      "last_updated": "2026-12-01T21:07:17.504990+00:00",
+      "readme": {
+        "path": "readmes/Shrey113+Adb-Device-Manager-2+README.md",
+        "etag": "W/\"2dcc5d8ff5a6137fcc15035e9de13f1f6694e90d\"",
+        "sha": "2dcc5d8ff5a6137fcc15035e9de13f1f6694e90d",
+        "size": 13069,
+        "fetched_at": "2026-12-01T21:19:03.957824+00:00",
+        "status": "ok"
+      }
     },
     "Shrey113/App-Scrcpy": {
       "lists": [
@@ -259476,7 +259516,15 @@
         "pushed_at": "2026-07-06T20:25:18Z",
         "starred_at": "2026-11-30T15:00:51Z"
       },
-      "last_updated": "2026-12-01T21:07:17.845825+00:00"
+      "last_updated": "2026-12-01T21:07:17.845825+00:00",
+      "readme": {
+        "path": "readmes/Shrey113+App-Scrcpy+README.md",
+        "etag": "W/\"d8e67eab89a9ae77506122975e53ccf4357fcf3a\"",
+        "sha": "d8e67eab89a9ae77506122975e53ccf4357fcf3a",
+        "size": 3425,
+        "fetched_at": "2026-12-01T21:19:04.972119+00:00",
+        "status": "ok"
+      }
     },
     "Shrey113/Android-Dex": {
       "lists": [
@@ -259498,7 +259546,15 @@
         "pushed_at": "2026-11-07T05:41:30Z",
         "starred_at": "2026-11-30T14:59:57Z"
       },
-      "last_updated": "2026-12-01T21:07:18.161331+00:00"
+      "last_updated": "2026-12-01T21:07:18.161331+00:00",
+      "readme": {
+        "path": "readmes/Shrey113+Android-Dex+README.md",
+        "etag": "W/\"3c49dc94172bc73b9f16719e5f5a478259fe55e9\"",
+        "sha": "3c49dc94172bc73b9f16719e5f5a478259fe55e9",
+        "size": 8371,
+        "fetched_at": "2026-12-01T21:19:04.425197+00:00",
+        "status": "ok"
+      }
     },
     "GoogleChrome/modern-web-guidance-src": {
       "lists": [
@@ -259521,7 +259577,15 @@
         "pushed_at": "2026-12-01T21:02:11Z",
         "starred_at": "2026-11-30T14:31:36Z"
       },
-      "last_updated": "2026-12-01T21:07:18.543236+00:00"
+      "last_updated": "2026-12-01T21:07:18.543236+00:00",
+      "readme": {
+        "path": "readmes/GoogleChrome+modern-web-guidance-src+README.md",
+        "etag": "W/\"fac15b2eac82db81b0d29c374e8040ea9eafea40\"",
+        "sha": "fac15b2eac82db81b0d29c374e8040ea9eafea40",
+        "size": 114790,
+        "fetched_at": "2026-12-01T21:19:01.297589+00:00",
+        "status": "ok"
+      }
     },
     "Nextron-Labs/sysmon-config": {
       "lists": [
@@ -259543,7 +259607,15 @@
         "pushed_at": "2026-01-21T16:29:13Z",
         "starred_at": "2026-02-05T21:35:38Z"
       },
-      "last_updated": "2026-12-01T21:07:19.102783+00:00"
+      "last_updated": "2026-12-01T21:07:19.102783+00:00",
+      "readme": {
+        "path": "readmes/Nextron-Labs+sysmon-config+README.md",
+        "etag": "W/\"6e3cde642ca7e874e0384b5810d4c86c55d871db\"",
+        "sha": "6e3cde642ca7e874e0384b5810d4c86c55d871db",
+        "size": 4998,
+        "fetched_at": "2026-12-01T21:19:02.607705+00:00",
+        "status": "ok"
+      }
     },
     "Nextron-Labs/CyberChef": {
       "lists": [
@@ -259566,7 +259638,15 @@
         "pushed_at": "2026-11-27T12:36:04Z",
         "starred_at": "2023-01-03T05:09:07Z"
       },
-      "last_updated": "2026-12-01T21:07:19.725657+00:00"
+      "last_updated": "2026-12-01T21:07:19.725657+00:00",
+      "readme": {
+        "path": "readmes/Nextron-Labs+CyberChef+README.md",
+        "etag": "W/\"07257edeed1d1b601480d9c009b9f77c24c37fac\"",
+        "sha": "07257edeed1d1b601480d9c009b9f77c24c37fac",
+        "size": 12051,
+        "fetched_at": "2026-12-01T21:19:02.080172+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
