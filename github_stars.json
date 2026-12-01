@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T21:07:19.725679+00:00",
+  "last_updated": "2026-12-01T21:18:41.017757+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -13621,7 +13621,8 @@
     "astral-sh/ty": {
       "lists": [
         "Python",
-        "Rust"
+        "Rust",
+        "CI/CD"
       ],
       "metadata": {
         "id": 976731654,
@@ -257153,7 +257154,9 @@
     },
     "toyxyz/toyxyz_RGBMocap": {
       "lists": [
-        "Python"
+        "Python",
+        "Machine Learning",
+        "Music and Video"
       ],
       "metadata": {
         "id": 1434992606,
@@ -259341,7 +259344,10 @@
       }
     },
     "usbarmory/tamago": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "GoLang"
+      ],
       "metadata": {
         "id": 217266280,
         "name": "tamago",
@@ -259361,7 +259367,10 @@
       "last_updated": "2026-12-01T21:07:16.087892+00:00"
     },
     "maam00/fujikit": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1478027391,
         "name": "fujikit",
@@ -259381,7 +259390,9 @@
       "last_updated": "2026-12-01T21:07:16.460887+00:00"
     },
     "QuixiAI/nvdriver": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1474889702,
         "name": "nvdriver",
@@ -259401,7 +259412,10 @@
       "last_updated": "2026-12-01T21:07:16.815532+00:00"
     },
     "dwisiswant0/git-coworktree": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "GoLang"
+      ],
       "metadata": {
         "id": 1474638538,
         "name": "git-coworktree",
@@ -259421,7 +259435,9 @@
       "last_updated": "2026-12-01T21:07:17.203332+00:00"
     },
     "Shrey113/Adb-Device-Manager-2": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1093596767,
         "name": "Adb-Device-Manager-2",
@@ -259441,7 +259457,9 @@
       "last_updated": "2026-12-01T21:07:17.504990+00:00"
     },
     "Shrey113/App-Scrcpy": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1161002205,
         "name": "App-Scrcpy",
@@ -259461,7 +259479,9 @@
       "last_updated": "2026-12-01T21:07:17.845825+00:00"
     },
     "Shrey113/Android-Dex": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1148143229,
         "name": "Android-Dex",
@@ -259481,7 +259501,10 @@
       "last_updated": "2026-12-01T21:07:18.161331+00:00"
     },
     "GoogleChrome/modern-web-guidance-src": {
-      "lists": [],
+      "lists": [
+        "JavaScript",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1143633223,
         "name": "modern-web-guidance-src",
@@ -259501,7 +259524,9 @@
       "last_updated": "2026-12-01T21:07:18.543236+00:00"
     },
     "Nextron-Labs/sysmon-config": {
-      "lists": [],
+      "lists": [
+        "Windows"
+      ],
       "metadata": {
         "id": 389019034,
         "name": "sysmon-config",
@@ -259521,7 +259546,10 @@
       "last_updated": "2026-12-01T21:07:19.102783+00:00"
     },
     "Nextron-Labs/CyberChef": {
-      "lists": [],
+      "lists": [
+        "Infosec",
+        "JavaScript"
+      ],
       "metadata": {
         "id": 521921682,
         "name": "CyberChef",
