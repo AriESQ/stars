@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T13:55:10.358570+00:00",
+  "last_updated": "2026-12-01T21:07:19.725679+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259339,6 +259339,206 @@
         "fetched_at": "2026-11-29T12:09:43.410426+00:00",
         "status": "ok"
       }
+    },
+    "usbarmory/tamago": {
+      "lists": [],
+      "metadata": {
+        "id": 217266280,
+        "name": "tamago",
+        "full_name": "usbarmory/tamago",
+        "description": "TamaGo - bare metal Go",
+        "url": "https://github.com/usbarmory/tamago",
+        "homepage": "",
+        "language": "Go",
+        "stars": 2144,
+        "forks": 94,
+        "open_issues": 3,
+        "created_at": "2019-10-24T09:51:55Z",
+        "updated_at": "2026-12-01T12:23:03Z",
+        "pushed_at": "2026-11-30T11:16:37Z",
+        "starred_at": "2026-12-01T03:40:36Z"
+      },
+      "last_updated": "2026-12-01T21:07:16.087892+00:00"
+    },
+    "maam00/fujikit": {
+      "lists": [],
+      "metadata": {
+        "id": 1478027391,
+        "name": "fujikit",
+        "full_name": "maam00/fujikit",
+        "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+        "url": "https://github.com/maam00/fujikit",
+        "homepage": null,
+        "language": "Swift",
+        "stars": 207,
+        "forks": 4,
+        "open_issues": 0,
+        "created_at": "2026-11-30T15:11:45Z",
+        "updated_at": "2026-12-01T20:54:37Z",
+        "pushed_at": "2026-12-01T15:22:35Z",
+        "starred_at": "2026-11-30T22:42:30Z"
+      },
+      "last_updated": "2026-12-01T21:07:16.460887+00:00"
+    },
+    "QuixiAI/nvdriver": {
+      "lists": [],
+      "metadata": {
+        "id": 1474889702,
+        "name": "nvdriver",
+        "full_name": "QuixiAI/nvdriver",
+        "description": null,
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 3777,
+        "forks": 440,
+        "open_issues": 49,
+        "created_at": "2026-11-27T20:42:34Z",
+        "updated_at": "2026-12-01T21:07:11Z",
+        "pushed_at": "2026-12-01T20:52:19Z",
+        "starred_at": "2026-11-30T21:17:24Z"
+      },
+      "last_updated": "2026-12-01T21:07:16.815532+00:00"
+    },
+    "dwisiswant0/git-coworktree": {
+      "lists": [],
+      "metadata": {
+        "id": 1474638538,
+        "name": "git-coworktree",
+        "full_name": "dwisiswant0/git-coworktree",
+        "description": "git worktree, but copy-on-write on APFS, btrfs and XFS.",
+        "url": "https://github.com/dwisiswant0/git-coworktree",
+        "homepage": "",
+        "language": "Go",
+        "stars": 124,
+        "forks": 2,
+        "open_issues": 5,
+        "created_at": "2026-11-27T16:04:47Z",
+        "updated_at": "2026-12-01T19:08:30Z",
+        "pushed_at": "2026-12-01T16:39:54Z",
+        "starred_at": "2026-11-30T20:29:32Z"
+      },
+      "last_updated": "2026-12-01T21:07:17.203332+00:00"
+    },
+    "Shrey113/Adb-Device-Manager-2": {
+      "lists": [],
+      "metadata": {
+        "id": 1093596767,
+        "name": "Adb-Device-Manager-2",
+        "full_name": "Shrey113/Adb-Device-Manager-2",
+        "description": "Dual-control Android management for Windows \u2014 ADB Mode (scrcpy GUI mirroring & control) and App Mode (calls, media, notifications, Audio Cast).",
+        "url": "https://github.com/Shrey113/Adb-Device-Manager-2",
+        "homepage": "https://shrey113.github.io/Adb-Device-Manager-2/",
+        "language": "HTML",
+        "stars": 673,
+        "forks": 35,
+        "open_issues": 3,
+        "created_at": "2025-11-10T15:29:00Z",
+        "updated_at": "2026-11-30T15:00:57Z",
+        "pushed_at": "2026-08-28T14:24:35Z",
+        "starred_at": "2026-11-30T15:00:57Z"
+      },
+      "last_updated": "2026-12-01T21:07:17.504990+00:00"
+    },
+    "Shrey113/App-Scrcpy": {
+      "lists": [],
+      "metadata": {
+        "id": 1161002205,
+        "name": "App-Scrcpy",
+        "full_name": "Shrey113/App-Scrcpy",
+        "description": "A scrcpy-inspired Android screen, audio, and control streaming client for Windows \u2014 built without ADB, using pure WebSocket communication.",
+        "url": "https://github.com/Shrey113/App-Scrcpy",
+        "homepage": "https://shrey113.github.io/App-Scrcpy/",
+        "language": "HTML",
+        "stars": 147,
+        "forks": 14,
+        "open_issues": 2,
+        "created_at": "2026-02-18T16:12:38Z",
+        "updated_at": "2026-11-30T15:00:51Z",
+        "pushed_at": "2026-07-06T20:25:18Z",
+        "starred_at": "2026-11-30T15:00:51Z"
+      },
+      "last_updated": "2026-12-01T21:07:17.845825+00:00"
+    },
+    "Shrey113/Android-Dex": {
+      "lists": [],
+      "metadata": {
+        "id": 1148143229,
+        "name": "Android-Dex",
+        "full_name": "Shrey113/Android-Dex",
+        "description": "Universal Samsung DeX alternative for all Android devices. Run Android apps on Windows, Linux & macOS with resizable windows, advanced FPS gaming controls, and high-performance wireless ADB mirroring.",
+        "url": "https://github.com/Shrey113/Android-Dex",
+        "homepage": "https://shrey113.github.io/Android-Dex/",
+        "language": "HTML",
+        "stars": 4051,
+        "forks": 287,
+        "open_issues": 17,
+        "created_at": "2026-02-02T16:19:03Z",
+        "updated_at": "2026-12-01T14:31:19Z",
+        "pushed_at": "2026-11-07T05:41:30Z",
+        "starred_at": "2026-11-30T14:59:57Z"
+      },
+      "last_updated": "2026-12-01T21:07:18.161331+00:00"
+    },
+    "GoogleChrome/modern-web-guidance-src": {
+      "lists": [],
+      "metadata": {
+        "id": 1143633223,
+        "name": "modern-web-guidance-src",
+        "full_name": "GoogleChrome/modern-web-guidance-src",
+        "description": "Keep your coding agent up to date with the latest web best practices",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+        "homepage": "https://goo.gle/modern-web-guidance",
+        "language": "TypeScript",
+        "stars": 12224,
+        "forks": 799,
+        "open_issues": 385,
+        "created_at": "2026-01-27T20:22:24Z",
+        "updated_at": "2026-12-01T20:58:05Z",
+        "pushed_at": "2026-12-01T21:02:11Z",
+        "starred_at": "2026-11-30T14:31:36Z"
+      },
+      "last_updated": "2026-12-01T21:07:18.543236+00:00"
+    },
+    "Nextron-Labs/sysmon-config": {
+      "lists": [],
+      "metadata": {
+        "id": 389019034,
+        "name": "sysmon-config",
+        "full_name": "Nextron-Labs/sysmon-config",
+        "description": "Sysmon configuration file template with default high-quality event tracing",
+        "url": "https://github.com/Nextron-Labs/sysmon-config",
+        "homepage": "",
+        "language": null,
+        "stars": 626,
+        "forks": 79,
+        "open_issues": 3,
+        "created_at": "2021-07-24T06:19:41Z",
+        "updated_at": "2026-12-01T15:32:02Z",
+        "pushed_at": "2026-01-21T16:29:13Z",
+        "starred_at": "2026-02-05T21:35:38Z"
+      },
+      "last_updated": "2026-12-01T21:07:19.102783+00:00"
+    },
+    "Nextron-Labs/CyberChef": {
+      "lists": [],
+      "metadata": {
+        "id": 521921682,
+        "name": "CyberChef",
+        "full_name": "Nextron-Labs/CyberChef",
+        "description": "CyberChef - Detection Engineering, TI, DFIR, Malware Analysis Edition",
+        "url": "https://github.com/Nextron-Labs/CyberChef",
+        "homepage": "https://gchq.github.io/CyberChef",
+        "language": "JavaScript",
+        "stars": 66,
+        "forks": 6,
+        "open_issues": 10,
+        "created_at": "2022-08-06T10:59:03Z",
+        "updated_at": "2026-12-01T15:28:08Z",
+        "pushed_at": "2026-11-27T12:36:04Z",
+        "starred_at": "2023-01-03T05:09:07Z"
+      },
+      "last_updated": "2026-12-01T21:07:19.725657+00:00"
     }
   },
   "last_processed_index": 0,
@@ -259348,5 +259548,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"de2c82d9dff6cf1f2f238542b23ebbb376870e19083bb83d6f107c5098fa9590\""
+  "profile_etag": "W/\"cf0f6b4eac8c91d535fa599c29ccb9f37f5f530a68a92fb74b2f84f5548aaa7d\""
 }
