@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T02:19:01.495543+00:00",
+  "last_updated": "2026-12-03T02:29:13.492733+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259649,7 +259649,9 @@
       }
     },
     "noru-tech/agent-change-control": {
-      "lists": [],
+      "lists": [
+        "SBOM and Reproducible Builds"
+      ],
       "metadata": {
         "id": 1375956658,
         "name": "agent-change-control",
@@ -259669,7 +259671,10 @@
       "last_updated": "2026-12-03T02:19:00.834203+00:00"
     },
     "andstor/voxelizer": {
-      "lists": [],
+      "lists": [
+        "JavaScript",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 177637357,
         "name": "voxelizer",
@@ -259689,7 +259694,10 @@
       "last_updated": "2026-12-03T02:19:01.186587+00:00"
     },
     "Vinay-Umrethe/heretic": {
-      "lists": [],
+      "lists": [
+        "Machine Learning",
+        "Python"
+      ],
       "metadata": {
         "id": 1102546668,
         "name": "heretic",
