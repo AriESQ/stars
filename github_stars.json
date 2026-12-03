@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T02:29:13.492733+00:00",
+  "last_updated": "2026-12-03T02:29:43.914429+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259668,7 +259668,15 @@
         "pushed_at": "2026-11-28T11:21:37Z",
         "starred_at": "2026-12-03T01:32:45Z"
       },
-      "last_updated": "2026-12-03T02:19:00.834203+00:00"
+      "last_updated": "2026-12-03T02:19:00.834203+00:00",
+      "readme": {
+        "path": "readmes/noru-tech+agent-change-control+README.md",
+        "etag": "W/\"75f7f74969dc75e8249f2529721792735eab6d4c\"",
+        "sha": "75f7f74969dc75e8249f2529721792735eab6d4c",
+        "size": 29023,
+        "fetched_at": "2026-12-03T02:29:43.910741+00:00",
+        "status": "ok"
+      }
     },
     "andstor/voxelizer": {
       "lists": [
@@ -259691,7 +259699,15 @@
         "pushed_at": "2024-03-20T18:32:34Z",
         "starred_at": "2026-12-03T00:56:56Z"
       },
-      "last_updated": "2026-12-03T02:19:01.186587+00:00"
+      "last_updated": "2026-12-03T02:19:01.186587+00:00",
+      "readme": {
+        "path": "readmes/andstor+voxelizer+README.md",
+        "etag": "W/\"10f71eb218655a9c71e71dbb54938c71e19c5802\"",
+        "sha": "10f71eb218655a9c71e71dbb54938c71e19c5802",
+        "size": 5136,
+        "fetched_at": "2026-12-03T02:29:43.546625+00:00",
+        "status": "ok"
+      }
     },
     "Vinay-Umrethe/heretic": {
       "lists": [
@@ -259714,7 +259730,15 @@
         "pushed_at": "2026-11-29T14:50:07Z",
         "starred_at": "2026-12-02T23:51:27Z"
       },
-      "last_updated": "2026-12-03T02:19:01.495415+00:00"
+      "last_updated": "2026-12-03T02:19:01.495415+00:00",
+      "readme": {
+        "path": "readmes/Vinay-Umrethe+heretic+README.md",
+        "etag": "W/\"da4f618aafba1c0ea3ef5fcca10ac18ae8ea941a\"",
+        "sha": "da4f618aafba1c0ea3ef5fcca10ac18ae8ea941a",
+        "size": 15470,
+        "fetched_at": "2026-12-03T02:29:43.199449+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
