@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T21:19:06.489001+00:00",
+  "last_updated": "2026-12-03T02:19:01.495543+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259647,6 +259647,66 @@
         "fetched_at": "2026-12-01T21:19:02.080172+00:00",
         "status": "ok"
       }
+    },
+    "noru-tech/agent-change-control": {
+      "lists": [],
+      "metadata": {
+        "id": 1375956658,
+        "name": "agent-change-control",
+        "full_name": "noru-tech/agent-change-control",
+        "description": "Deterministic change control for code written by AI coding agents. Checks each change for independent human approval and emits SARIF and in-toto statements.",
+        "url": "https://github.com/noru-tech/agent-change-control",
+        "homepage": "https://github.com/noru-tech/agent-change-control#readme",
+        "language": "Rust",
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-09-18T14:03:41Z",
+        "updated_at": "2026-12-03T01:32:45Z",
+        "pushed_at": "2026-11-28T11:21:37Z",
+        "starred_at": "2026-12-03T01:32:45Z"
+      },
+      "last_updated": "2026-12-03T02:19:00.834203+00:00"
+    },
+    "andstor/voxelizer": {
+      "lists": [],
+      "metadata": {
+        "id": 177637357,
+        "name": "voxelizer",
+        "full_name": "andstor/voxelizer",
+        "description": ":space_invader: Voxelization of 3D models",
+        "url": "https://github.com/andstor/voxelizer",
+        "homepage": "https://npmjs.org/package/voxelizer",
+        "language": "JavaScript",
+        "stars": 62,
+        "forks": 12,
+        "open_issues": 22,
+        "created_at": "2019-03-25T17:55:29Z",
+        "updated_at": "2026-12-03T00:56:57Z",
+        "pushed_at": "2024-03-20T18:32:34Z",
+        "starred_at": "2026-12-03T00:56:56Z"
+      },
+      "last_updated": "2026-12-03T02:19:01.186587+00:00"
+    },
+    "Vinay-Umrethe/heretic": {
+      "lists": [],
+      "metadata": {
+        "id": 1102546668,
+        "name": "heretic",
+        "full_name": "Vinay-Umrethe/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "url": "https://github.com/Vinay-Umrethe/heretic",
+        "homepage": "https://heretic-project.org",
+        "language": "Python",
+        "stars": 560,
+        "forks": 46,
+        "open_issues": 5,
+        "created_at": "2025-11-23T16:51:33Z",
+        "updated_at": "2026-12-03T02:17:47Z",
+        "pushed_at": "2026-11-29T14:50:07Z",
+        "starred_at": "2026-12-02T23:51:27Z"
+      },
+      "last_updated": "2026-12-03T02:19:01.495415+00:00"
     }
   },
   "last_processed_index": 0,
@@ -259656,5 +259716,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"cf0f6b4eac8c91d535fa599c29ccb9f37f5f530a68a92fb74b2f84f5548aaa7d\""
+  "profile_etag": "W/\"6dd89805719a5f82756491f32c610e6688e70fbb11cd84878db40e45b42d07e4\""
 }
