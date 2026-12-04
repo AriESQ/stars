@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T04:26:06.003092+00:00",
+  "last_updated": "2026-12-04T04:29:55.971236+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259760,7 +259760,15 @@
         "pushed_at": "2026-12-03T21:57:30Z",
         "starred_at": "2026-12-03T21:14:33Z"
       },
-      "last_updated": "2026-12-04T04:19:25.238113+00:00"
+      "last_updated": "2026-12-04T04:19:25.238113+00:00",
+      "readme": {
+        "path": "readmes/hannob+isitpostquantum+README.md",
+        "etag": "W/\"030afa77fc7b0b1d6d84980817337a881225e84d3c5ca8ec215b69f9a45a02e1\"",
+        "sha": "030afa77fc7b0b1d6d84980817337a881225e84d3c5ca8ec215b69f9a45a02e1",
+        "size": 1818,
+        "fetched_at": "2026-12-04T04:29:55.531133+00:00",
+        "status": "ok"
+      }
     },
     "nvdriver/nvdriver": {
       "lists": [
@@ -259782,7 +259790,15 @@
         "pushed_at": "2026-12-04T04:15:49Z",
         "starred_at": "2026-11-30T21:17:24Z"
       },
-      "last_updated": "2026-12-04T04:19:25.652557+00:00"
+      "last_updated": "2026-12-04T04:19:25.652557+00:00",
+      "readme": {
+        "path": "readmes/nvdriver+nvdriver+README.md",
+        "etag": "W/\"7e978a2bec8d9112db1a03b107b385de8f1486d7\"",
+        "sha": "7e978a2bec8d9112db1a03b107b385de8f1486d7",
+        "size": 45202,
+        "fetched_at": "2026-12-04T04:29:55.968403+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
