@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T04:19:25.652668+00:00",
+  "last_updated": "2026-12-04T04:26:06.003092+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259741,7 +259741,9 @@
       }
     },
     "hannob/isitpostquantum": {
-      "lists": [],
+      "lists": [
+        "Infosec"
+      ],
       "metadata": {
         "id": 1482182439,
         "name": "isitpostquantum",
@@ -259761,7 +259763,9 @@
       "last_updated": "2026-12-04T04:19:25.238113+00:00"
     },
     "nvdriver/nvdriver": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1474889702,
         "name": "nvdriver",
