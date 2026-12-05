@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T12:00:18.425659+00:00",
+  "last_updated": "2026-12-05T12:10:07.630216+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259801,7 +259801,9 @@
       }
     },
     "iguanaworks/iguanair": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 24540190,
         "name": "iguanair",
@@ -259821,7 +259823,9 @@
       "last_updated": "2026-12-05T12:00:16.350471+00:00"
     },
     "ShadowKingYT444/Assembli_xyz": {
-      "lists": [],
+      "lists": [
+        "JavaScript"
+      ],
       "metadata": {
         "id": 1207990272,
         "name": "Assembli_xyz",
@@ -259841,7 +259845,10 @@
       "last_updated": "2026-12-05T12:00:16.667805+00:00"
     },
     "lzxindustries/videomancer-firmware": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1092552323,
         "name": "videomancer-firmware",
@@ -259861,7 +259868,10 @@
       "last_updated": "2026-12-05T12:00:17.000346+00:00"
     },
     "ritmps/chumps": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 999774761,
         "name": "chumps",
@@ -259881,7 +259891,10 @@
       "last_updated": "2026-12-05T12:00:17.350070+00:00"
     },
     "TeamDeckshark/bitedj": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1318777446,
         "name": "bitedj",
@@ -259901,7 +259914,10 @@
       "last_updated": "2026-12-05T12:00:17.642296+00:00"
     },
     "ocsigen/wax": {
-      "lists": [],
+      "lists": [
+        "Rust",
+        "WASM"
+      ],
       "metadata": {
         "id": 863761012,
         "name": "wax",
@@ -259921,7 +259937,10 @@
       "last_updated": "2026-12-05T12:00:17.970728+00:00"
     },
     "mark-when/antemeridiem": {
-      "lists": [],
+      "lists": [
+        "JavaScript",
+        "Linux CLI Tools"
+      ],
       "metadata": {
         "id": 369351526,
         "name": "antemeridiem",
