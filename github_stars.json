@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T12:10:07.630216+00:00",
+  "last_updated": "2026-12-05T12:10:30.404209+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -259820,7 +259820,15 @@
         "pushed_at": "2026-05-11T19:22:38Z",
         "starred_at": "2026-12-04T20:29:48Z"
       },
-      "last_updated": "2026-12-05T12:00:16.350471+00:00"
+      "last_updated": "2026-12-05T12:00:16.350471+00:00",
+      "readme": {
+        "path": "readmes/iguanaworks+iguanair+README.md",
+        "etag": "W/\"c9ed25f311bd902bf727d1157b191d390673dd3f\"",
+        "sha": "c9ed25f311bd902bf727d1157b191d390673dd3f",
+        "size": 2199,
+        "fetched_at": "2026-12-05T12:10:29.295989+00:00",
+        "status": "ok"
+      }
     },
     "ShadowKingYT444/Assembli_xyz": {
       "lists": [
@@ -259842,7 +259850,15 @@
         "pushed_at": "2026-04-12T07:24:44Z",
         "starred_at": "2026-12-04T20:27:50Z"
       },
-      "last_updated": "2026-12-05T12:00:16.667805+00:00"
+      "last_updated": "2026-12-05T12:00:16.667805+00:00",
+      "readme": {
+        "path": "readmes/ShadowKingYT444+Assembli_xyz+README.md",
+        "etag": "W/\"e61cd0db89be48654f43bb7c4ef9614eb821a410\"",
+        "sha": "e61cd0db89be48654f43bb7c4ef9614eb821a410",
+        "size": 1743,
+        "fetched_at": "2026-12-05T12:10:28.721979+00:00",
+        "status": "ok"
+      }
     },
     "lzxindustries/videomancer-firmware": {
       "lists": [
@@ -259865,7 +259881,15 @@
         "pushed_at": "2026-12-03T17:14:13Z",
         "starred_at": "2026-12-04T20:15:56Z"
       },
-      "last_updated": "2026-12-05T12:00:17.000346+00:00"
+      "last_updated": "2026-12-05T12:00:17.000346+00:00",
+      "readme": {
+        "path": "readmes/lzxindustries+videomancer-firmware+README.md",
+        "etag": "W/\"2ffaf92166bb68ad7a8c78a0ad0c03e106dacafa\"",
+        "sha": "2ffaf92166bb68ad7a8c78a0ad0c03e106dacafa",
+        "size": 214,
+        "fetched_at": "2026-12-05T12:10:29.636231+00:00",
+        "status": "ok"
+      }
     },
     "ritmps/chumps": {
       "lists": [
@@ -259888,7 +259912,15 @@
         "pushed_at": "2026-08-10T14:14:19Z",
         "starred_at": "2026-12-04T19:38:41Z"
       },
-      "last_updated": "2026-12-05T12:00:17.350070+00:00"
+      "last_updated": "2026-12-05T12:00:17.350070+00:00",
+      "readme": {
+        "path": "readmes/ritmps+chumps+README.md",
+        "etag": "W/\"a64b8d2766f0afe49c15bd95b76b3d0c8743eaf2\"",
+        "sha": "a64b8d2766f0afe49c15bd95b76b3d0c8743eaf2",
+        "size": 5833,
+        "fetched_at": "2026-12-05T12:10:30.400855+00:00",
+        "status": "ok"
+      }
     },
     "TeamDeckshark/bitedj": {
       "lists": [
@@ -259911,7 +259943,15 @@
         "pushed_at": "2026-12-01T03:22:54Z",
         "starred_at": "2026-12-04T16:34:10Z"
       },
-      "last_updated": "2026-12-05T12:00:17.642296+00:00"
+      "last_updated": "2026-12-05T12:00:17.642296+00:00",
+      "readme": {
+        "path": "readmes/TeamDeckshark+bitedj+README.md",
+        "etag": "W/\"77ecaa118c26283f05019ad0a22bcb73ee5f0fd9\"",
+        "sha": "77ecaa118c26283f05019ad0a22bcb73ee5f0fd9",
+        "size": 52433,
+        "fetched_at": "2026-12-05T12:10:28.997895+00:00",
+        "status": "ok"
+      }
     },
     "ocsigen/wax": {
       "lists": [
@@ -259934,7 +259974,15 @@
         "pushed_at": "2026-12-04T09:05:00Z",
         "starred_at": "2026-12-04T16:18:41Z"
       },
-      "last_updated": "2026-12-05T12:00:17.970728+00:00"
+      "last_updated": "2026-12-05T12:00:17.970728+00:00",
+      "readme": {
+        "path": "readmes/ocsigen+wax+README.md",
+        "etag": "W/\"6a57077ac507cadab8305de7292a584659fc6b8e\"",
+        "sha": "6a57077ac507cadab8305de7292a584659fc6b8e",
+        "size": 7827,
+        "fetched_at": "2026-12-05T12:10:30.141010+00:00",
+        "status": "ok"
+      }
     },
     "mark-when/antemeridiem": {
       "lists": [
@@ -259957,7 +260005,15 @@
         "pushed_at": "2026-12-05T10:40:45Z",
         "starred_at": "2024-12-01T23:00:57Z"
       },
-      "last_updated": "2026-12-05T12:00:18.425612+00:00"
+      "last_updated": "2026-12-05T12:00:18.425612+00:00",
+      "readme": {
+        "path": "readmes/mark-when+antemeridiem+README.md",
+        "etag": "W/\"10d73b9274aecc367d9682de51c33c3e9f684d72\"",
+        "sha": "10d73b9274aecc367d9682de51c33c3e9f684d72",
+        "size": 3068,
+        "fetched_at": "2026-12-05T12:10:29.871176+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
