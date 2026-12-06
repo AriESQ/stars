@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T11:56:51.251933+00:00",
+  "last_updated": "2026-12-06T12:06:32.172218+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260016,7 +260016,10 @@
       }
     },
     "catfullofghosts/VIDEO_XCHNG": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1246142079,
         "name": "VIDEO_XCHNG",
@@ -260036,7 +260039,9 @@
       "last_updated": "2026-12-06T11:56:50.280889+00:00"
     },
     "homebrew-ffmpeg/homebrew-ffmpeg": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 205798735,
         "name": "homebrew-ffmpeg",
@@ -260056,7 +260061,9 @@
       "last_updated": "2026-12-06T11:56:50.613250+00:00"
     },
     "storytold/craft-anything": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1440956372,
         "name": "craft-anything",
@@ -260076,7 +260083,11 @@
       "last_updated": "2026-12-06T11:56:50.938746+00:00"
     },
     "microtun/microtun-boot": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Infosec",
+        "PKI"
+      ],
       "metadata": {
         "id": 1468920157,
         "name": "microtun-boot",
