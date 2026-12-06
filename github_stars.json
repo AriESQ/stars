@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:06:32.172218+00:00",
+  "last_updated": "2026-12-06T12:07:27.233681+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260036,7 +260036,15 @@
         "pushed_at": "2026-05-21T23:12:30Z",
         "starred_at": "2026-12-05T17:19:16Z"
       },
-      "last_updated": "2026-12-06T11:56:50.280889+00:00"
+      "last_updated": "2026-12-06T11:56:50.280889+00:00",
+      "readme": {
+        "path": "readmes/catfullofghosts+VIDEO_XCHNG+README.md",
+        "etag": "W/\"a066593b1a43d8021bcb5a3d36d9a17b418d35cb\"",
+        "sha": "a066593b1a43d8021bcb5a3d36d9a17b418d35cb",
+        "size": 1385,
+        "fetched_at": "2026-12-06T12:07:26.436170+00:00",
+        "status": "ok"
+      }
     },
     "homebrew-ffmpeg/homebrew-ffmpeg": {
       "lists": [
@@ -260058,7 +260066,15 @@
         "pushed_at": "2026-11-25T07:44:47Z",
         "starred_at": "2026-12-05T17:17:06Z"
       },
-      "last_updated": "2026-12-06T11:56:50.613250+00:00"
+      "last_updated": "2026-12-06T11:56:50.613250+00:00",
+      "readme": {
+        "path": "readmes/homebrew-ffmpeg+homebrew-ffmpeg+README.md",
+        "etag": "W/\"6b628d1377d720d5f9a6fe292be7083bd410143f\"",
+        "sha": "6b628d1377d720d5f9a6fe292be7083bd410143f",
+        "size": 12170,
+        "fetched_at": "2026-12-06T12:07:26.733934+00:00",
+        "status": "ok"
+      }
     },
     "storytold/craft-anything": {
       "lists": [
@@ -260080,7 +260096,15 @@
         "pushed_at": "2026-12-05T08:03:36Z",
         "starred_at": "2026-12-05T16:06:30Z"
       },
-      "last_updated": "2026-12-06T11:56:50.938746+00:00"
+      "last_updated": "2026-12-06T11:56:50.938746+00:00",
+      "readme": {
+        "path": "readmes/storytold+craft-anything+README.md",
+        "etag": "W/\"e7819421af8368124a78f3555cdd6e0c1584cf16\"",
+        "sha": "e7819421af8368124a78f3555cdd6e0c1584cf16",
+        "size": 28284,
+        "fetched_at": "2026-12-06T12:07:27.232265+00:00",
+        "status": "ok"
+      }
     },
     "microtun/microtun-boot": {
       "lists": [
@@ -260104,7 +260128,15 @@
         "pushed_at": "2026-12-05T20:25:03Z",
         "starred_at": "2026-12-05T14:39:31Z"
       },
-      "last_updated": "2026-12-06T11:56:51.251809+00:00"
+      "last_updated": "2026-12-06T11:56:51.251809+00:00",
+      "readme": {
+        "path": "readmes/microtun+microtun-boot+README.md",
+        "etag": "W/\"c94434b3a5712c7df2d47fcff14b0c4bfd7346ea\"",
+        "sha": "c94434b3a5712c7df2d47fcff14b0c4bfd7346ea",
+        "size": 4647,
+        "fetched_at": "2026-12-06T12:07:26.966839+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
