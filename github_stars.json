@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T13:32:30.057941+00:00",
+  "last_updated": "2026-12-07T13:39:23.984403+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260158,7 +260158,15 @@
         "pushed_at": "2026-12-07T13:21:41Z",
         "starred_at": "2026-12-06T19:01:32Z"
       },
-      "last_updated": "2026-12-07T13:28:18.667549+00:00"
+      "last_updated": "2026-12-07T13:28:18.667549+00:00",
+      "readme": {
+        "path": "readmes/alpha-omega-security+awesome-post-quantum-support+README.md",
+        "etag": "W/\"cbba4a22ca3c94e22776d00f03745ae9ce81a985fe8b11153aade463ce060ce7\"",
+        "sha": "cbba4a22ca3c94e22776d00f03745ae9ce81a985fe8b11153aade463ce060ce7",
+        "size": 72710,
+        "fetched_at": "2026-12-07T13:39:23.974230+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
