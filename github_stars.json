@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T13:28:18.667679+00:00",
+  "last_updated": "2026-12-07T13:32:30.057941+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260139,7 +260139,9 @@
       }
     },
     "alpha-omega-security/awesome-post-quantum-support": {
-      "lists": [],
+      "lists": [
+        "Infosec"
+      ],
       "metadata": {
         "id": 1484736771,
         "name": "awesome-post-quantum-support",
