@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T14:38:57.989154+00:00",
+  "last_updated": "2026-12-08T14:40:00.494433+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260189,7 +260189,15 @@
         "pushed_at": "2026-12-07T08:44:38Z",
         "starred_at": "2026-12-08T02:52:28Z"
       },
-      "last_updated": "2026-12-08T14:29:06.042842+00:00"
+      "last_updated": "2026-12-08T14:29:06.042842+00:00",
+      "readme": {
+        "path": "readmes/zhojyu+nedo+README.md",
+        "etag": "W/\"7ebc6492e6bbe4cc6a6a2b36602794ab632f0f9d\"",
+        "sha": "7ebc6492e6bbe4cc6a6a2b36602794ab632f0f9d",
+        "size": 6545,
+        "fetched_at": "2026-12-08T14:40:00.493976+00:00",
+        "status": "ok"
+      }
     },
     "ikawrakow/ik_llama.cpp": {
       "lists": [
@@ -260211,7 +260219,15 @@
         "pushed_at": "2026-12-07T17:09:33Z",
         "starred_at": "2026-12-08T00:26:40Z"
       },
-      "last_updated": "2026-12-08T14:29:06.453759+00:00"
+      "last_updated": "2026-12-08T14:29:06.453759+00:00",
+      "readme": {
+        "path": "readmes/ikawrakow+ik_llama.cpp+README.md",
+        "etag": "W/\"3b4572d628f80710f0e603a5903d6c7dc10c262b\"",
+        "sha": "3b4572d628f80710f0e603a5903d6c7dc10c262b",
+        "size": 58757,
+        "fetched_at": "2026-12-08T14:39:59.650772+00:00",
+        "status": "ok"
+      }
     },
     "xbox/cli": {
       "lists": [
@@ -260234,7 +260250,15 @@
         "pushed_at": "2026-12-04T18:56:29Z",
         "starred_at": "2026-12-07T21:46:02Z"
       },
-      "last_updated": "2026-12-08T14:29:06.805679+00:00"
+      "last_updated": "2026-12-08T14:29:06.805679+00:00",
+      "readme": {
+        "path": "readmes/xbox+cli+README.md",
+        "etag": "W/\"6fa6b23e87558efb0ddb1a5190dc63c0cf3638f6\"",
+        "sha": "6fa6b23e87558efb0ddb1a5190dc63c0cf3638f6",
+        "size": 5066,
+        "fetched_at": "2026-12-08T14:40:00.071784+00:00",
+        "status": "ok"
+      }
     },
     "dyne/freej": {
       "lists": [
@@ -260256,7 +260280,15 @@
         "pushed_at": "2026-12-08T09:49:08Z",
         "starred_at": "2024-06-13T02:38:21Z"
       },
-      "last_updated": "2026-12-08T14:29:07.275812+00:00"
+      "last_updated": "2026-12-08T14:29:07.275812+00:00",
+      "readme": {
+        "path": "readmes/dyne+freej+README",
+        "etag": "W/\"9c3a6dc9ff5eee26ba53cf6ddd4effeb8e7c8d21\"",
+        "sha": "9c3a6dc9ff5eee26ba53cf6ddd4effeb8e7c8d21",
+        "size": 2120,
+        "fetched_at": "2026-12-08T14:39:59.197392+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,

@@ -1,0 +1,48 @@
+FreeJ video mixer
+=================
+
+FreeJ video mixer is a live video editor and compositor, and a post-production
+tool for mixing and titling. Denis “Jaromil” Roio started it in 2001 as an
+instrument for dance theatre. V2 development focuses on the video mixer:
+perform a layered composition live or return to an exact edit for review.
+
+Website and guide: https://dyne.org/freej/
+Releases: https://github.com/dyne/FreeJ/releases
+Source, issues and contributions: https://github.com/dyne/FreeJ
+
+Getting started
+---------------
+
+On Linux amd64, extract the static release and run ./freej/bin/freej -v.
+From a checkout, ./install.sh verifies the latest release and installs it
+in ~/.local/share/freej/current. It links the CLI into ~/.local/bin and the
+editing skill into ~/.agents/skills/freej-edit. Include ~/.local/bin on PATH.
+
+Run a live JavaScript show with freej -j show.js. For post-production,
+freej edit --help lists the commands supported by your installed binary.
+Try doc/editor-demo/README.md for an interview with two alternate cuts,
+titles, captions and a music mix. USAGE provides entry points for both modes.
+
+The compatibility build loads external frei0r modules. The static release
+includes Brightness, Invert0r and onecol0r. See INSTALL and
+doc/native-profiles.md for the CMake build on Debian 13 amd64.
+
+The website sources and local preview instructions are in docs/.
+For the project history see docs/guide/history.md. AUTHORS records the
+contributions to the engine, ports, plugins, documentation and tests.
+
+Copyright (C) 2001-2026 by Dyne.org foundation
+Designed, written and maintained by Denis Roio <jaromil@dyne.org>
+
+Free software under the GNU General Public License, version 3 or later.
+See COPYING. Individual contributors and bundled libraries retain their
+copyright and licence notices.
+
+Historical copyright notices:
+FreeJ is (c) 2001 - 2009 by Denis Roio
+         (c) 2004 - 2005 by Silvano Galliani
+	 (c) 2005 - 2008 by Christoph Rudorff
+	 (c) 2008 - 2009 by Luca Bigliardi
+	 (c) 2008 - 2009 by Pablo Martin
+
+Statically included libraries are copyright of the respective authors.
