@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T14:29:07.275904+00:00",
+  "last_updated": "2026-12-08T14:38:57.989154+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260169,7 +260169,10 @@
       }
     },
     "zhojyu/nedo": {
-      "lists": [],
+      "lists": [
+        "Machine Learning",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1474301945,
         "name": "nedo",
@@ -260189,7 +260192,9 @@
       "last_updated": "2026-12-08T14:29:06.042842+00:00"
     },
     "ikawrakow/ik_llama.cpp": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 820758892,
         "name": "ik_llama.cpp",
@@ -260209,7 +260214,10 @@
       "last_updated": "2026-12-08T14:29:06.453759+00:00"
     },
     "xbox/cli": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1428752627,
         "name": "cli",
@@ -260229,7 +260237,9 @@
       "last_updated": "2026-12-08T14:29:06.805679+00:00"
     },
     "dyne/freej": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 12388536,
         "name": "freej",
