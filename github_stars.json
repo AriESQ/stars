@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T13:39:23.984403+00:00",
+  "last_updated": "2026-12-08T14:29:07.275904+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260167,6 +260167,86 @@
         "fetched_at": "2026-12-07T13:39:23.974230+00:00",
         "status": "ok"
       }
+    },
+    "zhojyu/nedo": {
+      "lists": [],
+      "metadata": {
+        "id": 1474301945,
+        "name": "nedo",
+        "full_name": "zhojyu/nedo",
+        "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+        "url": "https://github.com/zhojyu/nedo",
+        "homepage": "https://zhoujingyu.com/nedo/",
+        "language": "Python",
+        "stars": 1314,
+        "forks": 130,
+        "open_issues": 2,
+        "created_at": "2026-11-27T10:40:59Z",
+        "updated_at": "2026-12-08T14:14:57Z",
+        "pushed_at": "2026-12-07T08:44:38Z",
+        "starred_at": "2026-12-08T02:52:28Z"
+      },
+      "last_updated": "2026-12-08T14:29:06.042842+00:00"
+    },
+    "ikawrakow/ik_llama.cpp": {
+      "lists": [],
+      "metadata": {
+        "id": 820758892,
+        "name": "ik_llama.cpp",
+        "full_name": "ikawrakow/ik_llama.cpp",
+        "description": "llama.cpp fork with additional SOTA quants and improved performance",
+        "url": "https://github.com/ikawrakow/ik_llama.cpp",
+        "homepage": "",
+        "language": "C++",
+        "stars": 3495,
+        "forks": 540,
+        "open_issues": 149,
+        "created_at": "2024-06-27T06:01:47Z",
+        "updated_at": "2026-12-08T13:35:20Z",
+        "pushed_at": "2026-12-07T17:09:33Z",
+        "starred_at": "2026-12-08T00:26:40Z"
+      },
+      "last_updated": "2026-12-08T14:29:06.453759+00:00"
+    },
+    "xbox/cli": {
+      "lists": [],
+      "metadata": {
+        "id": 1428752627,
+        "name": "cli",
+        "full_name": "xbox/cli",
+        "description": "Build, release, and operate XBOX games from your terminal, scripts, and AI agents.",
+        "url": "https://github.com/xbox/cli",
+        "homepage": "https://go.xbox/cli/docs",
+        "language": "C#",
+        "stars": 702,
+        "forks": 36,
+        "open_issues": 4,
+        "created_at": "2026-10-21T18:05:35Z",
+        "updated_at": "2026-12-08T14:17:34Z",
+        "pushed_at": "2026-12-04T18:56:29Z",
+        "starred_at": "2026-12-07T21:46:02Z"
+      },
+      "last_updated": "2026-12-08T14:29:06.805679+00:00"
+    },
+    "dyne/freej": {
+      "lists": [],
+      "metadata": {
+        "id": 12388536,
+        "name": "freej",
+        "full_name": "dyne/freej",
+        "description": "Free Vision Mixer",
+        "url": "https://github.com/dyne/freej",
+        "homepage": "https://dyne.org/software/freej",
+        "language": "C++",
+        "stars": 50,
+        "forks": 10,
+        "open_issues": 5,
+        "created_at": "2013-08-26T20:07:19Z",
+        "updated_at": "2026-12-07T14:41:43Z",
+        "pushed_at": "2026-12-08T09:49:08Z",
+        "starred_at": "2024-06-13T02:38:21Z"
+      },
+      "last_updated": "2026-12-08T14:29:07.275812+00:00"
     }
   },
   "last_processed_index": 0,
@@ -260176,5 +260256,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"55557b2d88d88016f248c0e0e0d82af76f486c793fcd72392fb78c40cc4270fa\""
+  "profile_etag": "W/\"167592c2cb0520e8eead603a46d43c962cf0baa8b3360d9b71060d413713b8a3\""
 }
