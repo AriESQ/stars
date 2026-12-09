@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T16:57:32.370226+00:00",
+  "last_updated": "2026-12-09T16:58:14.337356+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260312,7 +260312,15 @@
         "pushed_at": "2026-12-09T16:44:36Z",
         "starred_at": "2026-12-09T11:15:07Z"
       },
-      "last_updated": "2026-12-09T16:46:35.350282+00:00"
+      "last_updated": "2026-12-09T16:46:35.350282+00:00",
+      "readme": {
+        "path": "readmes/google+anneal+README.md",
+        "etag": "W/\"20b5ea3e4470ffbd8ec963d9d26ef4ad5a0bd20c\"",
+        "sha": "20b5ea3e4470ffbd8ec963d9d26ef4ad5a0bd20c",
+        "size": 14145,
+        "fetched_at": "2026-12-09T16:58:13.415425+00:00",
+        "status": "ok"
+      }
     },
     "ROCm/FastFlowLM": {
       "lists": [
@@ -260334,7 +260342,15 @@
         "pushed_at": "2026-12-09T15:40:10Z",
         "starred_at": "2026-12-09T11:01:24Z"
       },
-      "last_updated": "2026-12-09T16:46:35.854906+00:00"
+      "last_updated": "2026-12-09T16:46:35.854906+00:00",
+      "readme": {
+        "path": "readmes/ROCm+FastFlowLM+README.md",
+        "etag": "W/\"6a071e8e87487d44af3c0e8f6e369c92085cc88d\"",
+        "sha": "6a071e8e87487d44af3c0e8f6e369c92085cc88d",
+        "size": 11083,
+        "fetched_at": "2026-12-09T16:58:12.570838+00:00",
+        "status": "ok"
+      }
     },
     "mjun0812/python-copier-template": {
       "lists": [
@@ -260356,7 +260372,15 @@
         "pushed_at": "2026-12-08T23:23:51Z",
         "starred_at": "2026-12-08T23:59:23Z"
       },
-      "last_updated": "2026-12-09T16:46:36.315786+00:00"
+      "last_updated": "2026-12-09T16:46:36.315786+00:00",
+      "readme": {
+        "path": "readmes/mjun0812+python-copier-template+README.md",
+        "etag": "W/\"b09cb46ce0460c5faf6942b0ba3905c742454a3a\"",
+        "sha": "b09cb46ce0460c5faf6942b0ba3905c742454a3a",
+        "size": 5264,
+        "fetched_at": "2026-12-09T16:58:14.333071+00:00",
+        "status": "ok"
+      }
     },
     "kugg/edirol-p10-importer": {
       "lists": [
@@ -260379,7 +260403,15 @@
         "pushed_at": "2026-12-08T18:36:49Z",
         "starred_at": "2026-12-08T18:17:30Z"
       },
-      "last_updated": "2026-12-09T16:46:36.772295+00:00"
+      "last_updated": "2026-12-09T16:46:36.772295+00:00",
+      "readme": {
+        "path": "readmes/kugg+edirol-p10-importer+README.md",
+        "etag": "W/\"eff6d317d09c9b359a79e16827fcc0bcdb62dc18df681c7b8676694c9b78f3b8\"",
+        "sha": "eff6d317d09c9b359a79e16827fcc0bcdb62dc18df681c7b8676694c9b78f3b8",
+        "size": 6505,
+        "fetched_at": "2026-12-09T16:58:13.865309+00:00",
+        "status": "ok"
+      }
     },
     "build123d/build123d": {
       "lists": [
@@ -260402,7 +260434,15 @@
         "pushed_at": "2026-12-09T15:07:17Z",
         "starred_at": "2026-03-30T22:59:55Z"
       },
-      "last_updated": "2026-12-09T16:46:37.547852+00:00"
+      "last_updated": "2026-12-09T16:46:37.547852+00:00",
+      "readme": {
+        "path": "readmes/build123d+build123d+README.md",
+        "etag": "W/\"206db318c36579d0a49f6019b7c0d6b6eed18696\"",
+        "sha": "206db318c36579d0a49f6019b7c0d6b6eed18696",
+        "size": 12151,
+        "fetched_at": "2026-12-09T16:58:13.065588+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
