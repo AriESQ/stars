@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T14:40:00.494433+00:00",
+  "last_updated": "2026-12-09T16:46:37.547942+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260289,6 +260289,106 @@
         "fetched_at": "2026-12-08T14:39:59.197392+00:00",
         "status": "ok"
       }
+    },
+    "google/anneal": {
+      "lists": [],
+      "metadata": {
+        "id": 1470611610,
+        "name": "anneal",
+        "full_name": "google/anneal",
+        "description": "Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
+        "homepage": "https://anneal.rs",
+        "language": "Lean",
+        "stars": 2325,
+        "forks": 57,
+        "open_issues": 529,
+        "created_at": "2026-11-24T18:24:40Z",
+        "updated_at": "2026-12-09T16:45:58Z",
+        "pushed_at": "2026-12-09T16:44:36Z",
+        "starred_at": "2026-12-09T11:15:07Z"
+      },
+      "last_updated": "2026-12-09T16:46:35.350282+00:00"
+    },
+    "ROCm/FastFlowLM": {
+      "lists": [],
+      "metadata": {
+        "id": 1003248064,
+        "name": "FastFlowLM",
+        "full_name": "ROCm/FastFlowLM",
+        "description": "Run LLMs on AMD Ryzen\u2122 AI NPUs in minutes; purpose-built and deeply optimized for the AMD NPUs.",
+        "url": "https://github.com/ROCm/FastFlowLM",
+        "homepage": "http://fastflowlm.com/",
+        "language": "C++",
+        "stars": 2140,
+        "forks": 195,
+        "open_issues": 240,
+        "created_at": "2025-06-16T21:19:45Z",
+        "updated_at": "2026-12-09T15:37:38Z",
+        "pushed_at": "2026-12-09T15:40:10Z",
+        "starred_at": "2026-12-09T11:01:24Z"
+      },
+      "last_updated": "2026-12-09T16:46:35.854906+00:00"
+    },
+    "mjun0812/python-copier-template": {
+      "lists": [],
+      "metadata": {
+        "id": 997962143,
+        "name": "python-copier-template",
+        "full_name": "mjun0812/python-copier-template",
+        "description": "A simple modern Python project template powered by Copier with uv, Docker, Claude Code, Cursor, devcontainer, GitHub Actions, and pre-commit support.",
+        "url": "https://github.com/mjun0812/python-copier-template",
+        "homepage": "",
+        "language": "Dockerfile",
+        "stars": 30,
+        "forks": 4,
+        "open_issues": 3,
+        "created_at": "2025-06-07T15:17:40Z",
+        "updated_at": "2026-12-09T05:59:05Z",
+        "pushed_at": "2026-12-08T23:23:51Z",
+        "starred_at": "2026-12-08T23:59:23Z"
+      },
+      "last_updated": "2026-12-09T16:46:36.315786+00:00"
+    },
+    "kugg/edirol-p10-importer": {
+      "lists": [],
+      "metadata": {
+        "id": 1488852779,
+        "name": "edirol-p10-importer",
+        "full_name": "kugg/edirol-p10-importer",
+        "description": "A python script to import files into an Edirol P10 video sampler",
+        "url": "https://github.com/kugg/edirol-p10-importer",
+        "homepage": null,
+        "language": "Python",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-08T18:11:20Z",
+        "updated_at": "2026-12-08T18:29:00Z",
+        "pushed_at": "2026-12-08T18:36:49Z",
+        "starred_at": "2026-12-08T18:17:30Z"
+      },
+      "last_updated": "2026-12-09T16:46:36.772295+00:00"
+    },
+    "build123d/build123d": {
+      "lists": [],
+      "metadata": {
+        "id": 510925389,
+        "name": "build123d",
+        "full_name": "build123d/build123d",
+        "description": "A python CAD programming library",
+        "url": "https://github.com/build123d/build123d",
+        "homepage": "",
+        "language": "Python",
+        "stars": 4027,
+        "forks": 374,
+        "open_issues": 226,
+        "created_at": "2022-07-05T23:38:40Z",
+        "updated_at": "2026-12-09T14:17:01Z",
+        "pushed_at": "2026-12-09T15:07:17Z",
+        "starred_at": "2026-03-30T22:59:55Z"
+      },
+      "last_updated": "2026-12-09T16:46:37.547852+00:00"
     }
   },
   "last_processed_index": 0,
@@ -260298,5 +260398,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"167592c2cb0520e8eead603a46d43c962cf0baa8b3360d9b71060d413713b8a3\""
+  "profile_etag": "W/\"4fe6bbaeea8b2f8548344fd414b2d14d7d209c3f2bbd844dce522e4692c6954c\""
 }
