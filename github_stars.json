@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T16:46:37.547942+00:00",
+  "last_updated": "2026-12-09T16:57:32.370226+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260291,7 +260291,11 @@
       }
     },
     "google/anneal": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "Infosec",
+        "Rust"
+      ],
       "metadata": {
         "id": 1470611610,
         "name": "anneal",
@@ -260311,7 +260315,9 @@
       "last_updated": "2026-12-09T16:46:35.350282+00:00"
     },
     "ROCm/FastFlowLM": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1003248064,
         "name": "FastFlowLM",
@@ -260331,7 +260337,9 @@
       "last_updated": "2026-12-09T16:46:35.854906+00:00"
     },
     "mjun0812/python-copier-template": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 997962143,
         "name": "python-copier-template",
@@ -260351,7 +260359,10 @@
       "last_updated": "2026-12-09T16:46:36.315786+00:00"
     },
     "kugg/edirol-p10-importer": {
-      "lists": [],
+      "lists": [
+        "Music and Video",
+        "Python"
+      ],
       "metadata": {
         "id": 1488852779,
         "name": "edirol-p10-importer",
@@ -260371,7 +260382,10 @@
       "last_updated": "2026-12-09T16:46:36.772295+00:00"
     },
     "build123d/build123d": {
-      "lists": [],
+      "lists": [
+        "Music and Video",
+        "Python"
+      ],
       "metadata": {
         "id": 510925389,
         "name": "build123d",
