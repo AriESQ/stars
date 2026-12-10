@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T18:13:41.061963+00:00",
+  "last_updated": "2026-12-10T18:17:46.070419+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260445,7 +260445,14 @@
       }
     },
     "cilium/tetragon": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "Docker and OCI containers",
+        "eBPF",
+        "GoLang",
+        "Infosec",
+        "K8S - Kubernetes"
+      ],
       "metadata": {
         "id": 473137633,
         "name": "tetragon",
@@ -260465,7 +260472,9 @@
       "last_updated": "2026-12-10T18:13:40.713998+00:00"
     },
     "bve/OpenOSC": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1456669244,
         "name": "OpenOSC",
