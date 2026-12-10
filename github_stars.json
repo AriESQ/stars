@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T16:58:14.337356+00:00",
+  "last_updated": "2026-12-10T18:13:41.061963+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260443,6 +260443,46 @@
         "fetched_at": "2026-12-09T16:58:13.065588+00:00",
         "status": "ok"
       }
+    },
+    "cilium/tetragon": {
+      "lists": [],
+      "metadata": {
+        "id": 473137633,
+        "name": "tetragon",
+        "full_name": "cilium/tetragon",
+        "description": "eBPF-based Security Observability and Runtime Enforcement",
+        "url": "https://github.com/cilium/tetragon",
+        "homepage": "https://tetragon.io",
+        "language": "C",
+        "stars": 5277,
+        "forks": 659,
+        "open_issues": 336,
+        "created_at": "2022-03-23T10:25:36Z",
+        "updated_at": "2026-12-10T00:07:52Z",
+        "pushed_at": "2026-12-10T16:40:00Z",
+        "starred_at": "2026-12-10T00:07:51Z"
+      },
+      "last_updated": "2026-12-10T18:13:40.713998+00:00"
+    },
+    "bve/OpenOSC": {
+      "lists": [],
+      "metadata": {
+        "id": 1456669244,
+        "name": "OpenOSC",
+        "full_name": "bve/OpenOSC",
+        "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
+        "url": "https://github.com/bve/OpenOSC",
+        "homepage": "https://github.com/bve/OpenOSC",
+        "language": "C++",
+        "stars": 1204,
+        "forks": 101,
+        "open_issues": 98,
+        "created_at": "2026-11-13T14:02:01Z",
+        "updated_at": "2026-12-10T17:55:52Z",
+        "pushed_at": "2026-12-10T12:32:04Z",
+        "starred_at": "2026-12-09T20:27:56Z"
+      },
+      "last_updated": "2026-12-10T18:13:41.061831+00:00"
     }
   },
   "last_processed_index": 0,
@@ -260452,5 +260492,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"4fe6bbaeea8b2f8548344fd414b2d14d7d209c3f2bbd844dce522e4692c6954c\""
+  "profile_etag": "W/\"30f8607850cee0f6b0fe71fa84298896d887fb6325cff85a3c580dde65a82e46\""
 }
