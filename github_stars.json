@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T18:17:46.070419+00:00",
+  "last_updated": "2026-12-10T18:24:08.282025+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260469,7 +260469,15 @@
         "pushed_at": "2026-12-10T16:40:00Z",
         "starred_at": "2026-12-10T00:07:51Z"
       },
-      "last_updated": "2026-12-10T18:13:40.713998+00:00"
+      "last_updated": "2026-12-10T18:13:40.713998+00:00",
+      "readme": {
+        "path": "readmes/cilium+tetragon+README.md",
+        "etag": "W/\"6c6e028f36fc7851e47fd29a43444e293d587754\"",
+        "sha": "6c6e028f36fc7851e47fd29a43444e293d587754",
+        "size": 4078,
+        "fetched_at": "2026-12-10T18:24:08.274909+00:00",
+        "status": "ok"
+      }
     },
     "bve/OpenOSC": {
       "lists": [
@@ -260491,7 +260499,15 @@
         "pushed_at": "2026-12-10T12:32:04Z",
         "starred_at": "2026-12-09T20:27:56Z"
       },
-      "last_updated": "2026-12-10T18:13:41.061831+00:00"
+      "last_updated": "2026-12-10T18:13:41.061831+00:00",
+      "readme": {
+        "path": "readmes/bve+OpenOSC+README.md",
+        "etag": "W/\"b224163badcfc530383dbd827e69e946cbf5f594\"",
+        "sha": "b224163badcfc530383dbd827e69e946cbf5f594",
+        "size": 26740,
+        "fetched_at": "2026-12-10T18:24:08.000473+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
