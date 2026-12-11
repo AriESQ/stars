@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T18:24:08.282025+00:00",
+  "last_updated": "2026-12-11T19:35:53.027226+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260508,6 +260508,46 @@
         "fetched_at": "2026-12-10T18:24:08.000473+00:00",
         "status": "ok"
       }
+    },
+    "GoyalIshaan/one_piece": {
+      "lists": [],
+      "metadata": {
+        "id": 1466067384,
+        "name": "one_piece",
+        "full_name": "GoyalIshaan/one_piece",
+        "description": "Open-source harness for recursive agent swarms doing scientific discovery, agentic engineering and GPU programming",
+        "url": "https://github.com/GoyalIshaan/one_piece",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 90,
+        "forks": 0,
+        "open_issues": 1,
+        "created_at": "2026-11-21T01:27:12Z",
+        "updated_at": "2026-12-11T18:13:19Z",
+        "pushed_at": "2026-12-11T05:02:44Z",
+        "starred_at": "2026-12-11T04:32:04Z"
+      },
+      "last_updated": "2026-12-11T19:35:52.685262+00:00"
+    },
+    "alpha-omega-security/pq-atlas": {
+      "lists": [],
+      "metadata": {
+        "id": 1484736771,
+        "name": "pq-atlas",
+        "full_name": "alpha-omega-security/pq-atlas",
+        "description": "A community collection of open source projects and their support for post-quantum algorithms",
+        "url": "https://github.com/alpha-omega-security/pq-atlas",
+        "homepage": "https://alpha-omega-security.github.io/pq-atlas/",
+        "language": "Python",
+        "stars": 7,
+        "forks": 10,
+        "open_issues": 6,
+        "created_at": "2026-12-05T13:59:04Z",
+        "updated_at": "2026-12-10T18:30:30Z",
+        "pushed_at": "2026-12-10T18:47:58Z",
+        "starred_at": "2026-12-06T19:01:32Z"
+      },
+      "last_updated": "2026-12-11T19:35:53.027117+00:00"
     }
   },
   "last_processed_index": 0,
@@ -260517,5 +260557,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"30f8607850cee0f6b0fe71fa84298896d887fb6325cff85a3c580dde65a82e46\""
+  "profile_etag": "W/\"202b677091a2c838aa7282a8c9982ca1c9d0a006a3960979cc881ded8116b58b\""
 }
