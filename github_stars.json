@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T18:15:04.511879+00:00",
+  "last_updated": "2026-12-12T18:24:58.502751+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -166616,7 +166616,8 @@
     },
     "model-checking/kani": {
       "lists": [
-        "Rust"
+        "Rust",
+        "Devops"
       ],
       "metadata": {
         "id": 351882164,
@@ -259772,7 +259773,8 @@
     },
     "nvdriver/nvdriver": {
       "lists": [
-        "Machine Learning"
+        "Machine Learning",
+        "Rust"
       ],
       "metadata": {
         "id": 1474889702,
@@ -260570,7 +260572,10 @@
       }
     },
     "AMD-Ecosystem/moat": {
-      "lists": [],
+      "lists": [
+        "Machine Learning",
+        "Python"
+      ],
       "metadata": {
         "id": 1324851199,
         "name": "moat",
@@ -260590,7 +260595,9 @@
       "last_updated": "2026-12-12T18:15:01.014494+00:00"
     },
     "dunkman/Basalt-Ampere": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1490575347,
         "name": "Basalt-Ampere",
@@ -260610,7 +260617,11 @@
       "last_updated": "2026-12-12T18:15:01.431694+00:00"
     },
     "EngineersNeedArt/UHF": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "FFmpeg",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 439971574,
         "name": "UHF",
@@ -260630,7 +260641,10 @@
       "last_updated": "2026-12-12T18:15:01.813705+00:00"
     },
     "EngineersNeedArt/Phosphor3D": {
-      "lists": [],
+      "lists": [
+        "JavaScript",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 809774102,
         "name": "Phosphor3D",
@@ -260650,7 +260664,9 @@
       "last_updated": "2026-12-12T18:15:02.189515+00:00"
     },
     "sgl-project/sglang": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 740303686,
         "name": "sglang",
@@ -260670,7 +260686,10 @@
       "last_updated": "2026-12-12T18:15:02.614677+00:00"
     },
     "incoai/splash": {
-      "lists": [],
+      "lists": [
+        "Apple and M1 virtualization",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1376380844,
         "name": "splash",
@@ -260690,7 +260709,9 @@
       "last_updated": "2026-12-12T18:15:03.047377+00:00"
     },
     "jesdga95/basalt": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1407972121,
         "name": "basalt",
@@ -260710,7 +260731,9 @@
       "last_updated": "2026-12-12T18:15:03.440733+00:00"
     },
     "simplexai-labs/PolyStrata": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1407921380,
         "name": "PolyStrata",
@@ -260730,7 +260753,9 @@
       "last_updated": "2026-12-12T18:15:03.874696+00:00"
     },
     "NTSR-Division/cdj3k-emu": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1233907061,
         "name": "cdj3k-emu",
