@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T19:46:27.805597+00:00",
+  "last_updated": "2026-12-12T18:15:04.511879+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260568,6 +260568,186 @@
         "fetched_at": "2026-12-11T19:46:27.797516+00:00",
         "status": "ok"
       }
+    },
+    "AMD-Ecosystem/moat": {
+      "lists": [],
+      "metadata": {
+        "id": 1324851199,
+        "name": "moat",
+        "full_name": "AMD-Ecosystem/moat",
+        "description": "Porting popular CUDA projects to ROCm/HIP, one repository at a time. Driven by Claude.",
+        "url": "https://github.com/AMD-Ecosystem/moat",
+        "homepage": null,
+        "language": "Python",
+        "stars": 30,
+        "forks": 4,
+        "open_issues": 8,
+        "created_at": "2026-08-06T06:48:06Z",
+        "updated_at": "2026-12-12T18:07:56Z",
+        "pushed_at": "2026-12-11T03:58:04Z",
+        "starred_at": "2026-12-12T18:07:56Z"
+      },
+      "last_updated": "2026-12-12T18:15:01.014494+00:00"
+    },
+    "dunkman/Basalt-Ampere": {
+      "lists": [],
+      "metadata": {
+        "id": 1490575347,
+        "name": "Basalt-Ampere",
+        "full_name": "dunkman/Basalt-Ampere",
+        "description": "Standalone NVIDIA Ampere (sm_86) fork of Basalt-Ada (all 10 models, RTX 3090/3080/A6000)",
+        "url": "https://github.com/dunkman/Basalt-Ampere",
+        "homepage": "https://basalt.jgulfo.com",
+        "language": "C++",
+        "stars": 11,
+        "forks": 3,
+        "open_issues": 2,
+        "created_at": "2026-12-09T23:41:48Z",
+        "updated_at": "2026-12-12T17:46:49Z",
+        "pushed_at": "2026-12-11T20:31:37Z",
+        "starred_at": "2026-12-12T17:46:48Z"
+      },
+      "last_updated": "2026-12-12T18:15:01.431694+00:00"
+    },
+    "EngineersNeedArt/UHF": {
+      "lists": [],
+      "metadata": {
+        "id": 439971574,
+        "name": "UHF",
+        "full_name": "EngineersNeedArt/UHF",
+        "description": "A video player running on the Raspberry Pi - the program schedule in JSON format. Like having your own TV channel.",
+        "url": "https://github.com/EngineersNeedArt/UHF",
+        "homepage": "",
+        "language": "Python",
+        "stars": 11,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-12-19T21:27:57Z",
+        "updated_at": "2026-12-12T16:39:12Z",
+        "pushed_at": "2024-09-30T19:09:07Z",
+        "starred_at": "2026-12-12T16:39:11Z"
+      },
+      "last_updated": "2026-12-12T18:15:01.813705+00:00"
+    },
+    "EngineersNeedArt/Phosphor3D": {
+      "lists": [],
+      "metadata": {
+        "id": 809774102,
+        "name": "Phosphor3D",
+        "full_name": "EngineersNeedArt/Phosphor3D",
+        "description": "Experimenting with writing 80's era 3D code but in Javascript and with HTML5 Canvas acting as display buffer.",
+        "url": "https://github.com/EngineersNeedArt/Phosphor3D",
+        "homepage": null,
+        "language": "JavaScript",
+        "stars": 8,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2024-06-03T12:29:09Z",
+        "updated_at": "2026-12-12T16:37:12Z",
+        "pushed_at": "2026-11-22T04:51:36Z",
+        "starred_at": "2026-12-12T16:37:12Z"
+      },
+      "last_updated": "2026-12-12T18:15:02.189515+00:00"
+    },
+    "sgl-project/sglang": {
+      "lists": [],
+      "metadata": {
+        "id": 740303686,
+        "name": "sglang",
+        "full_name": "sgl-project/sglang",
+        "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+        "url": "https://github.com/sgl-project/sglang",
+        "homepage": "https://sglang.io",
+        "language": "Python",
+        "stars": 39747,
+        "forks": 11467,
+        "open_issues": 8513,
+        "created_at": "2024-01-08T04:15:52Z",
+        "updated_at": "2026-12-12T18:14:34Z",
+        "pushed_at": "2026-12-12T18:03:30Z",
+        "starred_at": "2026-12-12T12:37:15Z"
+      },
+      "last_updated": "2026-12-12T18:15:02.614677+00:00"
+    },
+    "incoai/splash": {
+      "lists": [],
+      "metadata": {
+        "id": 1376380844,
+        "name": "splash",
+        "full_name": "incoai/splash",
+        "description": "A local inference engine for Apple silicon, built around the model.",
+        "url": "https://github.com/incoai/splash",
+        "homepage": "https://inco.ai/blog/splash/",
+        "language": "C++",
+        "stars": 4028,
+        "forks": 401,
+        "open_issues": 342,
+        "created_at": "2026-09-18T20:01:48Z",
+        "updated_at": "2026-12-12T18:09:02Z",
+        "pushed_at": "2026-12-09T07:31:35Z",
+        "starred_at": "2026-12-12T12:33:52Z"
+      },
+      "last_updated": "2026-12-12T18:15:03.047377+00:00"
+    },
+    "jesdga95/basalt": {
+      "lists": [],
+      "metadata": {
+        "id": 1407972121,
+        "name": "basalt",
+        "full_name": "jesdga95/basalt",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "url": "https://github.com/jesdga95/basalt",
+        "homepage": "https://basaltllm.com",
+        "language": "C++",
+        "stars": 6377,
+        "forks": 1119,
+        "open_issues": 468,
+        "created_at": "2026-10-06T22:17:02Z",
+        "updated_at": "2026-12-12T18:12:53Z",
+        "pushed_at": "2026-12-12T18:02:56Z",
+        "starred_at": "2026-12-12T12:30:35Z"
+      },
+      "last_updated": "2026-12-12T18:15:03.440733+00:00"
+    },
+    "simplexai-labs/PolyStrata": {
+      "lists": [],
+      "metadata": {
+        "id": 1407921380,
+        "name": "PolyStrata",
+        "full_name": "simplexai-labs/PolyStrata",
+        "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
+        "url": "https://github.com/simplexai-labs/PolyStrata",
+        "homepage": "https://heylinger.com/docs/models/polystrata",
+        "language": "C++",
+        "stars": 2559,
+        "forks": 357,
+        "open_issues": 29,
+        "created_at": "2026-10-06T21:09:40Z",
+        "updated_at": "2026-12-12T18:13:10Z",
+        "pushed_at": "2026-12-12T13:58:42Z",
+        "starred_at": "2026-12-12T12:29:25Z"
+      },
+      "last_updated": "2026-12-12T18:15:03.874696+00:00"
+    },
+    "NTSR-Division/cdj3k-emu": {
+      "lists": [],
+      "metadata": {
+        "id": 1233907061,
+        "name": "cdj3k-emu",
+        "full_name": "NTSR-Division/cdj3k-emu",
+        "description": "An emulator for the Linux based CDJs in QEMU, with emulated SPI controls, jog LCD, USB, PC-LINK and Pro DJ Link network",
+        "url": "https://github.com/NTSR-Division/cdj3k-emu",
+        "homepage": "",
+        "language": "Rust",
+        "stars": 380,
+        "forks": 44,
+        "open_issues": 1,
+        "created_at": "2026-05-09T14:00:17Z",
+        "updated_at": "2026-12-11T21:26:34Z",
+        "pushed_at": "2026-12-11T22:23:25Z",
+        "starred_at": "2026-09-28T17:19:42Z"
+      },
+      "last_updated": "2026-12-12T18:15:04.511778+00:00"
     }
   },
   "last_processed_index": 0,
@@ -260577,5 +260757,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"202b677091a2c838aa7282a8c9982ca1c9d0a006a3960979cc881ded8116b58b\""
+  "profile_etag": "W/\"f452d459180ac26efcec54da5fc11a33a110dfb2332c8e3e43d82cc3b0e6ce53\""
 }
