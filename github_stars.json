@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T18:24:58.502751+00:00",
+  "last_updated": "2026-12-12T18:25:24.000005+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260592,7 +260592,15 @@
         "pushed_at": "2026-12-11T03:58:04Z",
         "starred_at": "2026-12-12T18:07:56Z"
       },
-      "last_updated": "2026-12-12T18:15:01.014494+00:00"
+      "last_updated": "2026-12-12T18:15:01.014494+00:00",
+      "readme": {
+        "path": "readmes/AMD-Ecosystem+moat+README.md",
+        "etag": "W/\"a306eb360eaaa3615c62d0a802f5de0bcfe4b1d2\"",
+        "sha": "a306eb360eaaa3615c62d0a802f5de0bcfe4b1d2",
+        "size": 50515,
+        "fetched_at": "2026-12-12T18:25:22.055996+00:00",
+        "status": "ok"
+      }
     },
     "dunkman/Basalt-Ampere": {
       "lists": [
@@ -260614,7 +260622,15 @@
         "pushed_at": "2026-12-11T20:31:37Z",
         "starred_at": "2026-12-12T17:46:48Z"
       },
-      "last_updated": "2026-12-12T18:15:01.431694+00:00"
+      "last_updated": "2026-12-12T18:15:01.431694+00:00",
+      "readme": {
+        "path": "readmes/dunkman+Basalt-Ampere+README.md",
+        "etag": "W/\"0cf6e18c215f644a8067e4501ff826f5dae61ff4\"",
+        "sha": "0cf6e18c215f644a8067e4501ff826f5dae61ff4",
+        "size": 11060,
+        "fetched_at": "2026-12-12T18:25:23.067205+00:00",
+        "status": "ok"
+      }
     },
     "EngineersNeedArt/UHF": {
       "lists": [
@@ -260638,7 +260654,15 @@
         "pushed_at": "2024-09-30T19:09:07Z",
         "starred_at": "2026-12-12T16:39:11Z"
       },
-      "last_updated": "2026-12-12T18:15:01.813705+00:00"
+      "last_updated": "2026-12-12T18:15:01.813705+00:00",
+      "readme": {
+        "path": "readmes/EngineersNeedArt+UHF+README.md",
+        "etag": "W/\"8895aeb90c4585cc8233f1de0f3584a578783a2a\"",
+        "sha": "8895aeb90c4585cc8233f1de0f3584a578783a2a",
+        "size": 3994,
+        "fetched_at": "2026-12-12T18:25:22.616247+00:00",
+        "status": "ok"
+      }
     },
     "EngineersNeedArt/Phosphor3D": {
       "lists": [
@@ -260661,7 +260685,15 @@
         "pushed_at": "2026-11-22T04:51:36Z",
         "starred_at": "2026-12-12T16:37:12Z"
       },
-      "last_updated": "2026-12-12T18:15:02.189515+00:00"
+      "last_updated": "2026-12-12T18:15:02.189515+00:00",
+      "readme": {
+        "path": "readmes/EngineersNeedArt+Phosphor3D+README.md",
+        "etag": "W/\"d0b0a2463527b667cede1b399d215b2381f1b6d6\"",
+        "sha": "d0b0a2463527b667cede1b399d215b2381f1b6d6",
+        "size": 5424,
+        "fetched_at": "2026-12-12T18:25:22.310918+00:00",
+        "status": "ok"
+      }
     },
     "sgl-project/sglang": {
       "lists": [
@@ -260683,7 +260715,15 @@
         "pushed_at": "2026-12-12T18:03:30Z",
         "starred_at": "2026-12-12T12:37:15Z"
       },
-      "last_updated": "2026-12-12T18:15:02.614677+00:00"
+      "last_updated": "2026-12-12T18:15:02.614677+00:00",
+      "readme": {
+        "path": "readmes/sgl-project+sglang+README.md",
+        "etag": "W/\"81cbca3fe2f2dc3f0f9f06ed24d2dab8f14f04d2\"",
+        "sha": "81cbca3fe2f2dc3f0f9f06ed24d2dab8f14f04d2",
+        "size": 9358,
+        "fetched_at": "2026-12-12T18:25:23.753319+00:00",
+        "status": "ok"
+      }
     },
     "incoai/splash": {
       "lists": [
@@ -260706,7 +260746,15 @@
         "pushed_at": "2026-12-09T07:31:35Z",
         "starred_at": "2026-12-12T12:33:52Z"
       },
-      "last_updated": "2026-12-12T18:15:03.047377+00:00"
+      "last_updated": "2026-12-12T18:15:03.047377+00:00",
+      "readme": {
+        "path": "readmes/incoai+splash+README.md",
+        "etag": "W/\"293d1ee040049b7818d2729e47e092543bf54a0b\"",
+        "sha": "293d1ee040049b7818d2729e47e092543bf54a0b",
+        "size": 9631,
+        "fetched_at": "2026-12-12T18:25:23.302536+00:00",
+        "status": "ok"
+      }
     },
     "jesdga95/basalt": {
       "lists": [
@@ -260728,7 +260776,15 @@
         "pushed_at": "2026-12-12T18:02:56Z",
         "starred_at": "2026-12-12T12:30:35Z"
       },
-      "last_updated": "2026-12-12T18:15:03.440733+00:00"
+      "last_updated": "2026-12-12T18:15:03.440733+00:00",
+      "readme": {
+        "path": "readmes/jesdga95+basalt+README.md",
+        "etag": "W/\"b19bf5ca3a44e72690ddfdef02ff253d0f327a77\"",
+        "sha": "b19bf5ca3a44e72690ddfdef02ff253d0f327a77",
+        "size": 11050,
+        "fetched_at": "2026-12-12T18:25:23.537374+00:00",
+        "status": "ok"
+      }
     },
     "simplexai-labs/PolyStrata": {
       "lists": [
@@ -260750,7 +260806,15 @@
         "pushed_at": "2026-12-12T13:58:42Z",
         "starred_at": "2026-12-12T12:29:25Z"
       },
-      "last_updated": "2026-12-12T18:15:03.874696+00:00"
+      "last_updated": "2026-12-12T18:15:03.874696+00:00",
+      "readme": {
+        "path": "readmes/simplexai-labs+PolyStrata+README.md",
+        "etag": "W/\"95502c80e7b92949d38461e8b69cdc422fba1fe9\"",
+        "sha": "95502c80e7b92949d38461e8b69cdc422fba1fe9",
+        "size": 34383,
+        "fetched_at": "2026-12-12T18:25:23.997805+00:00",
+        "status": "ok"
+      }
     },
     "NTSR-Division/cdj3k-emu": {
       "lists": [
@@ -260772,7 +260836,15 @@
         "pushed_at": "2026-12-11T22:23:25Z",
         "starred_at": "2026-09-28T17:19:42Z"
       },
-      "last_updated": "2026-12-12T18:15:04.511778+00:00"
+      "last_updated": "2026-12-12T18:15:04.511778+00:00",
+      "readme": {
+        "path": "readmes/NTSR-Division+cdj3k-emu+README.md",
+        "etag": "W/\"001a9b5005601d92ff99c8a008362aaf476c2e0d\"",
+        "sha": "001a9b5005601d92ff99c8a008362aaf476c2e0d",
+        "size": 19116,
+        "fetched_at": "2026-12-12T18:25:22.858395+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
