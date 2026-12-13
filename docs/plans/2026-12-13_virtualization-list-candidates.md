@@ -1,0 +1,124 @@
+# Virtualization list candidates (2026-12-13)
+
+Picked by matching your starred repos' names and descriptions against virtualization terms
+(VM, hypervisor, QEMU, KVM, Proxmox, Vagrant, microVM, Firecracker, Virtualization.framework and similar),
+then removing obvious misses by hand. Nothing has been added to any GitHub list.
+
+## Likely fits (93)
+
+- `abiosoft/colima` (already in Apple and M1 virtualization): Container runtimes on macOS (and Linux) with minimal setup
+- `afbjorklund/lima-gui` (already in Apple and M1 virtualization): Making a GUI for lima VM
+- `AlchemillaHQ/Sylve`: Lightweight GUI for managing Bhyve, Jails, ZFS, networking, and more on FreeBSD
+- `AnErrupTion/Virtainer` (already in Apple and M1 virtualization): QEMU script supporting Linux, Windows and macOS guests
+- `antmicro/kvm-aosp-jetson-nano`: 
+- `apple/container` (already in Apple and M1 virtualization): A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is
+- `AsahiLinux/muvm` (already in Apple and M1 virtualization): muvm - run programs from your system in a microVM
+- `beriberikix/usb-macos-vm` (already in Apple and M1 virtualization): USB passthrough on macOS 27 (VZUSBPassthroughDevice): capture a debug probe from the host and drive
+- `billyan2018/vagrant-qemu`: A vagrant plugin/provider to manage QEMU virtual machines works on Apple Silicon / m1
+- `bobuhiro11/gokvm`: KVM based tiny x86 hypervisor written in pure golang, which can boot Linux
+- `canonical/lxd`: Powerful system container and virtual machine manager
+- `canonical/multipass`: Multipass orchestrates virtual Ubuntu instances
+- `chef/bento`: Packer templates for building minimal Vagrant baseboxes for multiple platforms
+- `cirruslabs/tart` (already in Apple and M1 virtualization): macOS and Linux VMs on Apple Silicon to use in CI and other automations
+- `cloud-hypervisor/cloud-hypervisor`: A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memory and device hotplu
+- `Code-Hex/vz` (already in Apple and M1 virtualization): Create virtual machines and run Linux-based operating systems in Go using Apple Virtualization.frame
+- `community-scripts/ProxmoxVE`: Proxmox VE Helper-Scripts (Community Edition)
+- `containers/krunkit` (already in Apple and M1 virtualization): Launch configurable virtual machines with libkrun
+- `containers/krunvm`: Create microVMs from OCI images
+- `containers/libkrun` (already in Apple and M1 virtualization): A dynamic library providing Virtualization-based process isolation capabilities
+- `danielhoherd/vagrant-playground`: Various Vagrant files and configs
+- `edera-dev/krata`: krata is a Xen control plane in Rust.
+- `edera-dev/xen-oci`: Deploy the Xen Hypervisor using OCI
+- `evansm7/vftool` (already in Apple and M1 virtualization): A simple macOS Virtualisation.framework wrapper
+- `falafalafala1668/vf_macOS` (already in Apple and M1 virtualization): Command-line macOS Virtual Machine on Apple Silicon
+- `firecracker-microvm/firecracker`: Secure and fast microVMs for serverless computing.
+- `firecracker-microvm/firecracker-containerd`: firecracker-containerd enables containerd to manage containers as Firecracker microVMs
+- `foxlet/macOS-Simple-KVM`: Tools to set up a quick macOS VM in QEMU, accelerated by KVM.
+- `framna-dk/tartelet` (already in Apple and M1 virtualization): ⚙️💻 A macOS app that makes it a breeze to manage multiple GitHub Actions runners in ephemeral virtua
+- `fzakaria/rewindvm`: Deterministic Linux VMs you can scrub, rewind and fork. Find and replay flaky builds and tests.
+- `gnif/LookingGlass`: An extremely low latency KVMFR (KVM FrameRelay) implementation for guests with VGA PCI Passthrough.
+- `google/crosvm`: The Chrome OS Virtual Machine Monitor - Mirror of https://chromium.googlesource.com/crosvm/crosvm/
+- `hashicorp/vagrant`: Vagrant is a tool for building and distributing development environments.
+- `hostinger/fireactions`: BYOM (Bring Your Own Metal) and run self-hosted GitHub runners in ephemeral, fast and secure Firecra
+- `hyperlight-dev/hyperlight`: Hyperlight is a lightweight Virtual Machine Manager (VMM) designed to be embedded within application
+- `hyperlight-dev/hyperlight-wasm`: hyperlight-wasm is a rust library crate that enables Wasm Modules and components to be run inside li
+- `insidegui/VirtualBuddy` (already in Apple and M1 virtualization): Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1,
+- `kata-containers/kata-containers`: Kata Containers is an open source project and community working to build a standard implementation o
+- `KhaosT/MacVM` (already in Apple and M1 virtualization): macOS VM for Apple Silicon using Virtualization API
+- `khoi/sand` (already in Apple and M1 virtualization): Self-hosted Github Runner on ephemeral macOS VMs on Apple Silicon
+- `kholia/OSX-KVM` (already in Apple and M1 virtualization): Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (pai
+- `khronokernel/VirtualApple` (already in Apple and M1 virtualization): Work with macOS VMs using Virtualization
+- `knazarov/homebrew-qemu-virgl`: A homebrew tap for qemu with support for 3d accelerated guests
+- `kubevirt/kubevirt`: Kubernetes Virtualization API and runtime in order to define and manage virtual machines.
+- `libguestfs/libguestfs`: library and tools for accessing and modifying virtual machine disk images.  PLEASE DO NOT USE GITHUB
+- `libkrun/krunkit` (already in Apple and M1 virtualization): Launch configurable virtual machines with libkrun
+- `libkrun/krunvm`: Create microVMs from OCI images
+- `libkrun/libkrun` (already in Apple and M1 virtualization): A dynamic library providing Virtualization-based process isolation capabilities
+- `lima-vm/lima` (already in Apple and M1 virtualization): Linux virtual machines, with a focus on running containers
+- `lima-vm/socket_vmnet` (already in Apple and M1 virtualization): vmnet.framework support for unmodified rootless QEMU (no dependency on VDE)
+- `lima-vm/sshocker`: ssh + reverse sshfs + port forwarder, in Docker-like CLI (predecessor of Lima)
+- `linuxkit/virtsock`: Go bindings for virtio and Hyper-V sockets
+- `liquidmetal-dev/flintlock`: Lock, Stock, and Two Smoking MicroVMs. Create and manage the lifecycle of MicroVMs backed by contain
+- `losfair/bake`: Bake microVMs into standalone executables
+- `luchina-gabriel/OSX-PROXMOX` (already in Apple and M1 virtualization): Voilà, install macOS on ANY Computer! This is really and magic easiest way! PVE 7.XX ~ 8.XX Support
+- `lxc/incus`: Powerful system container and virtual machine manager
+- `lxc/incus-os`: Immutable Linux OS to run Incus
+- `M2Team/NanaBox`: The third-party lightweight XAML-based out-of-box-experience oriented Hyper-V virtualization softwar
+- `microsoft/dotnet-computevirtualization`: Sample class library for interfacing with Windows host compute service.
+- `ming900518/macOS-Virtual-Machine` (already in Apple and M1 virtualization): A ARM macOS Virtual Machine.
+- `nanvix/nanvix`: Lightweight Sandbox Powered by a Purpose-Built VM and OS
+- `naveenrajm7/vagrant_utm` (already in Apple and M1 virtualization): UTM provider for Vagrant
+- `neutral-engineering/fcghar`: firecracker github action runner
+- `newsnowlabs/runcvm`: RunCVM (Run Container VM) is an open-source Docker container runtime, for launching standard contain
+- `openai/orchard` (already in Apple and M1 virtualization): Orchestrator for running Tart Virtual Machines on a cluster of Apple Silicon devices
+- `openai/tart` (already in Apple and M1 virtualization): macOS and Linux VMs on Apple Silicon to use in CI and other automations
+- `openai/vetu`: Create, publish and virtualize ephemeral Linux VMs with ease
+- `openstack/virtualbmc`: A virtual BMC for controlling virtual machines using IPMI commands. Mirror of code maintained at ope
+- `osvaldotoja/benchmarking-qemu-m1`: Benchmarking the impact of using qemu for Docker in M1
+- `ottomatica/slim`: Build and run tiny vms from Dockerfiles. Small and sleek.
+- `pimox/pimox7`: Proxmox V7 for Raspberry Pi
+- `PlagueHO/LabBuilder`: PowerShell Module for building a Hyper-V Lab environment from a simple XML configuration file.
+- `ppggff/vagrant-qemu` (already in Apple and M1 virtualization): Use Vagrant to manage machines using QEMU. Test with Apple Silicon / M1 and CentOS aarch64 image
+- `purpleidea/oh-my-vagrant`: An easy to manipulate development environment for using vagrant with puppet, docker and more!
+- `purpleidea/vagrant-builder`: an elegant method for making base images for vagrant-libvirt
+- `qemu/qemu` (already in Apple and M1 virtualization): Official QEMU mirror. Please see https://www.qemu.org/contribute/ for how to submit changes to QEMU.
+- `quickemu-project/quickemu` (already in Apple and M1 virtualization): Quickly create and run optimised Windows, macOS and Linux virtual machines
+- `rust-vmm/mshv`: Crates for Microsoft Hypervisor ioctls and bindings
+- `s-u/macosvm` (already in Apple and M1 virtualization): Tool for running macOS guest virtual machines in macOS 12 host or higher on arm64 Macs (Apple Silico
+- `saagarjha/VirtualApple`: Work with macOS VMs using Virtualization
+- `sickcodes/Docker-OSX` (already in Apple and M1 virtualization): Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security
+- `staralt/dxgkrnl-dkms`: GPU-P (dxgkrnl) on Hyper-V Linux VM with Latest Kernel
+- `tech-otaku/vmware-vm` (already in Apple and M1 virtualization): Create a VMware Fusion virtual machine on a macOS host and install a guest OS.
+- `therealchjones/mkmacvm` (already in Apple and M1 virtualization): Build a simple macOS virtual machine for Parallels Desktop without interaction
+- `utmapp/UTM` (already in Apple and M1 virtualization): Virtual machines for iOS and macOS
+- `vagrant-libvirt/vagrant-libvirt`: Vagrant provider for libvirt.
+- `varnish/tinykvm`: VMM for native-performance sandboxing
+- `virt-manager/virt-manager`: Desktop tool for managing virtual machines via libvirt
+- `virtio-win/kvm-guest-drivers-windows`: Windows paravirtualized drivers for QEMU\KVM
+- `wlfogle/linux-gaming-vm-toolkit`: Complete toolkit for Linux gaming VMs with GPU passthrough and VFIO
+- `yep/virtualOS` (already in Apple and M1 virtualization): macOS Virtual Machine using Virtualization.framework
+- `zchee/go-vmnet` (already in Apple and M1 virtualization): Go package of the macOS vmnet.framework for virtual machines to read and write packets
+- `zerobootdev/zeroboot`: Sub-millisecond VM sandboxes for AI agents via copy-on-write forking
+
+## Borderline: containers, labs or tools that use VMs (20)
+
+- `AdaptiveScale/lxdui`: LXDUI is a web UI for the native Linux container technology LXD/LXC
+- `Avature/lxd-image-server`: Creates, manages and mirrors a simplestreams lxd image server on top of nginx.
+- `BITespresso/createinstalliso` (already in Apple and M1 virtualization): Creates a bootable ISO image from a macOS installer application. This image can then be used to inst
+- `dorssel/usbipd-win`: Windows software for sharing locally connected USB devices to other machines, including Hyper-V gues
+- `DushanthaS/kubernetes-the-hard-way-on-proxmox`: Bootstrap Kubernetes the hard way on Proxmox. No scripts.
+- `edeloya/ChromeOS-Terminal-LXC-LXD`: Guide to using other Linux containers with ChromeOS's Terminal (Crostini)
+- `leaningtech/webvm`: Virtual Machine for the Web
+- `lxc/distrobuilder`: System container image builder for LXC and Incus
+- `mandiant/commando-vm`: Complete Mandiant Offensive VM (Commando VM), a fully customizable Windows-based pentesting virtual
+- `mandiant/flare-vm`: A collection of software installations scripts for Windows systems that allows you to easily setup a
+- `MarginResearch/cannoli`: High-performance QEMU memory and instruction tracing
+- `MottainaiCI/lxd-compose`: LXD Compose
+- `MottainaiCI/simplestreams-builder`: LXC/LXD/Incus Simplestreams Tree Builder
+- `nestybox/sysbox`: An open-source, next-generation "runc" that empowers rootless containers to run workloads such as Sy
+- `ptrsr/pi-ci`: Prepare Raspberry Pi 3, 4 & 5 configurations using a virtual machine.
+- `shogunlab/awesome-hyper-v-exploitation`: A curated list of Hyper-V exploitation resources, fuzzing and vulnerability research.
+- `techiescamp/vagrant-kubeadm-kubernetes`: Vagrantfile & Scripts to setup Kubernetes Cluster using Kubeadm for CKA, CKAD and CKS practice envir
+- `terraform-lxd/terraform-provider-lxd`: LXD Resource provider for Terraform
+- `ublue-os/blincus`: Rapid Development Environments With Incus
+- `weaveworks/footloose`: Container Machines - Containers that look like Virtual Machines

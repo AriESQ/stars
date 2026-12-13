@@ -132,3 +132,20 @@ with stable ids, no page-41 limit). Worth checking as part of either path.
 Suggested order: fix #32 (with its "only replace when every list scraped completely" guard)
 before renaming or merging anything, then #33 and #31. Otherwise each list change leaves
 residue that needs manual cleanup.
+
+## 5. A Virtualization list (added 2026-12-13)
+
+"Apple and M1 virtualization" (266 repos) is mostly general macOS tools; only about 40 of
+its repos are about VMs. Across all stars, 93 repos look like clear virtualization fits and
+20 more are borderline (see `2026-12-13_virtualization-list-candidates.md`). 37 of the 93
+are already in the Apple list; the other 56 are spread across Devops, Docker and OCI
+containers, Windows, DIY and others, or have no list.
+
+Suggested shape:
+
+1. Free one slot, for example by merging Serverless (9 repos) into AWS.
+2. Rename "Apple and M1 virtualization" to "macOS", since that's what it holds.
+3. Create "Virtualization" and add the reviewed candidates. Mac VM tools can sit in both.
+
+Steps 2 and 3 hit the append-only tag problem (#32): after the rename, every repo keeps the
+old name in `github_stars.json` until it's rewritten once by hand or #32 is fixed.
