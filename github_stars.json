@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T17:54:20.669175+00:00",
+  "last_updated": "2026-12-13T17:54:46.068734+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261276,7 +261276,15 @@
         "pushed_at": "2026-11-30T18:34:19Z",
         "starred_at": "2026-12-13T15:36:58Z"
       },
-      "last_updated": "2026-12-13T17:45:01.044868+00:00"
+      "last_updated": "2026-12-13T17:45:01.044868+00:00",
+      "readme": {
+        "path": "readmes/sdosenn+TeletextRecoveReese+README.md",
+        "etag": "W/\"74be4a5129b650884c9108612d595f6b3d6eaa52\"",
+        "sha": "74be4a5129b650884c9108612d595f6b3d6eaa52",
+        "size": 12326,
+        "fetched_at": "2026-12-13T17:54:46.066301+00:00",
+        "status": "ok"
+      }
     },
     "sdosenn/OxideRF": {
       "lists": [
@@ -261298,7 +261306,15 @@
         "pushed_at": "2026-11-02T10:17:48Z",
         "starred_at": "2026-12-13T15:36:13Z"
       },
-      "last_updated": "2026-12-13T17:45:01.377610+00:00"
+      "last_updated": "2026-12-13T17:45:01.377610+00:00",
+      "readme": {
+        "path": "readmes/sdosenn+OxideRF+README.md",
+        "etag": "W/\"616603c8537e1ac74176f9fd05e2e55ea1357975\"",
+        "sha": "616603c8537e1ac74176f9fd05e2e55ea1357975",
+        "size": 8685,
+        "fetched_at": "2026-12-13T17:54:45.753066+00:00",
+        "status": "ok"
+      }
     },
     "jnidzwetzki/pg-lock-tracer": {
       "lists": [
@@ -261322,7 +261338,15 @@
         "pushed_at": "2026-12-13T08:00:42Z",
         "starred_at": "2026-12-13T13:06:42Z"
       },
-      "last_updated": "2026-12-13T17:45:01.729164+00:00"
+      "last_updated": "2026-12-13T17:45:01.729164+00:00",
+      "readme": {
+        "path": "readmes/jnidzwetzki+pg-lock-tracer+README.md",
+        "etag": "W/\"e8a8d740e4dce8e921cfdd286afff989727fe32f\"",
+        "sha": "e8a8d740e4dce8e921cfdd286afff989727fe32f",
+        "size": 14597,
+        "fetched_at": "2026-12-13T17:54:45.371283+00:00",
+        "status": "ok"
+      }
     },
     "daijro/camoucat": {
       "lists": [
@@ -261344,7 +261368,15 @@
         "pushed_at": "2026-12-13T15:12:24Z",
         "starred_at": "2026-05-17T00:01:02Z"
       },
-      "last_updated": "2026-12-13T17:45:02.243428+00:00"
+      "last_updated": "2026-12-13T17:45:02.243428+00:00",
+      "readme": {
+        "path": "readmes/daijro+camoucat+README.md",
+        "etag": "W/\"716012588ce6f508bbe7bd9efc5e6eff9d8037a3\"",
+        "sha": "716012588ce6f508bbe7bd9efc5e6eff9d8037a3",
+        "size": 56129,
+        "fetched_at": "2026-12-13T17:54:45.058608+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
