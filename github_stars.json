@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T05:07:52.370482+00:00",
+  "last_updated": "2026-12-13T17:45:02.243504+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261254,6 +261254,86 @@
         "fetched_at": "2026-12-13T05:07:50.067186+00:00",
         "status": "ok"
       }
+    },
+    "sdosenn/TeletextRecoveReese": {
+      "lists": [],
+      "metadata": {
+        "id": 1350163241,
+        "name": "TeletextRecoveReese",
+        "full_name": "sdosenn/TeletextRecoveReese",
+        "description": "Cross-platform workstation for teletext recovery",
+        "url": "https://github.com/sdosenn/TeletextRecoveReese",
+        "homepage": "",
+        "language": "C#",
+        "stars": 10,
+        "forks": 3,
+        "open_issues": 12,
+        "created_at": "2026-08-29T01:04:42Z",
+        "updated_at": "2026-12-13T15:36:59Z",
+        "pushed_at": "2026-11-30T18:34:19Z",
+        "starred_at": "2026-12-13T15:36:58Z"
+      },
+      "last_updated": "2026-12-13T17:45:01.044868+00:00"
+    },
+    "sdosenn/OxideRF": {
+      "lists": [],
+      "metadata": {
+        "id": 1437697436,
+        "name": "OxideRF",
+        "full_name": "sdosenn/OxideRF",
+        "description": "Cross platform PAL VHS RF decoder",
+        "url": "https://github.com/sdosenn/OxideRF",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 5,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-10-28T22:30:24Z",
+        "updated_at": "2026-12-13T15:36:14Z",
+        "pushed_at": "2026-11-02T10:17:48Z",
+        "starred_at": "2026-12-13T15:36:13Z"
+      },
+      "last_updated": "2026-12-13T17:45:01.377610+00:00"
+    },
+    "jnidzwetzki/pg-lock-tracer": {
+      "lists": [],
+      "metadata": {
+        "id": 582971409,
+        "name": "pg-lock-tracer",
+        "full_name": "jnidzwetzki/pg-lock-tracer",
+        "description": "An eBPF based lock tracer for PostgreSQL",
+        "url": "https://github.com/jnidzwetzki/pg-lock-tracer",
+        "homepage": "https://pypi.org/project/pg-lock-tracer/",
+        "language": "Python",
+        "stars": 175,
+        "forks": 20,
+        "open_issues": 0,
+        "created_at": "2022-12-28T11:38:41Z",
+        "updated_at": "2026-12-13T13:06:42Z",
+        "pushed_at": "2026-12-13T08:00:42Z",
+        "starred_at": "2026-12-13T13:06:42Z"
+      },
+      "last_updated": "2026-12-13T17:45:01.729164+00:00"
+    },
+    "daijro/camoucat": {
+      "lists": [],
+      "metadata": {
+        "id": 834082440,
+        "name": "camoucat",
+        "full_name": "daijro/camoucat",
+        "description": "\ud83d\udc31 Anti-detect browser based on Mozilla's Firefox",
+        "url": "https://github.com/daijro/camoucat",
+        "homepage": "https://camoubrowser.com",
+        "language": "C",
+        "stars": 14456,
+        "forks": 1294,
+        "open_issues": 121,
+        "created_at": "2024-07-26T11:31:27Z",
+        "updated_at": "2026-12-13T17:45:00Z",
+        "pushed_at": "2026-12-13T15:12:24Z",
+        "starred_at": "2026-05-17T00:01:02Z"
+      },
+      "last_updated": "2026-12-13T17:45:02.243428+00:00"
     }
   },
   "last_processed_index": 0,
@@ -261263,5 +261343,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"2e35b3d20d871cea91a39a348fc185fe072772376cd9d7973fe18d3e82f9b280\""
+  "profile_etag": "W/\"8ea1728a70480feb64eed4ad68231f331bf58822e5e84e9a43c1b58a8408146d\""
 }
