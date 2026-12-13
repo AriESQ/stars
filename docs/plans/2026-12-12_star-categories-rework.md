@@ -149,3 +149,19 @@ Suggested shape:
 
 Steps 2 and 3 hit the append-only tag problem (#32): after the rename, every repo keeps the
 old name in `github_stars.json` until it's rewritten once by hand or #32 is fixed.
+
+## 6. Managing stars and lists through the API (added 2026-12-13)
+
+- **Stars (star or unstar a repo):** REST `PUT`/`DELETE /user/starred/{owner}/{repo}`.
+  GitHub's docs list fine-grained tokens with "Starring" (write) user permission and
+  "Metadata" (read).
+- **Star lists:** no REST API. GraphQL has `createUserList`, `updateUserList`,
+  `deleteUserList` and `updateUserListsForItem`. Per community reports (discussion #8293,
+  July 2026, and the github-star-organizer project), these need a **classic** token with the
+  `user` scope and reject fine-grained tokens. `updateUserListsForItem` replaces an item's
+  whole list membership, so a script must send the existing lists plus the new one.
+- **This repo's workflows only use `secrets.GITHUB_TOKEN`**, the automatic Actions token.
+  It is scoped to this repository and can't change your stars or lists. Any write needs a
+  new token: run a script locally with a classic `user`-scope token, or store one as a
+  separate Actions secret. The `user` scope also covers your profile, follows and email
+  settings, so a local, short-lived token is the narrower choice.
