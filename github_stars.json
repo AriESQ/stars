@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T18:25:24.000005+00:00",
+  "last_updated": "2026-12-13T04:57:52.970155+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260845,6 +260845,266 @@
         "fetched_at": "2026-12-12T18:25:22.858395+00:00",
         "status": "ok"
       }
+    },
+    "UniFy-Endpoint/Android-Enterprise-Baseline": {
+      "lists": [],
+      "metadata": {
+        "id": 1216076577,
+        "name": "Android-Enterprise-Baseline",
+        "full_name": "UniFy-Endpoint/Android-Enterprise-Baseline",
+        "description": "Android Enterprise baseline policies and deployment guides for Microsoft Intune",
+        "url": "https://github.com/UniFy-Endpoint/Android-Enterprise-Baseline",
+        "homepage": null,
+        "language": null,
+        "stars": 15,
+        "forks": 4,
+        "open_issues": 0,
+        "created_at": "2026-04-20T14:41:57Z",
+        "updated_at": "2026-12-13T04:32:08Z",
+        "pushed_at": "2026-07-03T10:11:03Z",
+        "starred_at": "2026-12-13T04:32:08Z"
+      },
+      "last_updated": "2026-12-13T04:57:48.910928+00:00"
+    },
+    "SludgeGirl/cis-benchmarks": {
+      "lists": [],
+      "metadata": {
+        "id": 790658299,
+        "name": "cis-benchmarks",
+        "full_name": "SludgeGirl/cis-benchmarks",
+        "description": null,
+        "url": "https://github.com/SludgeGirl/cis-benchmarks",
+        "homepage": null,
+        "language": null,
+        "stars": 8,
+        "forks": 1,
+        "open_issues": 0,
+        "created_at": "2024-04-23T09:35:18Z",
+        "updated_at": "2026-12-13T04:25:14Z",
+        "pushed_at": "2024-04-23T09:54:33Z",
+        "starred_at": "2026-12-13T04:25:13Z"
+      },
+      "last_updated": "2026-12-13T04:57:49.209228+00:00"
+    },
+    "pirc-dev/pirc": {
+      "lists": [],
+      "metadata": {
+        "id": 1453812497,
+        "name": "pirc",
+        "full_name": "pirc-dev/pirc",
+        "description": "Remote control for pi, the coding agent: every session on every machine, on your phone.",
+        "url": "https://github.com/pirc-dev/pirc",
+        "homepage": "https://pirc.dev",
+        "language": "TypeScript",
+        "stars": 6,
+        "forks": 2,
+        "open_issues": 2,
+        "created_at": "2026-11-11T10:07:39Z",
+        "updated_at": "2026-12-13T04:03:44Z",
+        "pushed_at": "2026-12-12T23:54:37Z",
+        "starred_at": "2026-12-13T04:03:44Z"
+      },
+      "last_updated": "2026-12-13T04:57:49.587105+00:00"
+    },
+    "pywinauto/pywinauto": {
+      "lists": [],
+      "metadata": {
+        "id": 36223210,
+        "name": "pywinauto",
+        "full_name": "pywinauto/pywinauto",
+        "description": "Windows GUI Automation with Python (based on text properties)",
+        "url": "https://github.com/pywinauto/pywinauto",
+        "homepage": "http://pywinauto.github.io/",
+        "language": "Python",
+        "stars": 6501,
+        "forks": 804,
+        "open_issues": 527,
+        "created_at": "2015-05-25T09:50:40Z",
+        "updated_at": "2026-12-13T02:00:29Z",
+        "pushed_at": "2026-11-08T16:40:46Z",
+        "starred_at": "2026-12-13T02:00:05Z"
+      },
+      "last_updated": "2026-12-13T04:57:49.901735+00:00"
+    },
+    "FlaUI/FlaUI": {
+      "lists": [],
+      "metadata": {
+        "id": 56126671,
+        "name": "FlaUI",
+        "full_name": "FlaUI/FlaUI",
+        "description": "UI automation library for .Net",
+        "url": "https://github.com/FlaUI/FlaUI",
+        "homepage": "",
+        "language": "C#",
+        "stars": 3248,
+        "forks": 452,
+        "open_issues": 254,
+        "created_at": "2016-04-13T06:25:32Z",
+        "updated_at": "2026-12-13T01:59:46Z",
+        "pushed_at": "2026-08-13T21:45:21Z",
+        "starred_at": "2026-12-13T01:59:45Z"
+      },
+      "last_updated": "2026-12-13T04:57:50.254175+00:00"
+    },
+    "microsoft/WinAppDriver": {
+      "lists": [],
+      "metadata": {
+        "id": 54308403,
+        "name": "WinAppDriver",
+        "full_name": "microsoft/WinAppDriver",
+        "description": "Windows Application Driver",
+        "url": "https://github.com/microsoft/WinAppDriver",
+        "homepage": null,
+        "language": "C#",
+        "stars": 4053,
+        "forks": 1416,
+        "open_issues": 1152,
+        "created_at": "2016-03-20T08:48:45Z",
+        "updated_at": "2026-12-13T01:59:24Z",
+        "pushed_at": "2025-04-14T05:15:46Z",
+        "starred_at": "2026-12-13T01:59:24Z"
+      },
+      "last_updated": "2026-12-13T04:57:50.568535+00:00"
+    },
+    "AutomateThePlanet/appium-novawindows-driver": {
+      "lists": [],
+      "metadata": {
+        "id": 955300010,
+        "name": "appium-novawindows-driver",
+        "full_name": "AutomateThePlanet/appium-novawindows-driver",
+        "description": null,
+        "url": "https://github.com/AutomateThePlanet/appium-novawindows-driver",
+        "homepage": null,
+        "language": "TypeScript",
+        "stars": 84,
+        "forks": 14,
+        "open_issues": 24,
+        "created_at": "2025-03-26T12:32:14Z",
+        "updated_at": "2026-12-13T01:59:02Z",
+        "pushed_at": "2026-10-24T17:40:40Z",
+        "starred_at": "2026-12-13T01:59:02Z"
+      },
+      "last_updated": "2026-12-13T04:57:50.930899+00:00"
+    },
+    "appium/appium": {
+      "lists": [],
+      "metadata": {
+        "id": 7530570,
+        "name": "appium",
+        "full_name": "appium/appium",
+        "description": "Cross-platform automation framework for all kinds of apps, built on top of the W3C WebDriver protocol",
+        "url": "https://github.com/appium/appium",
+        "homepage": "http://appium.io/",
+        "language": "TypeScript",
+        "stars": 22326,
+        "forks": 6306,
+        "open_issues": 53,
+        "created_at": "2013-01-09T22:49:50Z",
+        "updated_at": "2026-12-13T04:17:09Z",
+        "pushed_at": "2026-12-13T00:04:46Z",
+        "starred_at": "2026-12-13T01:58:26Z"
+      },
+      "last_updated": "2026-12-13T04:57:51.265316+00:00"
+    },
+    "appium/appium-wincore-driver": {
+      "lists": [],
+      "metadata": {
+        "id": 1183525727,
+        "name": "appium-wincore-driver",
+        "full_name": "appium/appium-wincore-driver",
+        "description": "Appium driver for Windows desktop UI automation \u2014 supports UWP, WinForms, WPF, and Win32 apps via Windows UI Automation APIs.",
+        "url": "https://github.com/appium/appium-wincore-driver",
+        "homepage": "https://appium.github.io/appium-wincore-driver/",
+        "language": "TypeScript",
+        "stars": 18,
+        "forks": 7,
+        "open_issues": 7,
+        "created_at": "2026-03-16T17:38:08Z",
+        "updated_at": "2026-12-12T23:18:47Z",
+        "pushed_at": "2026-12-12T14:35:44Z",
+        "starred_at": "2026-12-12T23:18:46Z"
+      },
+      "last_updated": "2026-12-13T04:57:51.599967+00:00"
+    },
+    "microsoft/UFO": {
+      "lists": [],
+      "metadata": {
+        "id": 740316987,
+        "name": "UFO",
+        "full_name": "microsoft/UFO",
+        "description": "UFO\u00b3: Weaving the Digital Agent Galaxy",
+        "url": "https://github.com/microsoft/UFO",
+        "homepage": "https://microsoft.github.io/UFO/",
+        "language": "Python",
+        "stars": 10287,
+        "forks": 1100,
+        "open_issues": 101,
+        "created_at": "2024-01-08T05:07:52Z",
+        "updated_at": "2026-12-13T04:07:51Z",
+        "pushed_at": "2026-10-30T21:40:57Z",
+        "starred_at": "2026-12-12T23:17:06Z"
+      },
+      "last_updated": "2026-12-13T04:57:51.935809+00:00"
+    },
+    "mediar-ai/terminator": {
+      "lists": [],
+      "metadata": {
+        "id": 964314175,
+        "name": "terminator",
+        "full_name": "mediar-ai/terminator",
+        "description": "playwright for windows computer use ",
+        "url": "https://github.com/mediar-ai/terminator",
+        "homepage": "https://t8r.tech/",
+        "language": "Rust",
+        "stars": 1681,
+        "forks": 218,
+        "open_issues": 10,
+        "created_at": "2025-04-11T02:48:04Z",
+        "updated_at": "2026-12-12T23:16:27Z",
+        "pushed_at": "2026-06-02T01:03:12Z",
+        "starred_at": "2026-12-12T23:16:26Z"
+      },
+      "last_updated": "2026-12-13T04:57:52.299189+00:00"
+    },
+    "CursorTouch/Windows-MCP": {
+      "lists": [],
+      "metadata": {
+        "id": 982517950,
+        "name": "Windows-MCP",
+        "full_name": "CursorTouch/Windows-MCP",
+        "description": "MCP Server for Computer Use in Windows",
+        "url": "https://github.com/CursorTouch/Windows-MCP",
+        "homepage": "",
+        "language": "Python",
+        "stars": 12840,
+        "forks": 1382,
+        "open_issues": 69,
+        "created_at": "2025-05-13T02:27:53Z",
+        "updated_at": "2026-12-13T04:15:05Z",
+        "pushed_at": "2026-12-10T16:33:39Z",
+        "starred_at": "2026-12-12T23:13:39Z"
+      },
+      "last_updated": "2026-12-13T04:57:52.644782+00:00"
+    },
+    "McFredward/TableTop-Beamer": {
+      "lists": [],
+      "metadata": {
+        "id": 1191871839,
+        "name": "TableTop-Beamer",
+        "full_name": "McFredward/TableTop-Beamer",
+        "description": "Atmospheric projection mapping for tabletop board games.",
+        "url": "https://github.com/McFredward/TableTop-Beamer",
+        "homepage": "",
+        "language": "JavaScript",
+        "stars": 321,
+        "forks": 16,
+        "open_issues": 1,
+        "created_at": "2026-03-25T17:05:22Z",
+        "updated_at": "2026-12-13T04:51:32Z",
+        "pushed_at": "2026-12-11T23:02:21Z",
+        "starred_at": "2026-12-12T22:16:13Z"
+      },
+      "last_updated": "2026-12-13T04:57:52.970053+00:00"
     }
   },
   "last_processed_index": 0,
@@ -260854,5 +261114,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"f452d459180ac26efcec54da5fc11a33a110dfb2332c8e3e43d82cc3b0e6ce53\""
+  "profile_etag": "W/\"2e35b3d20d871cea91a39a348fc185fe072772376cd9d7973fe18d3e82f9b280\""
 }
