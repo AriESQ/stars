@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T17:45:02.243504+00:00",
+  "last_updated": "2026-12-13T17:54:20.669175+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261256,7 +261256,10 @@
       }
     },
     "sdosenn/TeletextRecoveReese": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1350163241,
         "name": "TeletextRecoveReese",
@@ -261276,7 +261279,9 @@
       "last_updated": "2026-12-13T17:45:01.044868+00:00"
     },
     "sdosenn/OxideRF": {
-      "lists": [],
+      "lists": [
+        "Rust"
+      ],
       "metadata": {
         "id": 1437697436,
         "name": "OxideRF",
@@ -261296,7 +261301,11 @@
       "last_updated": "2026-12-13T17:45:01.377610+00:00"
     },
     "jnidzwetzki/pg-lock-tracer": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "eBPF",
+        "Python"
+      ],
       "metadata": {
         "id": 582971409,
         "name": "pg-lock-tracer",
@@ -261316,7 +261325,9 @@
       "last_updated": "2026-12-13T17:45:01.729164+00:00"
     },
     "daijro/camoucat": {
-      "lists": [],
+      "lists": [
+        "JavaScript"
+      ],
       "metadata": {
         "id": 834082440,
         "name": "camoucat",
