@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T05:07:33.021853+00:00",
+  "last_updated": "2026-12-13T05:07:52.370482+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260871,7 +260871,15 @@
         "pushed_at": "2026-07-03T10:11:03Z",
         "starred_at": "2026-12-13T04:32:08Z"
       },
-      "last_updated": "2026-12-13T04:57:48.910928+00:00"
+      "last_updated": "2026-12-13T04:57:48.910928+00:00",
+      "readme": {
+        "path": "readmes/UniFy-Endpoint+Android-Enterprise-Baseline+README.md",
+        "etag": "W/\"77f915ff1ec227eeddef1e375e390d68b7230f7a\"",
+        "sha": "77f915ff1ec227eeddef1e375e390d68b7230f7a",
+        "size": 30006,
+        "fetched_at": "2026-12-13T05:07:50.583063+00:00",
+        "status": "ok"
+      }
     },
     "SludgeGirl/cis-benchmarks": {
       "lists": [
@@ -260893,7 +260901,11 @@
         "pushed_at": "2024-04-23T09:54:33Z",
         "starred_at": "2026-12-13T04:25:13Z"
       },
-      "last_updated": "2026-12-13T04:57:49.209228+00:00"
+      "last_updated": "2026-12-13T04:57:49.209228+00:00",
+      "readme": {
+        "fetched_at": "2026-12-13T05:07:50.337003+00:00",
+        "status": "missing"
+      }
     },
     "pirc-dev/pirc": {
       "lists": [
@@ -260916,7 +260928,15 @@
         "pushed_at": "2026-12-12T23:54:37Z",
         "starred_at": "2026-12-13T04:03:44Z"
       },
-      "last_updated": "2026-12-13T04:57:49.587105+00:00"
+      "last_updated": "2026-12-13T04:57:49.587105+00:00",
+      "readme": {
+        "path": "readmes/pirc-dev+pirc+README.md",
+        "etag": "W/\"0ec189c615e1964307ed26d8d6cb2dd7d2271fa8\"",
+        "sha": "0ec189c615e1964307ed26d8d6cb2dd7d2271fa8",
+        "size": 7075,
+        "fetched_at": "2026-12-13T05:07:52.145107+00:00",
+        "status": "ok"
+      }
     },
     "pywinauto/pywinauto": {
       "lists": [
@@ -260941,7 +260961,15 @@
         "pushed_at": "2026-11-08T16:40:46Z",
         "starred_at": "2026-12-13T02:00:05Z"
       },
-      "last_updated": "2026-12-13T04:57:49.901735+00:00"
+      "last_updated": "2026-12-13T04:57:49.901735+00:00",
+      "readme": {
+        "path": "readmes/pywinauto+pywinauto+README.md",
+        "etag": "W/\"d419b8e90c6da61b8e5c1245dbcc228440e2af26\"",
+        "sha": "d419b8e90c6da61b8e5c1245dbcc228440e2af26",
+        "size": 6362,
+        "fetched_at": "2026-12-13T05:07:52.367374+00:00",
+        "status": "ok"
+      }
     },
     "FlaUI/FlaUI": {
       "lists": [
@@ -260966,7 +260994,15 @@
         "pushed_at": "2026-08-13T21:45:21Z",
         "starred_at": "2026-12-13T01:59:45Z"
       },
-      "last_updated": "2026-12-13T04:57:50.254175+00:00"
+      "last_updated": "2026-12-13T04:57:50.254175+00:00",
+      "readme": {
+        "path": "readmes/FlaUI+FlaUI+README.md",
+        "etag": "W/\"13dbcab4ba160453f58f9562530b8bc0ec0f2410\"",
+        "sha": "13dbcab4ba160453f58f9562530b8bc0ec0f2410",
+        "size": 6195,
+        "fetched_at": "2026-12-13T05:07:49.846254+00:00",
+        "status": "ok"
+      }
     },
     "microsoft/WinAppDriver": {
       "lists": [
@@ -260991,7 +261027,15 @@
         "pushed_at": "2025-04-14T05:15:46Z",
         "starred_at": "2026-12-13T01:59:24Z"
       },
-      "last_updated": "2026-12-13T04:57:50.568535+00:00"
+      "last_updated": "2026-12-13T04:57:50.568535+00:00",
+      "readme": {
+        "path": "readmes/microsoft+WinAppDriver+README.md",
+        "etag": "W/\"f66df5b08ac68aa7fa3b6102cd238225599afcd2\"",
+        "sha": "f66df5b08ac68aa7fa3b6102cd238225599afcd2",
+        "size": 3844,
+        "fetched_at": "2026-12-13T05:07:51.805454+00:00",
+        "status": "ok"
+      }
     },
     "AutomateThePlanet/appium-novawindows-driver": {
       "lists": [
@@ -261016,7 +261060,15 @@
         "pushed_at": "2026-10-24T17:40:40Z",
         "starred_at": "2026-12-13T01:59:02Z"
       },
-      "last_updated": "2026-12-13T04:57:50.930899+00:00"
+      "last_updated": "2026-12-13T04:57:50.930899+00:00",
+      "readme": {
+        "path": "readmes/AutomateThePlanet+appium-novawindows-driver+README.md",
+        "etag": "W/\"42802e9bb0a44096bd192ad652ce757cc38ad3a4\"",
+        "sha": "42802e9bb0a44096bd192ad652ce757cc38ad3a4",
+        "size": 31379,
+        "fetched_at": "2026-12-13T05:07:49.363433+00:00",
+        "status": "ok"
+      }
     },
     "appium/appium": {
       "lists": [
@@ -261039,7 +261091,15 @@
         "pushed_at": "2026-12-13T00:04:46Z",
         "starred_at": "2026-12-13T01:58:26Z"
       },
-      "last_updated": "2026-12-13T04:57:51.265316+00:00"
+      "last_updated": "2026-12-13T04:57:51.265316+00:00",
+      "readme": {
+        "path": "readmes/appium+appium+README.md",
+        "etag": "W/\"c502b400e53bead26fa5679ac9cfc847b4d51146\"",
+        "sha": "c502b400e53bead26fa5679ac9cfc847b4d51146",
+        "size": 10989,
+        "fetched_at": "2026-12-13T05:07:50.824127+00:00",
+        "status": "ok"
+      }
     },
     "appium/appium-wincore-driver": {
       "lists": [
@@ -261064,7 +261124,15 @@
         "pushed_at": "2026-12-12T14:35:44Z",
         "starred_at": "2026-12-12T23:18:46Z"
       },
-      "last_updated": "2026-12-13T04:57:51.599967+00:00"
+      "last_updated": "2026-12-13T04:57:51.599967+00:00",
+      "readme": {
+        "path": "readmes/appium+appium-wincore-driver+README.md",
+        "etag": "W/\"df0594cce70a664fd6291be88d018f47b549e21a\"",
+        "sha": "df0594cce70a664fd6291be88d018f47b549e21a",
+        "size": 3211,
+        "fetched_at": "2026-12-13T05:07:51.085926+00:00",
+        "status": "ok"
+      }
     },
     "microsoft/UFO": {
       "lists": [
@@ -261086,7 +261154,15 @@
         "pushed_at": "2026-10-30T21:40:57Z",
         "starred_at": "2026-12-12T23:17:06Z"
       },
-      "last_updated": "2026-12-13T04:57:51.935809+00:00"
+      "last_updated": "2026-12-13T04:57:51.935809+00:00",
+      "readme": {
+        "path": "readmes/microsoft+UFO+README.md",
+        "etag": "W/\"4799374bb57fcf7f067a0980a2ab86e5732326e1\"",
+        "sha": "4799374bb57fcf7f067a0980a2ab86e5732326e1",
+        "size": 25432,
+        "fetched_at": "2026-12-13T05:07:51.553628+00:00",
+        "status": "ok"
+      }
     },
     "mediar-ai/terminator": {
       "lists": [
@@ -261108,7 +261184,15 @@
         "pushed_at": "2026-06-02T01:03:12Z",
         "starred_at": "2026-12-12T23:16:26Z"
       },
-      "last_updated": "2026-12-13T04:57:52.299189+00:00"
+      "last_updated": "2026-12-13T04:57:52.299189+00:00",
+      "readme": {
+        "path": "readmes/mediar-ai+terminator+README.md",
+        "etag": "W/\"7cf377e4c254a32008e96fe4c06507d556d72421\"",
+        "sha": "7cf377e4c254a32008e96fe4c06507d556d72421",
+        "size": 9134,
+        "fetched_at": "2026-12-13T05:07:51.315204+00:00",
+        "status": "ok"
+      }
     },
     "CursorTouch/Windows-MCP": {
       "lists": [
@@ -261130,7 +261214,15 @@
         "pushed_at": "2026-12-10T16:33:39Z",
         "starred_at": "2026-12-12T23:13:39Z"
       },
-      "last_updated": "2026-12-13T04:57:52.644782+00:00"
+      "last_updated": "2026-12-13T04:57:52.644782+00:00",
+      "readme": {
+        "path": "readmes/CursorTouch+Windows-MCP+README.md",
+        "etag": "W/\"f3e603782b3d7f1a3bd3f88f7de30d620b892aa9\"",
+        "sha": "f3e603782b3d7f1a3bd3f88f7de30d620b892aa9",
+        "size": 52087,
+        "fetched_at": "2026-12-13T05:07:49.607654+00:00",
+        "status": "ok"
+      }
     },
     "McFredward/TableTop-Beamer": {
       "lists": [
@@ -261153,7 +261245,15 @@
         "pushed_at": "2026-12-11T23:02:21Z",
         "starred_at": "2026-12-12T22:16:13Z"
       },
-      "last_updated": "2026-12-13T04:57:52.970053+00:00"
+      "last_updated": "2026-12-13T04:57:52.970053+00:00",
+      "readme": {
+        "path": "readmes/McFredward+TableTop-Beamer+README.md",
+        "etag": "W/\"93887141ec1fc359b31999ffc4d61cab3adc537f\"",
+        "sha": "93887141ec1fc359b31999ffc4d61cab3adc537f",
+        "size": 17839,
+        "fetched_at": "2026-12-13T05:07:50.067186+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
