@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T04:57:52.970155+00:00",
+  "last_updated": "2026-12-13T05:07:33.021853+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -40889,7 +40889,8 @@
     },
     "babelcloud/gbox": {
       "lists": [
-        "Machine Learning"
+        "Machine Learning",
+        "GoLang"
       ],
       "metadata": {
         "id": 951033363,
@@ -232226,7 +232227,8 @@
     "markgravity/app-tester-skill": {
       "lists": [
         "Apple and M1 virtualization",
-        "Machine Learning"
+        "Machine Learning",
+        "CI/CD"
       ],
       "metadata": {
         "id": 1198066868,
@@ -258292,7 +258294,9 @@
     },
     "SFKislev/Flue": {
       "lists": [
-        "Python"
+        "Python",
+        "CI/CD",
+        "Machine Learning"
       ],
       "metadata": {
         "id": 1213281616,
@@ -260847,7 +260851,10 @@
       }
     },
     "UniFy-Endpoint/Android-Enterprise-Baseline": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Infosec"
+      ],
       "metadata": {
         "id": 1216076577,
         "name": "Android-Enterprise-Baseline",
@@ -260867,7 +260874,9 @@
       "last_updated": "2026-12-13T04:57:48.910928+00:00"
     },
     "SludgeGirl/cis-benchmarks": {
-      "lists": [],
+      "lists": [
+        "Infosec"
+      ],
       "metadata": {
         "id": 790658299,
         "name": "cis-benchmarks",
@@ -260887,7 +260896,10 @@
       "last_updated": "2026-12-13T04:57:49.209228+00:00"
     },
     "pirc-dev/pirc": {
-      "lists": [],
+      "lists": [
+        "Linux CLI Tools",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1453812497,
         "name": "pirc",
@@ -260907,7 +260919,12 @@
       "last_updated": "2026-12-13T04:57:49.587105+00:00"
     },
     "pywinauto/pywinauto": {
-      "lists": [],
+      "lists": [
+        "API",
+        "CI/CD",
+        "Machine Learning",
+        "Python"
+      ],
       "metadata": {
         "id": 36223210,
         "name": "pywinauto",
@@ -260927,7 +260944,12 @@
       "last_updated": "2026-12-13T04:57:49.901735+00:00"
     },
     "FlaUI/FlaUI": {
-      "lists": [],
+      "lists": [
+        "API",
+        "CI/CD",
+        "Machine Learning",
+        "Windows"
+      ],
       "metadata": {
         "id": 56126671,
         "name": "FlaUI",
@@ -260947,7 +260969,12 @@
       "last_updated": "2026-12-13T04:57:50.254175+00:00"
     },
     "microsoft/WinAppDriver": {
-      "lists": [],
+      "lists": [
+        "API",
+        "CI/CD",
+        "Machine Learning",
+        "Windows"
+      ],
       "metadata": {
         "id": 54308403,
         "name": "WinAppDriver",
@@ -260967,7 +260994,12 @@
       "last_updated": "2026-12-13T04:57:50.568535+00:00"
     },
     "AutomateThePlanet/appium-novawindows-driver": {
-      "lists": [],
+      "lists": [
+        "API",
+        "CI/CD",
+        "Machine Learning",
+        "Windows"
+      ],
       "metadata": {
         "id": 955300010,
         "name": "appium-novawindows-driver",
@@ -260987,7 +261019,10 @@
       "last_updated": "2026-12-13T04:57:50.930899+00:00"
     },
     "appium/appium": {
-      "lists": [],
+      "lists": [
+        "CI/CD",
+        "JavaScript"
+      ],
       "metadata": {
         "id": 7530570,
         "name": "appium",
@@ -261007,7 +261042,12 @@
       "last_updated": "2026-12-13T04:57:51.265316+00:00"
     },
     "appium/appium-wincore-driver": {
-      "lists": [],
+      "lists": [
+        "CI/CD",
+        "JavaScript",
+        "Machine Learning",
+        "Windows"
+      ],
       "metadata": {
         "id": 1183525727,
         "name": "appium-wincore-driver",
@@ -261027,7 +261067,9 @@
       "last_updated": "2026-12-13T04:57:51.599967+00:00"
     },
     "microsoft/UFO": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 740316987,
         "name": "UFO",
@@ -261047,7 +261089,9 @@
       "last_updated": "2026-12-13T04:57:51.935809+00:00"
     },
     "mediar-ai/terminator": {
-      "lists": [],
+      "lists": [
+        "Rust"
+      ],
       "metadata": {
         "id": 964314175,
         "name": "terminator",
@@ -261067,7 +261111,9 @@
       "last_updated": "2026-12-13T04:57:52.299189+00:00"
     },
     "CursorTouch/Windows-MCP": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 982517950,
         "name": "Windows-MCP",
@@ -261087,7 +261133,10 @@
       "last_updated": "2026-12-13T04:57:52.644782+00:00"
     },
     "McFredward/TableTop-Beamer": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1191871839,
         "name": "TableTop-Beamer",
