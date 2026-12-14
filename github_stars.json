@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T19:17:28.150617+00:00",
+  "last_updated": "2026-12-14T19:27:38.975677+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260687,7 +260687,9 @@
       }
     },
     "jlfwong/speedscope": {
-      "lists": [],
+      "lists": [
+        "JavaScript"
+      ],
       "metadata": {
         "id": 111653897,
         "name": "speedscope",
@@ -260707,7 +260709,9 @@
       "last_updated": "2026-12-14T19:17:27.741832+00:00"
     },
     "longbridge/gpui-kit": {
-      "lists": [],
+      "lists": [
+        "Rust"
+      ],
       "metadata": {
         "id": 814684486,
         "name": "gpui-kit",
