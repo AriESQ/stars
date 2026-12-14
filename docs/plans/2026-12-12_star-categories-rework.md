@@ -152,14 +152,32 @@ old name in `github_stars.json` until it's rewritten once by hand or #32 is fixe
 
 ## 6. Managing stars and lists through the API (added 2026-12-13)
 
-- **Stars (star or unstar a repo):** REST `PUT`/`DELETE /user/starred/{owner}/{repo}`.
-  GitHub's docs list fine-grained tokens with "Starring" (write) user permission and
-  "Metadata" (read).
+Checked against GitHub's docs and GraphQL schema (local mirror, snapshot 2026-12-12) on
+2026-12-13; tracked in #36. "Docs" means stated by GitHub; "community" means only reported
+by third parties.
+
+- **Stars (star or unstar a repo):** REST `PUT`/`DELETE /user/starred/{owner}/{repo}`, or
+  GraphQL `addStar`/`removeStar` (takes the repo's node ID), so one GraphQL client can do
+  both stars and lists.
+  - Fine-grained token: the "Starring" user permission, write (docs). No extra permission
+    is listed; Metadata (read) is included in every fine-grained token anyway.
+  - Classic token: `public_repo` is "also required for starring public repositories"
+    (docs). `repo` includes it, so the existing `gh` token (`gist`, `read:org`, `repo`)
+    can already star and unstar.
 - **Star lists:** no REST API. GraphQL has `createUserList`, `updateUserList`,
-  `deleteUserList` and `updateUserListsForItem`. Per community reports (discussion #8293,
-  July 2026, and the github-star-organizer project), these need a **classic** token with the
-  `user` scope and reject fine-grained tokens. `updateUserListsForItem` replaces an item's
-  whole list membership, so a script must send the existing lists plus the new one.
+  `deleteUserList` and `updateUserListsForItem` (docs; the schema gives no scope notes).
+  Lists are in public preview and "subject to change" (docs).
+  - `updateUserListsForItem` **replaces** a repo's list membership: `listIds` is "The lists
+    to which this item should belong" (docs). A script must send the repo's existing lists
+    plus the new one.
+  - Token: a **classic** token with the `user` scope; fine-grained tokens are rejected
+    (community: discussion #8293, July 2026, and the github-star-organizer project). Not yet
+    tested here. The existing `gh` token has no `user` scope, so it can't write lists.
+- **Reading lists** (`user(login:) { lists }`): the docs describe lists as public, but the
+  schema has `isPrivate`, so private lists probably exist and are visible only to their
+  owner. Public lists should be readable with any token. That could replace the HTML scraping in `update_star_lists.py` and
+  help with #33 and #34. Not yet tested, neither with a local token nor with the Actions
+  token.
 - **This repo's workflows only use `secrets.GITHUB_TOKEN`**, the automatic Actions token.
   It is scoped to this repository and can't change your stars or lists. Any write needs a
   new token: run a script locally with a classic `user`-scope token, or store one as a
