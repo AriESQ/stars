@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T17:54:46.068734+00:00",
+  "last_updated": "2026-12-14T03:10:55.616878+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -256,10 +256,7 @@
       }
     },
     "derrod/legendary": {
-      "lists": [
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 249938026,
         "name": "legendary",
@@ -506,10 +503,7 @@
       }
     },
     "open-gitagent/gitagent": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1165855406,
         "name": "gitagent",
@@ -542,9 +536,7 @@
       }
     },
     "simoninns/decode-orc": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1117649058,
         "name": "decode-orc",
@@ -1522,12 +1514,7 @@
       }
     },
     "PortSwigger/certsquirt": {
-      "lists": [
-        "Devops",
-        "GoLang",
-        "Infosec",
-        "PKI"
-      ],
+      "lists": [],
       "metadata": {
         "id": 627894902,
         "name": "certsquirt",
@@ -2378,10 +2365,7 @@
       }
     },
     "russelltg/srt-rs": {
-      "lists": [
-        "Music and Video",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 122903838,
         "name": "srt-rs",
@@ -2939,10 +2923,7 @@
       }
     },
     "neonwatty/meme-search": {
-      "lists": [
-        "Machine Learning",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 812434636,
         "name": "meme-search",
@@ -3293,10 +3274,7 @@
       }
     },
     "badlogic/pi-mono": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1035029907,
         "name": "pi-mono",
@@ -4676,10 +4654,7 @@
       }
     },
     "Lissy93/dashy": {
-      "lists": [
-        "Devops",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 343078060,
         "name": "dashy",
@@ -5139,10 +5114,7 @@
       }
     },
     "Azure/PyRIT": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 730753909,
         "name": "PyRIT",
@@ -6280,9 +6252,7 @@
       }
     },
     "NextronSystems/sysmon-config": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 389019034,
         "name": "sysmon-config",
@@ -6916,10 +6886,7 @@
       }
     },
     "containers/krunvm": {
-      "lists": [
-        "Devops",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 333174273,
         "name": "krunvm",
@@ -8330,10 +8297,7 @@
       }
     },
     "steipete/mcporter": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1089959414,
         "name": "mcporter",
@@ -9001,9 +8965,7 @@
       }
     },
     "TibixDev/winboat": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 960420129,
         "name": "winboat",
@@ -11005,11 +10967,7 @@
       }
     },
     "BLGardner/prism.tools": {
-      "lists": [
-        "Devops",
-        "Infosec",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1124767956,
         "name": "prism.tools",
@@ -11481,9 +11439,7 @@
       }
     },
     "meltdream/glitchtendo": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1028585067,
         "name": "glitchtendo",
@@ -12865,10 +12821,7 @@
       }
     },
     "fhoedemakers/pico-infonesPlus": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 560124268,
         "name": "pico-infonesPlus",
@@ -13508,11 +13461,7 @@
       }
     },
     "apple/ml-sharp": {
-      "lists": [
-        "Machine Learning",
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1114899133,
         "name": "ml-sharp",
@@ -14190,9 +14139,7 @@
       }
     },
     "LizardByte/Sunshine": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 438803890,
         "name": "Sunshine",
@@ -14726,9 +14673,7 @@
       }
     },
     "danielmiessler/Personal_AI_Infrastructure": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1052845083,
         "name": "Personal_AI_Infrastructure",
@@ -15493,10 +15438,7 @@
       }
     },
     "yunlong10/Awesome-LLMs-for-Video-Understanding": {
-      "lists": [
-        "Machine Learning",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 666960664,
         "name": "Awesome-LLMs-for-Video-Understanding",
@@ -18086,11 +18028,7 @@
       }
     },
     "anthropic-experimental/sandbox-runtime": {
-      "lists": [
-        "Docker and OCI containers",
-        "Machine Learning",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1079560616,
         "name": "sandbox-runtime",
@@ -19427,9 +19365,7 @@
       }
     },
     "apple/pico-banana-400k": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1080777367,
         "name": "pico-banana-400k",
@@ -19710,12 +19646,7 @@
       }
     },
     "firebase/genkit": {
-      "lists": [
-        "GoLang",
-        "JavaScript",
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 793795224,
         "name": "genkit",
@@ -20330,10 +20261,7 @@
       }
     },
     "steveyegge/beads": {
-      "lists": [
-        "GoLang",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1074561042,
         "name": "beads",
@@ -20366,10 +20294,7 @@
       }
     },
     "bilinearlabs/rs-merkle-tree": {
-      "lists": [
-        "Rust",
-        "Sigstore"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1056680159,
         "name": "rs-merkle-tree",
@@ -23245,9 +23170,7 @@
       }
     },
     "microsoft/ReverseDSC": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 101192200,
         "name": "ReverseDSC",
@@ -26864,9 +26787,7 @@
       }
     },
     "khangvum/homelab-ansible-config": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 982409981,
         "name": "homelab-ansible-config",
@@ -26899,10 +26820,7 @@
       }
     },
     "CJerkins/glinet-kismet-remote-cap": {
-      "lists": [
-        "DIY",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 635077128,
         "name": "glinet-kismet-remote-cap",
@@ -27291,9 +27209,7 @@
       }
     },
     "builtbybel/FlyOOBE": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 875403491,
         "name": "FlyOOBE",
@@ -28429,9 +28345,7 @@
       }
     },
     "microsoft/ProcMon-for-Linux": {
-      "lists": [
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 278748700,
         "name": "ProcMon-for-Linux",
@@ -29031,10 +28945,7 @@
       }
     },
     "billywr/Low_level_wcow_containers_with_runhcs": {
-      "lists": [
-        "Docker and OCI containers",
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1003681894,
         "name": "Low_level_wcow_containers_with_runhcs",
@@ -29613,9 +29524,7 @@
       }
     },
     "onestardao/WFGY": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 996124831,
         "name": "WFGY",
@@ -31211,9 +31120,7 @@
       }
     },
     "KhronosGroup/glTF-Sample-Models": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 71492395,
         "name": "glTF-Sample-Models",
@@ -32590,9 +32497,7 @@
       }
     },
     "microsoft-foundry/foundry-samples": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 970996146,
         "name": "foundry-samples",
@@ -32953,9 +32858,7 @@
       }
     },
     "geo-tp/ESP32-Bus-Pirate": {
-      "lists": [
-        "DIY"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1014515436,
         "name": "ESP32-Bus-Pirate",
@@ -34595,10 +34498,7 @@
       }
     },
     "zwodev/vm1-video-mixer": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 691945532,
         "name": "vm1-video-mixer",
@@ -35957,9 +35857,7 @@
       }
     },
     "Wirasm/PRPs-agentic-eng": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1005961842,
         "name": "PRPs-agentic-eng",
@@ -36099,10 +35997,7 @@
       }
     },
     "mindsdb/mindsdb": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 143328315,
         "name": "mindsdb",
@@ -37063,9 +36958,7 @@
       }
     },
     "nkapila6/mcp-local-rag": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 947802631,
         "name": "mcp-local-rag",
@@ -38943,10 +38836,7 @@
       }
     },
     "PeteHaughie/synchronator": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 960653965,
         "name": "synchronator",
@@ -39229,9 +39119,7 @@
       }
     },
     "stan-smith/FossFLOW": {
-      "lists": [
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1011253718,
         "name": "FossFLOW",
@@ -39300,9 +39188,7 @@
       }
     },
     "11ty/eleventy": {
-      "lists": [
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 112150776,
         "name": "eleventy",
@@ -40415,9 +40301,7 @@
       }
     },
     "ryoppippi/ccusage": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 992755069,
         "name": "ccusage",
@@ -40592,9 +40476,7 @@
       }
     },
     "bootlin/simplest-yocto-setup": {
-      "lists": [
-        "DIY"
-      ],
+      "lists": [],
       "metadata": {
         "id": 644485886,
         "name": "simplest-yocto-setup",
@@ -41497,9 +41379,7 @@
       }
     },
     "facebook/dotslash": {
-      "lists": [
-        "Devops"
-      ],
+      "lists": [],
       "metadata": {
         "id": 753431230,
         "name": "dotslash",
@@ -41603,9 +41483,7 @@
       }
     },
     "google/gvisor": {
-      "lists": [
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 131212638,
         "name": "gvisor",
@@ -43256,10 +43134,7 @@
       }
     },
     "EvanCarroll/claude-podman": {
-      "lists": [
-        "Docker and OCI containers",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 976363475,
         "name": "claude-podman",
@@ -43931,10 +43806,7 @@
       }
     },
     "zerocore-ai/microsandbox": {
-      "lists": [
-        "Apple and M1 virtualization",
-        "Devops"
-      ],
+      "lists": [],
       "metadata": {
         "id": 867192625,
         "name": "microsandbox",
@@ -44326,11 +44198,7 @@
       }
     },
     "livingbio/typed-ffmpeg": {
-      "lists": [
-        "FFmpeg",
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 722865845,
         "name": "typed-ffmpeg",
@@ -46175,12 +46043,7 @@
       }
     },
     "containers/libkrun": {
-      "lists": [
-        "Apple and M1 virtualization",
-        "Rust",
-        "Devops",
-        "Docker and OCI containers"
-      ],
+      "lists": [],
       "metadata": {
         "id": 287326438,
         "name": "libkrun",
@@ -46213,11 +46076,7 @@
       }
     },
     "containers/krunkit": {
-      "lists": [
-        "Apple and M1 virtualization",
-        "Devops",
-        "Docker and OCI containers"
-      ],
+      "lists": [],
       "metadata": {
         "id": 756461160,
         "name": "krunkit",
@@ -46526,9 +46385,7 @@
       }
     },
     "apple/ml-fastvlm": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 976325482,
         "name": "ml-fastvlm",
@@ -46992,10 +46849,7 @@
       }
     },
     "PrPlanIT/VirtualDisplayDriver_Wizard": {
-      "lists": [
-        "Music and Video",
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 853530648,
         "name": "VirtualDisplayDriver_Wizard",
@@ -50047,9 +49901,7 @@
       }
     },
     "evadecker/hypertext.tv": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 960595125,
         "name": "hypertext.tv",
@@ -51263,10 +51115,7 @@
       }
     },
     "avkcode/container-tools": {
-      "lists": [
-        "Devops",
-        "Docker and OCI containers"
-      ],
+      "lists": [],
       "metadata": {
         "id": 933660890,
         "name": "container-tools",
@@ -52156,9 +52005,7 @@
       }
     },
     "OpenRouterTeam/openrouter-runner": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 686132938,
         "name": "openrouter-runner",
@@ -52261,9 +52108,7 @@
       }
     },
     "kubernetes-sigs/ingate": {
-      "lists": [
-        "K8S - Kubernetes"
-      ],
+      "lists": [],
       "metadata": {
         "id": 897541297,
         "name": "ingate",
@@ -52906,11 +52751,7 @@
       }
     },
     "ajnart/dcm": {
-      "lists": [
-        "Devops",
-        "Docker and OCI containers",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 950728976,
         "name": "dcm",
@@ -53372,9 +53213,7 @@
       }
     },
     "kevmo314/scuda": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 848600003,
         "name": "scuda",
@@ -55194,10 +55033,7 @@
       }
     },
     "crunchyroll/objective_perceptual_analysis": {
-      "lists": [
-        "FFmpeg",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 207610626,
         "name": "objective_perceptual_analysis",
@@ -55619,9 +55455,7 @@
       }
     },
     "abc3/hydra-srt": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 945434151,
         "name": "hydra-srt",
@@ -55833,9 +55667,7 @@
       }
     },
     "Fimeg/NetworkChronicles": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 943378961,
         "name": "NetworkChronicles",
@@ -57530,10 +57362,7 @@
       }
     },
     "nunchaku-ai/nunchaku": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 884123664,
         "name": "nunchaku",
@@ -58559,10 +58388,7 @@
       }
     },
     "kreuzberg-dev/kreuzberg": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 925434317,
         "name": "kreuzberg",
@@ -59269,9 +59095,7 @@
       }
     },
     "funatsufumiya/ofxGVTextureSerializer": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 862819481,
         "name": "ofxGVTextureSerializer",
@@ -61155,9 +60979,7 @@
       }
     },
     "block/goose": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 846698999,
         "name": "goose",
@@ -61507,9 +61329,7 @@
       }
     },
     "noisedeck/noisedeck-docs": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 349828302,
         "name": "noisedeck-docs",
@@ -64029,10 +63849,7 @@
       }
     },
     "picahq/pica": {
-      "lists": [
-        "Machine Learning",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 782597014,
         "name": "pica",
@@ -65737,10 +65554,7 @@
       }
     },
     "danny-avila/LibreChat": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 600596928,
         "name": "LibreChat",
@@ -65843,9 +65657,7 @@
       }
     },
     "XRRCA/CreativeCoding": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 630491157,
         "name": "CreativeCoding",
@@ -68185,10 +67997,7 @@
       }
     },
     "simplifieduser/resolve-beat-marker": {
-      "lists": [
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 579322655,
         "name": "resolve-beat-marker",
@@ -72076,10 +71885,7 @@
       }
     },
     "mark-when/markwhen": {
-      "lists": [
-        "JavaScript",
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 369351526,
         "name": "markwhen",
@@ -73112,11 +72918,7 @@
       }
     },
     "gabrielelanzafamee/viral-clips-extractor": {
-      "lists": [
-        "Machine Learning",
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 693379996,
         "name": "viral-clips-extractor",
@@ -73186,11 +72988,7 @@
       }
     },
     "realwarpie/shortfactory": {
-      "lists": [
-        "Machine Learning",
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 889562722,
         "name": "shortfactory",
@@ -74170,9 +73968,7 @@
       }
     },
     "andrewthetechie/home-k8s-pub": {
-      "lists": [
-        "K8S - Kubernetes"
-      ],
+      "lists": [],
       "metadata": {
         "id": 893241686,
         "name": "home-k8s-pub",
@@ -77371,11 +77167,7 @@
       }
     },
     "containers/podman": {
-      "lists": [
-        "Devops",
-        "Docker and OCI containers",
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 109145553,
         "name": "podman",
@@ -78010,9 +77802,7 @@
       }
     },
     "Kautenja/PotatoChips": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 274401571,
         "name": "PotatoChips",
@@ -80231,10 +80021,7 @@
       }
     },
     "astefanutti/kms-glsl": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 321704829,
         "name": "kms-glsl",
@@ -81969,9 +81756,7 @@
       }
     },
     "function-store/FunctionStore_tools": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 667189533,
         "name": "FunctionStore_tools",
@@ -82215,9 +82000,7 @@
       }
     },
     "marius-jopen/tdvj-patches": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 700772896,
         "name": "tdvj-patches",
@@ -82250,9 +82033,7 @@
       }
     },
     "marius-jopen/tdvj-studio": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 690222153,
         "name": "tdvj-studio",
@@ -83833,9 +83614,7 @@
       }
     },
     "FunAudioLLM/SenseVoice": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 823429665,
         "name": "SenseVoice",
@@ -84193,10 +83972,7 @@
       }
     },
     "floneum/floneum": {
-      "lists": [
-        "Machine Learning",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 644995806,
         "name": "floneum",
@@ -86255,9 +86031,7 @@
       }
     },
     "eeTools/SimulIDE-dev": {
-      "lists": [
-        "DIY"
-      ],
+      "lists": [],
       "metadata": {
         "id": 775814292,
         "name": "SimulIDE-dev",
@@ -86584,10 +86358,7 @@
       }
     },
     "BtbN/FFmpeg-Builds": {
-      "lists": [
-        "FFmpeg",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 292087234,
         "name": "FFmpeg-Builds",
@@ -90875,10 +90646,7 @@
       }
     },
     "TzuHuanTai/RaspberryPi-WebRTC": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 490155405,
         "name": "RaspberryPi-WebRTC",
@@ -91557,9 +91325,7 @@
       }
     },
     "vikhyat/moondream": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 736812439,
         "name": "moondream",
@@ -91840,9 +91606,7 @@
       }
     },
     "glasskube/gitops-template": {
-      "lists": [
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 833986590,
         "name": "gitops-template",
@@ -93293,10 +93057,7 @@
       }
     },
     "microsoft/Olive": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 201991558,
         "name": "Olive",
@@ -93329,9 +93090,7 @@
       }
     },
     "microsoft/onnxruntime": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 156939672,
         "name": "onnxruntime",
@@ -93982,10 +93741,7 @@
       }
     },
     "openinterpreter/open-interpreter": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 666299222,
         "name": "open-interpreter",
@@ -96717,9 +96473,7 @@
       }
     },
     "aclap-dev/video-downloadhelper": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 740300398,
         "name": "video-downloadhelper",
@@ -97357,10 +97111,7 @@
       }
     },
     "zuplo/rate-my-openapi": {
-      "lists": [
-        "API",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 653466139,
         "name": "rate-my-openapi",
@@ -98034,9 +97785,7 @@
       }
     },
     "AlphaMoonbaseBerlin/TD_Banana_Mash": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 374922133,
         "name": "TD_Banana_Mash",
@@ -100401,9 +100150,7 @@
       }
     },
     "joshuacline/windick": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 551262304,
         "name": "windick",
@@ -103851,9 +103598,7 @@
       }
     },
     "polyfloyd/shady": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 116586868,
         "name": "shady",
@@ -104768,9 +104513,7 @@
       }
     },
     "krapnikkk/sketchfab-research": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 503593664,
         "name": "sketchfab-research",
@@ -107030,9 +106773,7 @@
       }
     },
     "dyne/FreeJ": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 12388536,
         "name": "FreeJ",
@@ -107275,9 +107016,7 @@
       }
     },
     "joranvg/test-3": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 121401718,
         "name": "test-3",
@@ -109352,9 +109091,7 @@
       }
     },
     "chocolatey/boxstarter": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 24042173,
         "name": "boxstarter",
@@ -113194,9 +112931,7 @@
       }
     },
     "tructv/3DNes_Engine": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 121193329,
         "name": "3DNes_Engine",
@@ -116266,10 +116001,7 @@
       }
     },
     "coolantleak/ansiedad-editor": {
-      "lists": [
-        "JavaScript",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 266905479,
         "name": "ansiedad-editor",
@@ -118687,10 +118419,7 @@
       }
     },
     "CubeZeero/datamoshing_GUI": {
-      "lists": [
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 442093992,
         "name": "datamoshing_GUI",
@@ -122225,10 +121954,7 @@
       }
     },
     "minimumattic/recalbox-rpi4-composite-configs": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 509500569,
         "name": "recalbox-rpi4-composite-configs",
@@ -122807,10 +122533,7 @@
       }
     },
     "fsphil/hacktv": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 92094375,
         "name": "hacktv",
@@ -124118,10 +123841,7 @@
       }
     },
     "apple/ml-ane-transformers": {
-      "lists": [
-        "Apple and M1 virtualization",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 499580907,
         "name": "ml-ane-transformers",
@@ -127635,9 +127355,7 @@
       }
     },
     "microsoft/vscode-ai-toolkit": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 729302588,
         "name": "vscode-ai-toolkit",
@@ -128120,10 +127838,7 @@
       }
     },
     "gridwalk/pixel-synth": {
-      "lists": [
-        "JavaScript",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 118069944,
         "name": "pixel-synth",
@@ -130485,10 +130200,7 @@
       }
     },
     "kmwebnet/simplecodec3": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 400733157,
         "name": "simplecodec3",
@@ -130725,9 +130437,7 @@
       }
     },
     "electro-smith/pd2dsy": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 265958991,
         "name": "pd2dsy",
@@ -133592,10 +133302,7 @@
       }
     },
     "JudiniLabs/code-gpt-docs": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 586428671,
         "name": "code-gpt-docs",
@@ -134648,10 +134355,7 @@
       }
     },
     "AndrewWalsh/openapi-devtools": {
-      "lists": [
-        "API",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 709571808,
         "name": "openapi-devtools",
@@ -136773,10 +136477,7 @@
       }
     },
     "hyperdxio/hyperdx": {
-      "lists": [
-        "Devops",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 690825026,
         "name": "hyperdx",
@@ -137264,10 +136965,7 @@
       }
     },
     "tinystacks/opsconsole": {
-      "lists": [
-        "Devops",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 601792277,
         "name": "opsconsole",
@@ -137762,12 +137460,7 @@
       }
     },
     "primait/nuvola": {
-      "lists": [
-        "AWS",
-        "Devops",
-        "GoLang",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 426240030,
         "name": "nuvola",
@@ -138725,9 +138418,7 @@
       }
     },
     "pluja/whishper": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 683336280,
         "name": "whishper",
@@ -139409,9 +139100,7 @@
       }
     },
     "bytecodealliance/wasm-micro-runtime": {
-      "lists": [
-        "WASM"
-      ],
+      "lists": [],
       "metadata": {
         "id": 184654298,
         "name": "wasm-micro-runtime",
@@ -139779,10 +139468,7 @@
       }
     },
     "facebook/docusaurus": {
-      "lists": [
-        "Devops",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 94911145,
         "name": "docusaurus",
@@ -140085,10 +139771,7 @@
       }
     },
     "facebookresearch/hydra": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 191632914,
         "name": "hydra",
@@ -142425,9 +142108,7 @@
       }
     },
     "replicate/cog-llama-template": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 659624312,
         "name": "cog-llama-template",
@@ -142668,9 +142349,7 @@
       }
     },
     "jazzband/pip-tools": {
-      "lists": [
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 5746963,
         "name": "pip-tools",
@@ -144378,11 +144057,7 @@
       }
     },
     "SamurAIGPT/Generative-Media-Skills": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 645381450,
         "name": "Generative-Media-Skills",
@@ -145778,9 +145453,7 @@
       }
     },
     "terrateamio/archived-terrateam-repo": {
-      "lists": [
-        "Terraform"
-      ],
+      "lists": [],
       "metadata": {
         "id": 641107265,
         "name": "archived-terrateam-repo",
@@ -146949,10 +146622,7 @@
       }
     },
     "oobabooga/text-generation-webui": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 580642043,
         "name": "text-generation-webui",
@@ -148075,9 +147745,7 @@
       }
     },
     "terrastruct/d2": {
-      "lists": [
-        "GoLang"
-      ],
+      "lists": [],
       "metadata": {
         "id": 533087958,
         "name": "d2",
@@ -149729,9 +149397,7 @@
       }
     },
     "Lissy93/portainer-templates": {
-      "lists": [
-        "Docker and OCI containers"
-      ],
+      "lists": [],
       "metadata": {
         "id": 628549096,
         "name": "portainer-templates",
@@ -150591,11 +150257,7 @@
       }
     },
     "github/safe-settings": {
-      "lists": [
-        "Devops",
-        "Github Actions",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 292561501,
         "name": "safe-settings",
@@ -151478,11 +151140,7 @@
       }
     },
     "donuts-are-good/pig": {
-      "lists": [
-        "GoLang",
-        "Infosec",
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 628530741,
         "name": "pig",
@@ -155431,10 +155089,7 @@
       }
     },
     "odigos-io/odigos": {
-      "lists": [
-        "Devops",
-        "eBPF"
-      ],
+      "lists": [],
       "metadata": {
         "id": 501095512,
         "name": "odigos",
@@ -160214,10 +159869,7 @@
       }
     },
     "praetorian-inc/gato": {
-      "lists": [
-        "Github Actions",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 585973808,
         "name": "gato",
@@ -160524,11 +160176,7 @@
       }
     },
     "tinystacks/precloud": {
-      "lists": [
-        "Devops",
-        "Infosec",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 591369615,
         "name": "precloud",
@@ -161715,11 +161363,7 @@
       }
     },
     "IBM/NetDash": {
-      "lists": [
-        "AWS",
-        "Networking",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 142632522,
         "name": "NetDash",
@@ -162088,9 +161732,7 @@
       }
     },
     "canonical/workshops": {
-      "lists": [
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 503797546,
         "name": "workshops",
@@ -163265,9 +162907,7 @@
       }
     },
     "Arudjreis/awesome-security-GRC": {
-      "lists": [
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 351508399,
         "name": "awesome-security-GRC",
@@ -163357,11 +162997,7 @@
       }
     },
     "korandoru/hawkeye": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 584255967,
         "name": "hawkeye",
@@ -163601,10 +163237,7 @@
       }
     },
     "NextronSystems/CyberChef": {
-      "lists": [
-        "Infosec",
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 521921682,
         "name": "CyberChef",
@@ -164926,10 +164559,7 @@
       }
     },
     "wslutilities/wslu": {
-      "lists": [
-        "Linux CLI Tools",
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 91957658,
         "name": "wslu",
@@ -166746,12 +166376,7 @@
       }
     },
     "dbt-labs/dbt-core": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 53548867,
         "name": "dbt-core",
@@ -171917,9 +171542,7 @@
       }
     },
     "omniedgeio/omniedge": {
-      "lists": [
-        "Networking"
-      ],
+      "lists": [],
       "metadata": {
         "id": 507467361,
         "name": "omniedge",
@@ -173394,12 +173017,7 @@
       }
     },
     "metlo-labs/metlo": {
-      "lists": [
-        "API",
-        "CI/CD",
-        "Devops",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 518195179,
         "name": "metlo",
@@ -174849,10 +174467,7 @@
       }
     },
     "cmang/durdraw": {
-      "lists": [
-        "Linux CLI Tools",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 18199420,
         "name": "durdraw",
@@ -178064,9 +177679,7 @@
       }
     },
     "PayloadSecurity/Sandbox_Scryer": {
-      "lists": [
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 511657129,
         "name": "Sandbox_Scryer",
@@ -178461,13 +178074,7 @@
       }
     },
     "therootcompany/sclient": {
-      "lists": [
-        "Devops",
-        "GoLang",
-        "Linux CLI Tools",
-        "Networking",
-        "PKI"
-      ],
+      "lists": [],
       "metadata": {
         "id": 306156862,
         "name": "sclient",
@@ -180049,9 +179656,7 @@
       }
     },
     "bots-garden/capsule": {
-      "lists": [
-        "WASM"
-      ],
+      "lists": [],
       "metadata": {
         "id": 516817189,
         "name": "capsule",
@@ -180396,11 +180001,7 @@
       }
     },
     "nzymedefense/nzyme": {
-      "lists": [
-        "Devops",
-        "Infosec",
-        "Networking"
-      ],
+      "lists": [],
       "metadata": {
         "id": 73515052,
         "name": "nzyme",
@@ -183240,10 +182841,7 @@
       }
     },
     "synalice/gobox": {
-      "lists": [
-        "Docker and OCI containers",
-        "GoLang"
-      ],
+      "lists": [],
       "metadata": {
         "id": 492484593,
         "name": "gobox",
@@ -184278,13 +183876,7 @@
       }
     },
     "containers/buildah": {
-      "lists": [
-        "Bash",
-        "CI/CD",
-        "Devops",
-        "Docker and OCI containers",
-        "GoLang"
-      ],
+      "lists": [],
       "metadata": {
         "id": 80134675,
         "name": "buildah",
@@ -186961,10 +186553,7 @@
       }
     },
     "StackExchange/dnscontrol": {
-      "lists": [
-        "Devops",
-        "GoLang"
-      ],
+      "lists": [],
       "metadata": {
         "id": 66963716,
         "name": "dnscontrol",
@@ -187967,11 +187556,7 @@
       }
     },
     "cirruslabs/tart": {
-      "lists": [
-        "Apple and M1 virtualization",
-        "Devops",
-        "Docker and OCI containers"
-      ],
+      "lists": [],
       "metadata": {
         "id": 454359710,
         "name": "tart",
@@ -195622,12 +195207,7 @@
       }
     },
     "containers/skopeo": {
-      "lists": [
-        "Devops",
-        "Docker and OCI containers",
-        "GoLang",
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 53356367,
         "name": "skopeo",
@@ -200467,9 +200047,7 @@
       }
     },
     "nareshdagra07/pem_key_generator": {
-      "lists": [
-        "Bash"
-      ],
+      "lists": [],
       "metadata": {
         "id": 66079701,
         "name": "pem_key_generator",
@@ -209380,11 +208958,7 @@
       }
     },
     "bitnami-labs/sealed-secrets": {
-      "lists": [
-        "Devops",
-        "Infosec",
-        "K8S - Kubernetes"
-      ],
+      "lists": [],
       "metadata": {
         "id": 92702519,
         "name": "sealed-secrets",
@@ -212974,10 +212548,7 @@
       }
     },
     "BingoWon/apple-rag-mcp": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1023118829,
         "name": "apple-rag-mcp",
@@ -213221,9 +212792,7 @@
       }
     },
     "nickjj/dotfiles": {
-      "lists": [
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 162295765,
         "name": "dotfiles",
@@ -213312,9 +212881,7 @@
       }
     },
     "happycube/ld-decode-docs": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1112080695,
         "name": "ld-decode-docs",
@@ -213465,11 +213032,7 @@
       }
     },
     "NVIDIA/OpenShell": {
-      "lists": [
-        "Infosec",
-        "Machine Learning",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1166129534,
         "name": "OpenShell",
@@ -214114,10 +213677,7 @@
       }
     },
     "gumyr/build123d": {
-      "lists": [
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 510925389,
         "name": "build123d",
@@ -214452,10 +214012,7 @@
       }
     },
     "1st1/lat.md": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1177225364,
         "name": "lat.md",
@@ -215521,10 +215078,7 @@
       }
     },
     "isw3d/TouchDesigner-Linux": {
-      "lists": [
-        "Linux CLI Tools",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1201521672,
         "name": "TouchDesigner-Linux",
@@ -215741,9 +215295,7 @@
       }
     },
     "milla-jovovich/mempalace": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1201656210,
         "name": "mempalace",
@@ -216066,10 +215618,7 @@
       }
     },
     "rh1tech/frank-duke3d": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1112883715,
         "name": "frank-duke3d",
@@ -216582,10 +216131,7 @@
       }
     },
     "fhoedemakers/retroJam": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1124072206,
         "name": "retroJam",
@@ -216855,10 +216401,7 @@
       }
     },
     "jblanked/pico-game-engine": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 923310827,
         "name": "pico-game-engine",
@@ -217008,10 +216551,7 @@
       }
     },
     "fhoedemakers/pico-peanutGB": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 813210968,
         "name": "pico-peanutGB",
@@ -217039,10 +216579,7 @@
       }
     },
     "fhoedemakers/pico-genesisPlus": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 904352103,
         "name": "pico-genesisPlus",
@@ -217712,9 +217249,7 @@
       }
     },
     "matthartman/ghost-pepper": {
-      "lists": [
-        "Apple and M1 virtualization"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1187219063,
         "name": "ghost-pepper",
@@ -218637,9 +218172,7 @@
       }
     },
     "tom-leamon/downturn": {
-      "lists": [
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1207603002,
         "name": "downturn",
@@ -218820,10 +218353,7 @@
       }
     },
     "saffron-health/libretto": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1171010355,
         "name": "libretto",
@@ -219504,9 +219034,7 @@
       }
     },
     "drpetersonfernandes/SimpleLauncher": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 682297489,
         "name": "SimpleLauncher",
@@ -219814,13 +219342,7 @@
       }
     },
     "ironsh/iron-proxy": {
-      "lists": [
-        "Devops",
-        "Docker and OCI containers",
-        "GoLang",
-        "Infosec",
-        "Networking"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1198724226,
         "name": "iron-proxy",
@@ -220219,11 +219741,7 @@
       }
     },
     "always-further/nono": {
-      "lists": [
-        "Infosec",
-        "Machine Learning",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1146550474,
         "name": "nono",
@@ -220600,12 +220118,7 @@
       }
     },
     "TsekNet/fleet-plan": {
-      "lists": [
-        "Apple and M1 virtualization",
-        "Devops",
-        "GoLang",
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1158212737,
         "name": "fleet-plan",
@@ -220882,10 +220395,7 @@
       }
     },
     "0xXyc/flock-you-wifi-recon": {
-      "lists": [
-        "DIY",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1217879721,
         "name": "flock-you-wifi-recon",
@@ -220913,9 +220423,7 @@
       }
     },
     "Miustone/BAREbONE1": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 754275411,
         "name": "BAREbONE1",
@@ -221096,10 +220604,7 @@
       }
     },
     "open-gitagent/gitagent-protocol": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1165855406,
         "name": "gitagent-protocol",
@@ -222105,10 +221610,7 @@
       }
     },
     "itstoragesvc/dnscontrol": {
-      "lists": [
-        "Devops",
-        "GoLang"
-      ],
+      "lists": [],
       "metadata": {
         "id": 66963716,
         "name": "dnscontrol",
@@ -222847,10 +222349,7 @@
       }
     },
     "willchen96/mike": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1224854794,
         "name": "mike",
@@ -222910,9 +222409,7 @@
       }
     },
     "Lum1104/Understand-Anything": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1182081931,
         "name": "Understand-Anything",
@@ -223338,10 +222835,7 @@
       }
     },
     "copyleftdev/perforator-go": {
-      "lists": [
-        "GoLang",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1045868456,
         "name": "perforator-go",
@@ -223590,10 +223084,7 @@
       }
     },
     "iswad-lab/TouchDesigner-Linux": {
-      "lists": [
-        "Linux CLI Tools",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1201521672,
         "name": "TouchDesigner-Linux",
@@ -224079,9 +223570,7 @@
       }
     },
     "endevco/aube": {
-      "lists": [
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1214542327,
         "name": "aube",
@@ -224202,9 +223691,7 @@
       }
     },
     "0xdeadbeefnetwork/Copy_Fail2-Electric_Boogaloo": {
-      "lists": [
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1232229971,
         "name": "Copy_Fail2-Electric_Boogaloo",
@@ -224600,9 +224087,7 @@
       }
     },
     "getsentry/XcodeBuildMCP": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 945551361,
         "name": "XcodeBuildMCP",
@@ -225148,10 +224633,7 @@
       }
     },
     "2600hz-oscillator/patchtogether.live": {
-      "lists": [
-        "JavaScript",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1229636166,
         "name": "patchtogether.live",
@@ -225298,10 +224780,7 @@
       }
     },
     "cactus-compute/needle": {
-      "lists": [
-        "Machine Learning",
-        "DIY"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1165361576,
         "name": "needle",
@@ -225329,12 +224808,7 @@
       }
     },
     "chainguard-actions/upload-pages-artifact": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Docker and OCI containers",
-        "Github Actions"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1212591242,
         "name": "upload-pages-artifact",
@@ -225395,13 +224869,7 @@
       }
     },
     "chainguard-actions/dagger-for-github": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Docker and OCI containers",
-        "Github Actions",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1212586535,
         "name": "dagger-for-github",
@@ -225429,12 +224897,7 @@
       }
     },
     "chainguard-actions/actions-codespell": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Github Actions",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1212595324,
         "name": "actions-codespell",
@@ -225462,11 +224925,7 @@
       }
     },
     "chainguard-actions/json-yaml-validate": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Github Actions"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1235468261,
         "name": "json-yaml-validate",
@@ -225494,11 +224953,7 @@
       }
     },
     "chainguard-actions/replace-tokens": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Github Actions"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1235510056,
         "name": "replace-tokens",
@@ -225526,11 +224981,7 @@
       }
     },
     "chainguard-actions/ghcommit-action": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Github Actions"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1233777945,
         "name": "ghcommit-action",
@@ -225558,13 +225009,7 @@
       }
     },
     "chainguard-actions/scan-action": {
-      "lists": [
-        "CI/CD",
-        "Devops",
-        "Docker and OCI containers",
-        "Github Actions",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1235484242,
         "name": "scan-action",
@@ -225592,11 +225037,7 @@
       }
     },
     "chainguard-actions/black": {
-      "lists": [
-        "Github Actions",
-        "Infosec",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1212584127,
         "name": "black",
@@ -226323,10 +225764,7 @@
       }
     },
     "mindsdb/minds-platform": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 143328315,
         "name": "minds-platform",
@@ -226655,9 +226093,7 @@
       }
     },
     "daijro/camoufox": {
-      "lists": [
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 834082440,
         "name": "camoufox",
@@ -226895,10 +226331,7 @@
       }
     },
     "bottobot/touchdesigner-mcp-server": {
-      "lists": [
-        "Machine Learning",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1028313689,
         "name": "touchdesigner-mcp-server",
@@ -227413,10 +226846,7 @@
       }
     },
     "informalsystems/quint": {
-      "lists": [
-        "Devops",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 371719112,
         "name": "quint",
@@ -227751,9 +227181,7 @@
       }
     },
     "thdxg/macterm": {
-      "lists": [
-        "Linux CLI Tools"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1208287465,
         "name": "macterm",
@@ -228243,10 +227671,7 @@
       }
     },
     "0xhckr/ghostty-shaders": {
-      "lists": [
-        "Linux CLI Tools",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 874345122,
         "name": "ghostty-shaders",
@@ -229092,9 +228517,7 @@
       }
     },
     "microsoft/foundry-toolkit": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 729302588,
         "name": "foundry-toolkit",
@@ -230351,10 +229774,7 @@
       }
     },
     "computerequipmentgroup/equip-1": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 963843013,
         "name": "equip-1",
@@ -230722,10 +230142,7 @@
       }
     },
     "chopratejas/headroom": {
-      "lists": [
-        "Machine Learning",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1129940957,
         "name": "headroom",
@@ -231599,12 +231016,7 @@
       }
     },
     "bytedance/monoio": {
-      "lists": [
-        "Devops",
-        "eBPF",
-        "Networking",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 433350425,
         "name": "monoio",
@@ -231885,9 +231297,7 @@
       }
     },
     "jdx/aube": {
-      "lists": [
-        "JavaScript"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1214542327,
         "name": "aube",
@@ -232501,10 +231911,7 @@
       }
     },
     "safishamsi/graphify": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1200597263,
         "name": "graphify",
@@ -232879,10 +232286,7 @@
       }
     },
     "mindsdb/minds": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 143328315,
         "name": "minds",
@@ -233472,12 +232876,7 @@
       }
     },
     "IliasHad/edit-mind": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning",
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1079947190,
         "name": "edit-mind",
@@ -233999,9 +233398,7 @@
       }
     },
     "venoodkhatuva12/pem_key_generator": {
-      "lists": [
-        "Bash"
-      ],
+      "lists": [],
       "metadata": {
         "id": 66079701,
         "name": "pem_key_generator",
@@ -235552,10 +234949,7 @@
       }
     },
     "xberg-io/kreuzberg": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 925434317,
         "name": "kreuzberg",
@@ -235980,10 +235374,7 @@
       }
     },
     "workweave/router": {
-      "lists": [
-        "Machine Learning",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1222789989,
         "name": "router",
@@ -236721,10 +236112,7 @@
       }
     },
     "itsthelore/wayfinder-router": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1271892689,
         "name": "wayfinder-router",
@@ -236904,10 +236292,7 @@
       }
     },
     "Open-Legal-Products/mike": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1224854794,
         "name": "mike",
@@ -237181,10 +236566,7 @@
       }
     },
     "Nx-Nass/Nasscad_4.2.7": {
-      "lists": [
-        "Music and Video",
-        "WASM"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1222551432,
         "name": "Nasscad_4.2.7",
@@ -237395,9 +236777,7 @@
       }
     },
     "Radexito/DjManager": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1141256983,
         "name": "DjManager",
@@ -238767,10 +238147,7 @@
       }
     },
     "itsthelore/WayfinderRouter": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1271892689,
         "name": "WayfinderRouter",
@@ -240417,10 +239794,7 @@
       }
     },
     "Blaizzy/nativ": {
-      "lists": [
-        "Apple and M1 virtualization",
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1306758289,
         "name": "nativ",
@@ -240846,9 +240220,7 @@
       }
     },
     "BayLing-Models/BayLing-Speech": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 855162700,
         "name": "BayLing-Speech",
@@ -240939,9 +240311,7 @@
       }
     },
     "go-ctap/winhello": {
-      "lists": [
-        "GoLang"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1013817195,
         "name": "winhello",
@@ -242606,12 +241976,7 @@
       }
     },
     "nottelabs/reverse-api-engineer": {
-      "lists": [
-        "API",
-        "Infosec",
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1121759870,
         "name": "reverse-api-engineer",
@@ -243986,10 +243351,7 @@
       }
     },
     "pitiflautico/neobrowser": {
-      "lists": [
-        "Machine Learning",
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1180162454,
         "name": "neobrowser",
@@ -244392,9 +243754,7 @@
       }
     },
     "khangvum/homelab-iac-config": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 982409981,
         "name": "homelab-iac-config",
@@ -244481,9 +243841,7 @@
       }
     },
     "khangvum/homelab-iac": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 982409981,
         "name": "homelab-iac",
@@ -245825,11 +245183,7 @@
       }
     },
     "danielbaldwin47/resolve-mcp": {
-      "lists": [
-        "Machine Learning",
-        "Music and Video",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1323433703,
         "name": "resolve-mcp",
@@ -246162,9 +245516,7 @@
       }
     },
     "metainternal/llama-cookbook": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 667297720,
         "name": "llama-cookbook",
@@ -246500,10 +245852,7 @@
       }
     },
     "mohamdev/InstantHMR": {
-      "lists": [
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1224469108,
         "name": "InstantHMR",
@@ -248772,9 +248121,7 @@
       }
     },
     "astral-sh/tar-codec": {
-      "lists": [
-        "Rust"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1253843230,
         "name": "tar-codec",
@@ -249198,9 +248545,7 @@
       }
     },
     "nsaintot/cdj3k-emu": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1233907061,
         "name": "cdj3k-emu",
@@ -249228,9 +248573,7 @@
       }
     },
     "erhan-/rb4tab": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1378653248,
         "name": "rb4tab",
@@ -249258,10 +248601,7 @@
       }
     },
     "ip2k/mvave-fm1-open-firmware": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1359570557,
         "name": "mvave-fm1-open-firmware",
@@ -249349,11 +248689,7 @@
       }
     },
     "Anil-matcha/open-dots": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 645381450,
         "name": "open-dots",
@@ -250048,9 +249384,7 @@
       }
     },
     "johnneerdael/ProjectM-TV": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1036756804,
         "name": "ProjectM-TV",
@@ -250386,8 +249720,7 @@
     "cactus-compute/cactus": {
       "lists": [
         "Machine Learning",
-        "DIY",
-        "Python"
+        "DIY"
       ],
       "metadata": {
         "id": 971447302,
@@ -251452,9 +250785,7 @@
       }
     },
     "dylanroscover/Sndviz": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 256874444,
         "name": "Sndviz",
@@ -252419,11 +251750,7 @@
       }
     },
     "Anil-matcha/open-duet": {
-      "lists": [
-        "JavaScript",
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 645381450,
         "name": "open-duet",
@@ -252451,9 +251778,7 @@
       }
     },
     "oosexgang/hackios-xnu-kernel": {
-      "lists": [
-        "Apple and M1 virtualization"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1429328794,
         "name": "hackios-xnu-kernel",
@@ -252818,10 +252143,7 @@
       }
     },
     "LioraLabs/ppu.toys": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1375075688,
         "name": "ppu.toys",
@@ -254945,9 +254267,7 @@
       }
     },
     "mark-coniglio/Syphon-Virtual-Webcam": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 275105026,
         "name": "Syphon-Virtual-Webcam",
@@ -255318,9 +254638,7 @@
       }
     },
     "graealex/WaveDudeNext": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1424817557,
         "name": "WaveDudeNext",
@@ -255987,9 +255305,7 @@
       }
     },
     "neondatabase/electric-pglite": {
-      "lists": [
-        "WASM"
-      ],
+      "lists": [],
       "metadata": {
         "id": 759893102,
         "name": "electric-pglite",
@@ -256567,9 +255883,7 @@
       }
     },
     "electric-sql/electric-pglite": {
-      "lists": [
-        "WASM"
-      ],
+      "lists": [],
       "metadata": {
         "id": 759893102,
         "name": "electric-pglite",
@@ -257498,9 +256812,7 @@
       }
     },
     "ItsNotRexed/Leonida": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1465855400,
         "name": "Leonida",
@@ -259411,9 +258723,7 @@
       }
     },
     "QuixiAI/nvdriver": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1474889702,
         "name": "nvdriver",
@@ -260145,9 +259455,7 @@
       }
     },
     "alpha-omega-security/awesome-post-quantum-support": {
-      "lists": [
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1484736771,
         "name": "awesome-post-quantum-support",
