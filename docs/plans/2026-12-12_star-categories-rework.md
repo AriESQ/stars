@@ -175,9 +175,17 @@ by third parties.
     tested here. The existing `gh` token has no `user` scope, so it can't write lists.
 - **Reading lists** (`user(login:) { lists }`): the docs describe lists as public, but the
   schema has `isPrivate`, so private lists probably exist and are visible only to their
-  owner. Public lists should be readable with any token. That could replace the HTML scraping in `update_star_lists.py` and
-  help with #33 and #34. Not yet tested, neither with a local token nor with the Actions
-  token.
+  owner. Public lists should be readable with any token. That could replace the HTML
+  scraping in `update_star_lists.py` and help with #33 and #34.
+  - **Tested 2026-12-13 with the local `gh` token (`gist`, `read:org`, `repo`, no
+    `user`):** works. It returned all 32 lists with item counts; none are private. Still
+    untested with the Actions token.
+  - The item counts are lower than the tags in `github_stars.json` for 27 of 32 lists (for
+    example Music and Video: API 2207, JSON 2288). The JSON keeps tags for repos no longer in
+    a list or no longer starred (#31, #39).
+- **The account is at 32 lists, GitHub's reported cap** (community; the docs don't state a
+  limit). Creating the Virtualization list (section 5) only works after a merge or delete
+  frees a slot, so do the merges first.
 - **This repo's workflows only use `secrets.GITHUB_TOKEN`**, the automatic Actions token.
   It is scoped to this repository and can't change your stars or lists. Any write needs a
   new token: run a script locally with a classic `user`-scope token, or store one as a
