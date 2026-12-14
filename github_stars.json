@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T03:11:11.254025+00:00",
+  "last_updated": "2026-12-14T19:17:28.150617+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260685,6 +260685,46 @@
         "fetched_at": "2026-12-13T17:54:45.058608+00:00",
         "status": "ok"
       }
+    },
+    "jlfwong/speedscope": {
+      "lists": [],
+      "metadata": {
+        "id": 111653897,
+        "name": "speedscope",
+        "full_name": "jlfwong/speedscope",
+        "description": "\ud83d\udd2c A fast, interactive web-based viewer for performance profiles.",
+        "url": "https://github.com/jlfwong/speedscope",
+        "homepage": "https://www.speedscope.app",
+        "language": "TypeScript",
+        "stars": 6794,
+        "forks": 328,
+        "open_issues": 164,
+        "created_at": "2017-11-22T08:01:13Z",
+        "updated_at": "2026-12-14T17:16:54Z",
+        "pushed_at": "2026-05-15T15:39:25Z",
+        "starred_at": "2026-12-14T17:16:54Z"
+      },
+      "last_updated": "2026-12-14T19:17:27.741832+00:00"
+    },
+    "longbridge/gpui-kit": {
+      "lists": [],
+      "metadata": {
+        "id": 814684486,
+        "name": "gpui-kit",
+        "full_name": "longbridge/gpui-kit",
+        "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+        "url": "https://github.com/longbridge/gpui-kit",
+        "homepage": "http://gpui-kit.com",
+        "language": "Rust",
+        "stars": 22612,
+        "forks": 1437,
+        "open_issues": 62,
+        "created_at": "2024-06-13T13:45:39Z",
+        "updated_at": "2026-12-14T19:15:31Z",
+        "pushed_at": "2026-12-14T17:48:37Z",
+        "starred_at": "2026-12-14T17:14:22Z"
+      },
+      "last_updated": "2026-12-14T19:17:28.150477+00:00"
     }
   },
   "last_processed_index": 0,
@@ -260694,5 +260734,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"5994d236b9ff8da859d325952f93c546ffdc72eeb50f624aba38997fd1cb484b\""
+  "profile_etag": "W/\"e3c52eef1a0939a90caf454052d2e282506b981f3ae7b709bf47499f82b0a4b9\""
 }
