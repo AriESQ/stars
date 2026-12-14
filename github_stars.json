@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T19:27:38.975677+00:00",
+  "last_updated": "2026-12-14T19:27:57.969495+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260706,7 +260706,15 @@
         "pushed_at": "2026-05-15T15:39:25Z",
         "starred_at": "2026-12-14T17:16:54Z"
       },
-      "last_updated": "2026-12-14T19:17:27.741832+00:00"
+      "last_updated": "2026-12-14T19:17:27.741832+00:00",
+      "readme": {
+        "path": "readmes/jlfwong+speedscope+README.md",
+        "etag": "W/\"72f6a2ddf31974a07e2db55b7e39e6eca23d772e\"",
+        "sha": "72f6a2ddf31974a07e2db55b7e39e6eca23d772e",
+        "size": 7676,
+        "fetched_at": "2026-12-14T19:27:57.637021+00:00",
+        "status": "ok"
+      }
     },
     "longbridge/gpui-kit": {
       "lists": [
@@ -260728,7 +260736,15 @@
         "pushed_at": "2026-12-14T17:48:37Z",
         "starred_at": "2026-12-14T17:14:22Z"
       },
-      "last_updated": "2026-12-14T19:17:28.150477+00:00"
+      "last_updated": "2026-12-14T19:17:28.150477+00:00",
+      "readme": {
+        "path": "readmes/longbridge+gpui-kit+README.md",
+        "etag": "W/\"5298ba9513f25d52dcd0e393eb9600ee3fc1c078\"",
+        "sha": "5298ba9513f25d52dcd0e393eb9600ee3fc1c078",
+        "size": 14718,
+        "fetched_at": "2026-12-14T19:27:57.960772+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
