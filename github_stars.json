@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T23:18:19.857265+00:00",
+  "last_updated": "2026-12-15T23:18:40.977723+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260760,7 +260760,15 @@
         "pushed_at": "2026-10-05T03:13:36Z",
         "starred_at": "2026-12-15T22:43:49Z"
       },
-      "last_updated": "2026-12-15T23:08:10.757625+00:00"
+      "last_updated": "2026-12-15T23:08:10.757625+00:00",
+      "readme": {
+        "path": "readmes/5p00kyy+infermeld+README.md",
+        "etag": "W/\"fac9b11ea376a43e1ba2f592a386e2053917b58b\"",
+        "sha": "fac9b11ea376a43e1ba2f592a386e2053917b58b",
+        "size": 13076,
+        "fetched_at": "2026-12-15T23:18:37.314883+00:00",
+        "status": "ok"
+      }
     },
     "gnawbit/tabretake": {
       "lists": [
@@ -260783,7 +260791,15 @@
         "pushed_at": "2026-12-15T07:16:28Z",
         "starred_at": "2026-12-15T21:44:30Z"
       },
-      "last_updated": "2026-12-15T23:08:11.092204+00:00"
+      "last_updated": "2026-12-15T23:08:11.092204+00:00",
+      "readme": {
+        "path": "readmes/gnawbit+tabretake+README.md",
+        "etag": "W/\"dc75cf09519ec54aa8364d2d2074197097739590\"",
+        "sha": "dc75cf09519ec54aa8364d2d2074197097739590",
+        "size": 30687,
+        "fetched_at": "2026-12-15T23:18:40.269238+00:00",
+        "status": "ok"
+      }
     },
     "crowdwave/tellyboypublicfiles": {
       "lists": [
@@ -260805,7 +260821,11 @@
         "pushed_at": "2026-12-04T22:21:32Z",
         "starred_at": "2026-12-15T20:29:10Z"
       },
-      "last_updated": "2026-12-15T23:08:11.506313+00:00"
+      "last_updated": "2026-12-15T23:08:11.506313+00:00",
+      "readme": {
+        "fetched_at": "2026-12-15T23:18:39.911502+00:00",
+        "status": "missing"
+      }
     },
     "cloudflare/roughtime": {
       "lists": [
@@ -260828,7 +260848,15 @@
         "pushed_at": "2026-04-28T20:48:37Z",
         "starred_at": "2026-12-15T16:21:25Z"
       },
-      "last_updated": "2026-12-15T23:08:11.892122+00:00"
+      "last_updated": "2026-12-15T23:08:11.892122+00:00",
+      "readme": {
+        "path": "readmes/cloudflare+roughtime+README.md",
+        "etag": "W/\"65703ed42420412a0f975f244906580c1602e901\"",
+        "sha": "65703ed42420412a0f975f244906580c1602e901",
+        "size": 2673,
+        "fetched_at": "2026-12-15T23:18:39.555223+00:00",
+        "status": "ok"
+      }
     },
     "cel-expr/cel-spec": {
       "lists": [
@@ -260851,7 +260879,15 @@
         "pushed_at": "2026-12-11T02:11:50Z",
         "starred_at": "2026-12-15T16:15:38Z"
       },
-      "last_updated": "2026-12-15T23:08:12.254718+00:00"
+      "last_updated": "2026-12-15T23:08:12.254718+00:00",
+      "readme": {
+        "path": "readmes/cel-expr+cel-spec+README.md",
+        "etag": "W/\"b51c6989b011c3ebd29f11c4eb4c731a93fefea7\"",
+        "sha": "b51c6989b011c3ebd29f11c4eb4c731a93fefea7",
+        "size": 3318,
+        "fetched_at": "2026-12-15T23:18:39.095824+00:00",
+        "status": "ok"
+      }
     },
     "C2SP/C2SP": {
       "lists": [
@@ -260873,7 +260909,15 @@
         "pushed_at": "2026-12-04T19:31:23Z",
         "starred_at": "2026-12-15T07:26:55Z"
       },
-      "last_updated": "2026-12-15T23:08:12.579984+00:00"
+      "last_updated": "2026-12-15T23:08:12.579984+00:00",
+      "readme": {
+        "path": "readmes/C2SP+C2SP+README.md",
+        "etag": "W/\"e8418e2b05b3395b90e1f096b658ba995a7dd850\"",
+        "sha": "e8418e2b05b3395b90e1f096b658ba995a7dd850",
+        "size": 2806,
+        "fetched_at": "2026-12-15T23:18:37.943917+00:00",
+        "status": "ok"
+      }
     },
     "Keksuccino/Claude-Prompt-Tweaker": {
       "lists": [
@@ -260896,7 +260940,15 @@
         "pushed_at": "2026-12-06T14:12:01Z",
         "starred_at": "2026-12-15T05:56:03Z"
       },
-      "last_updated": "2026-12-15T23:08:12.902707+00:00"
+      "last_updated": "2026-12-15T23:08:12.902707+00:00",
+      "readme": {
+        "path": "readmes/Keksuccino+Claude-Prompt-Tweaker+README.md",
+        "etag": "W/\"2ddb81229c04de6e29be4f04deaf73a48221e0a9\"",
+        "sha": "2ddb81229c04de6e29be4f04deaf73a48221e0a9",
+        "size": 2175,
+        "fetched_at": "2026-12-15T23:18:38.401364+00:00",
+        "status": "ok"
+      }
     },
     "whatwg/url": {
       "lists": [],
@@ -260916,7 +260968,15 @@
         "pushed_at": "2026-12-08T12:35:20Z",
         "starred_at": "2026-12-15T00:16:48Z"
       },
-      "last_updated": "2026-12-15T23:08:13.244110+00:00"
+      "last_updated": "2026-12-15T23:08:13.244110+00:00",
+      "readme": {
+        "path": "readmes/whatwg+url+README.md",
+        "etag": "W/\"a8f588a9fef92c9e351868886f342b84f7217dff\"",
+        "sha": "a8f588a9fef92c9e351868886f342b84f7217dff",
+        "size": 5667,
+        "fetched_at": "2026-12-15T23:18:40.644345+00:00",
+        "status": "ok"
+      }
     },
     "zju3dv/INTACT-JEPA": {
       "lists": [
@@ -260938,7 +260998,15 @@
         "pushed_at": "2026-12-01T11:15:54Z",
         "starred_at": "2026-12-14T21:59:41Z"
       },
-      "last_updated": "2026-12-15T23:08:13.618060+00:00"
+      "last_updated": "2026-12-15T23:08:13.618060+00:00",
+      "readme": {
+        "path": "readmes/zju3dv+INTACT-JEPA+README.md",
+        "etag": "W/\"0f8f3f66842eca376b05704d3a8bc96b3ac0f2e9\"",
+        "sha": "0f8f3f66842eca376b05704d3a8bc96b3ac0f2e9",
+        "size": 21857,
+        "fetched_at": "2026-12-15T23:18:40.977326+00:00",
+        "status": "ok"
+      }
     },
     "700EVO/XDJ-700-EVO": {
       "lists": [
@@ -260960,7 +261028,15 @@
         "pushed_at": "2026-12-14T14:03:58Z",
         "starred_at": "2026-12-14T21:43:45Z"
       },
-      "last_updated": "2026-12-15T23:08:13.988408+00:00"
+      "last_updated": "2026-12-15T23:08:13.988408+00:00",
+      "readme": {
+        "path": "readmes/700EVO+XDJ-700-EVO+README.md",
+        "etag": "W/\"6d3881d0324b375583801c8dcc08d726ff878dce\"",
+        "sha": "6d3881d0324b375583801c8dcc08d726ff878dce",
+        "size": 12357,
+        "fetched_at": "2026-12-15T23:18:37.639296+00:00",
+        "status": "ok"
+      }
     },
     "KnowifyLab/Understand-Anything": {
       "lists": [
@@ -260982,7 +261058,15 @@
         "pushed_at": "2026-12-15T20:27:13Z",
         "starred_at": "2026-05-01T22:22:51Z"
       },
-      "last_updated": "2026-12-15T23:08:14.550980+00:00"
+      "last_updated": "2026-12-15T23:08:14.550980+00:00",
+      "readme": {
+        "path": "readmes/KnowifyLab+Understand-Anything+README.md",
+        "etag": "W/\"08a25c3ee000a57bf7bae777aac4a72aeab3b65b\"",
+        "sha": "08a25c3ee000a57bf7bae777aac4a72aeab3b65b",
+        "size": 23455,
+        "fetched_at": "2026-12-15T23:18:38.727612+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
