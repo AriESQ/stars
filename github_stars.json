@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T19:27:57.969495+00:00",
+  "last_updated": "2026-12-15T23:08:14.551029+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -260745,6 +260745,226 @@
         "fetched_at": "2026-12-14T19:27:57.960772+00:00",
         "status": "ok"
       }
+    },
+    "5p00kyy/infermeld": {
+      "lists": [],
+      "metadata": {
+        "id": 1405013043,
+        "name": "infermeld",
+        "full_name": "5p00kyy/infermeld",
+        "description": "A guarded Linux companion kit for AMD Vulkan + NVIDIA CUDA inference, powered by llama.cpp.",
+        "url": "https://github.com/5p00kyy/infermeld",
+        "homepage": "https://5p00kyy.github.io/infermeld/",
+        "language": "Python",
+        "stars": 4,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-10-05T02:27:55Z",
+        "updated_at": "2026-12-15T22:43:50Z",
+        "pushed_at": "2026-10-05T03:13:36Z",
+        "starred_at": "2026-12-15T22:43:49Z"
+      },
+      "last_updated": "2026-12-15T23:08:10.757625+00:00"
+    },
+    "gnawbit/tabretake": {
+      "lists": [],
+      "metadata": {
+        "id": 1445351907,
+        "name": "tabretake",
+        "full_name": "gnawbit/tabretake",
+        "description": "Create repeatable web app demos, README GIFs and 9:16 videos from editable JSON steps or existing screen recordings. Local CLI and Agent Skill for Claude Code, Codex and Cursor.",
+        "url": "https://github.com/gnawbit/tabretake",
+        "homepage": "https://gnawbit.github.io/tabretake/",
+        "language": "JavaScript",
+        "stars": 151,
+        "forks": 7,
+        "open_issues": 1,
+        "created_at": "2026-11-04T08:19:57Z",
+        "updated_at": "2026-12-15T21:44:30Z",
+        "pushed_at": "2026-12-15T07:16:28Z",
+        "starred_at": "2026-12-15T21:44:30Z"
+      },
+      "last_updated": "2026-12-15T23:08:11.092204+00:00"
+    },
+    "crowdwave/tellyboypublicfiles": {
+      "lists": [],
+      "metadata": {
+        "id": 1469491158,
+        "name": "tellyboypublicfiles",
+        "full_name": "crowdwave/tellyboypublicfiles",
+        "description": "Public files for the TellyBoy videos",
+        "url": "https://github.com/crowdwave/tellyboypublicfiles",
+        "homepage": null,
+        "language": "HTML",
+        "stars": 3,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-24T01:03:20Z",
+        "updated_at": "2026-12-15T20:29:11Z",
+        "pushed_at": "2026-12-04T22:21:32Z",
+        "starred_at": "2026-12-15T20:29:10Z"
+      },
+      "last_updated": "2026-12-15T23:08:11.506313+00:00"
+    },
+    "cloudflare/roughtime": {
+      "lists": [],
+      "metadata": {
+        "id": 146946281,
+        "name": "roughtime",
+        "full_name": "cloudflare/roughtime",
+        "description": "A secure clock-synchronization protocol for when rough is enough.",
+        "url": "https://github.com/cloudflare/roughtime",
+        "homepage": "https://developers.cloudflare.com/time-services/roughtime/",
+        "language": "Go",
+        "stars": 182,
+        "forks": 35,
+        "open_issues": 8,
+        "created_at": "2018-08-31T22:06:02Z",
+        "updated_at": "2026-12-15T16:21:25Z",
+        "pushed_at": "2026-04-28T20:48:37Z",
+        "starred_at": "2026-12-15T16:21:25Z"
+      },
+      "last_updated": "2026-12-15T23:08:11.892122+00:00"
+    },
+    "cel-expr/cel-spec": {
+      "lists": [],
+      "metadata": {
+        "id": 102390943,
+        "name": "cel-spec",
+        "full_name": "cel-expr/cel-spec",
+        "description": "Common Expression Language -- specification and binary representation",
+        "url": "https://github.com/cel-expr/cel-spec",
+        "homepage": "https://cel.dev",
+        "language": "Python",
+        "stars": 4086,
+        "forks": 311,
+        "open_issues": 85,
+        "created_at": "2017-09-04T18:33:35Z",
+        "updated_at": "2026-12-15T19:31:49Z",
+        "pushed_at": "2026-12-11T02:11:50Z",
+        "starred_at": "2026-12-15T16:15:38Z"
+      },
+      "last_updated": "2026-12-15T23:08:12.254718+00:00"
+    },
+    "C2SP/C2SP": {
+      "lists": [],
+      "metadata": {
+        "id": 324658085,
+        "name": "C2SP",
+        "full_name": "C2SP/C2SP",
+        "description": "Community Cryptography Specification Project",
+        "url": "https://github.com/C2SP/C2SP",
+        "homepage": "https://c2sp.org",
+        "language": "Go",
+        "stars": 707,
+        "forks": 117,
+        "open_issues": 60,
+        "created_at": "2020-12-27T00:21:17Z",
+        "updated_at": "2026-12-15T07:26:55Z",
+        "pushed_at": "2026-12-04T19:31:23Z",
+        "starred_at": "2026-12-15T07:26:55Z"
+      },
+      "last_updated": "2026-12-15T23:08:12.579984+00:00"
+    },
+    "Keksuccino/Claude-Prompt-Tweaker": {
+      "lists": [],
+      "metadata": {
+        "id": 1459527761,
+        "name": "Claude-Prompt-Tweaker",
+        "full_name": "Keksuccino/Claude-Prompt-Tweaker",
+        "description": "A mod for Claude Code that lets you see and edit almost all system instructions and context injections the app attaches to conversations.",
+        "url": "https://github.com/Keksuccino/Claude-Prompt-Tweaker",
+        "homepage": "",
+        "language": "TypeScript",
+        "stars": 3,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-16T04:12:03Z",
+        "updated_at": "2026-12-15T05:56:04Z",
+        "pushed_at": "2026-12-06T14:12:01Z",
+        "starred_at": "2026-12-15T05:56:03Z"
+      },
+      "last_updated": "2026-12-15T23:08:12.902707+00:00"
+    },
+    "whatwg/url": {
+      "lists": [],
+      "metadata": {
+        "id": 5871569,
+        "name": "url",
+        "full_name": "whatwg/url",
+        "description": "URL Standard",
+        "url": "https://github.com/whatwg/url",
+        "homepage": "https://url.spec.whatwg.org/",
+        "language": "HTML",
+        "stars": 644,
+        "forks": 172,
+        "open_issues": 68,
+        "created_at": "2012-09-19T12:44:40Z",
+        "updated_at": "2026-12-15T00:58:51Z",
+        "pushed_at": "2026-12-08T12:35:20Z",
+        "starred_at": "2026-12-15T00:16:48Z"
+      },
+      "last_updated": "2026-12-15T23:08:13.244110+00:00"
+    },
+    "zju3dv/INTACT-JEPA": {
+      "lists": [],
+      "metadata": {
+        "id": 1315107360,
+        "name": "INTACT-JEPA",
+        "full_name": "zju3dv/INTACT-JEPA",
+        "description": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.",
+        "url": "https://github.com/zju3dv/INTACT-JEPA",
+        "homepage": "https://zju3dv.github.io/INTACT-JEPA/",
+        "language": "Python",
+        "stars": 486,
+        "forks": 61,
+        "open_issues": 0,
+        "created_at": "2026-07-28T14:57:30Z",
+        "updated_at": "2026-12-15T22:55:15Z",
+        "pushed_at": "2026-12-01T11:15:54Z",
+        "starred_at": "2026-12-14T21:59:41Z"
+      },
+      "last_updated": "2026-12-15T23:08:13.618060+00:00"
+    },
+    "700EVO/XDJ-700-EVO": {
+      "lists": [],
+      "metadata": {
+        "id": 1427678719,
+        "name": "XDJ-700-EVO",
+        "full_name": "700EVO/XDJ-700-EVO",
+        "description": "A collection of open-source firmware mods for the Pioneer XDJ-700",
+        "url": "https://github.com/700EVO/XDJ-700-EVO",
+        "homepage": null,
+        "language": "C++",
+        "stars": 20,
+        "forks": 1,
+        "open_issues": 2,
+        "created_at": "2026-10-20T23:47:26Z",
+        "updated_at": "2026-12-15T15:49:28Z",
+        "pushed_at": "2026-12-14T14:03:58Z",
+        "starred_at": "2026-12-14T21:43:45Z"
+      },
+      "last_updated": "2026-12-15T23:08:13.988408+00:00"
+    },
+    "KnowifyLab/Understand-Anything": {
+      "lists": [],
+      "metadata": {
+        "id": 1182081931,
+        "name": "Understand-Anything",
+        "full_name": "KnowifyLab/Understand-Anything",
+        "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+        "url": "https://github.com/KnowifyLab/Understand-Anything",
+        "homepage": "https://understand-anything.com/",
+        "language": "TypeScript",
+        "stars": 96557,
+        "forks": 8206,
+        "open_issues": 390,
+        "created_at": "2026-03-15T02:30:51Z",
+        "updated_at": "2026-12-15T23:04:27Z",
+        "pushed_at": "2026-12-15T20:27:13Z",
+        "starred_at": "2026-05-01T22:22:51Z"
+      },
+      "last_updated": "2026-12-15T23:08:14.550980+00:00"
     }
   },
   "last_processed_index": 0,
@@ -260754,5 +260974,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"e3c52eef1a0939a90caf454052d2e282506b981f3ae7b709bf47499f82b0a4b9\""
+  "profile_etag": "W/\"58bfc2f8b2dd8ee3db1919448776d737b16bf4691fab1fdf9abb511b658d1e91\""
 }
