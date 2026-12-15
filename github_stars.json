@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T23:08:14.551029+00:00",
+  "last_updated": "2026-12-15T23:18:19.857265+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -162272,9 +162272,7 @@
       }
     },
     "finopsfoundation/finops-landscape": {
-      "lists": [
-        "Devops"
-      ],
+      "lists": [],
       "metadata": {
         "id": 257394335,
         "name": "finops-landscape",
@@ -231325,9 +231323,7 @@
       }
     },
     "Egonex-AI/Understand-Anything": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1182081931,
         "name": "Understand-Anything",
@@ -254516,10 +254512,7 @@
       }
     },
     "rkaehn/uniform": {
-      "lists": [
-        "JavaScript",
-        "WASM"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1302655863,
         "name": "uniform",
@@ -260747,7 +260740,10 @@
       }
     },
     "5p00kyy/infermeld": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1405013043,
         "name": "infermeld",
@@ -260767,7 +260763,10 @@
       "last_updated": "2026-12-15T23:08:10.757625+00:00"
     },
     "gnawbit/tabretake": {
-      "lists": [],
+      "lists": [
+        "FFmpeg",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1445351907,
         "name": "tabretake",
@@ -260787,7 +260786,9 @@
       "last_updated": "2026-12-15T23:08:11.092204+00:00"
     },
     "crowdwave/tellyboypublicfiles": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1469491158,
         "name": "tellyboypublicfiles",
@@ -260807,7 +260808,10 @@
       "last_updated": "2026-12-15T23:08:11.506313+00:00"
     },
     "cloudflare/roughtime": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "GoLang"
+      ],
       "metadata": {
         "id": 146946281,
         "name": "roughtime",
@@ -260827,7 +260831,10 @@
       "last_updated": "2026-12-15T23:08:11.892122+00:00"
     },
     "cel-expr/cel-spec": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "Infosec"
+      ],
       "metadata": {
         "id": 102390943,
         "name": "cel-spec",
@@ -260847,7 +260854,9 @@
       "last_updated": "2026-12-15T23:08:12.254718+00:00"
     },
     "C2SP/C2SP": {
-      "lists": [],
+      "lists": [
+        "Infosec"
+      ],
       "metadata": {
         "id": 324658085,
         "name": "C2SP",
@@ -260867,7 +260876,10 @@
       "last_updated": "2026-12-15T23:08:12.579984+00:00"
     },
     "Keksuccino/Claude-Prompt-Tweaker": {
-      "lists": [],
+      "lists": [
+        "Linux CLI Tools",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1459527761,
         "name": "Claude-Prompt-Tweaker",
@@ -260907,7 +260919,9 @@
       "last_updated": "2026-12-15T23:08:13.244110+00:00"
     },
     "zju3dv/INTACT-JEPA": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 1315107360,
         "name": "INTACT-JEPA",
@@ -260927,7 +260941,9 @@
       "last_updated": "2026-12-15T23:08:13.618060+00:00"
     },
     "700EVO/XDJ-700-EVO": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1427678719,
         "name": "XDJ-700-EVO",
@@ -260947,7 +260963,9 @@
       "last_updated": "2026-12-15T23:08:13.988408+00:00"
     },
     "KnowifyLab/Understand-Anything": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1182081931,
         "name": "Understand-Anything",
