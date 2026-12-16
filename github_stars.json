@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T14:57:33.321984+00:00",
+  "last_updated": "2026-12-16T21:12:40.721199+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261069,6 +261069,86 @@
         "fetched_at": "2026-12-15T23:18:38.727612+00:00",
         "status": "ok"
       }
+    },
+    "manfredi90/OSSC-Downscaler": {
+      "lists": [],
+      "metadata": {
+        "id": 1440648291,
+        "name": "OSSC-Downscaler",
+        "full_name": "manfredi90/OSSC-Downscaler",
+        "description": "OSSC Downscaler \u2014 unofficial firmware: HD/31kHz VGA input to 15kHz 240p/480i output",
+        "url": "https://github.com/manfredi90/OSSC-Downscaler",
+        "homepage": "",
+        "language": "C",
+        "stars": 19,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-10-31T08:12:35Z",
+        "updated_at": "2026-12-16T19:39:13Z",
+        "pushed_at": "2026-12-15T17:44:23Z",
+        "starred_at": "2026-12-16T19:39:13Z"
+      },
+      "last_updated": "2026-12-16T21:12:39.680071+00:00"
+    },
+    "apple/container-examples": {
+      "lists": [],
+      "metadata": {
+        "id": 1431409878,
+        "name": "container-examples",
+        "full_name": "apple/container-examples",
+        "description": null,
+        "url": "https://github.com/apple/container-examples",
+        "homepage": null,
+        "language": "Swift",
+        "stars": 24,
+        "forks": 5,
+        "open_issues": 3,
+        "created_at": "2026-10-23T18:28:09Z",
+        "updated_at": "2026-12-16T18:34:03Z",
+        "pushed_at": "2026-11-30T19:08:54Z",
+        "starred_at": "2026-12-16T17:55:27Z"
+      },
+      "last_updated": "2026-12-16T21:12:40.028597+00:00"
+    },
+    "cleett/amda": {
+      "lists": [],
+      "metadata": {
+        "id": 1465013787,
+        "name": "amda",
+        "full_name": "cleett/amda",
+        "description": "CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies",
+        "url": "https://github.com/cleett/amda",
+        "homepage": "",
+        "language": "Rust",
+        "stars": 170,
+        "forks": 8,
+        "open_issues": 8,
+        "created_at": "2026-11-20T05:19:26Z",
+        "updated_at": "2026-12-16T21:07:29Z",
+        "pushed_at": "2026-12-16T14:48:29Z",
+        "starred_at": "2026-12-16T16:32:27Z"
+      },
+      "last_updated": "2026-12-16T21:12:40.363247+00:00"
+    },
+    "Shrey113/Adb-Device-Manager": {
+      "lists": [],
+      "metadata": {
+        "id": 1093596767,
+        "name": "Adb-Device-Manager",
+        "full_name": "Shrey113/Adb-Device-Manager",
+        "description": "Dual-control Android management for Windows \u2014 ADB Mode (scrcpy GUI mirroring & control) and App Mode (calls, media, notifications, Audio Cast).",
+        "url": "https://github.com/Shrey113/Adb-Device-Manager",
+        "homepage": "https://shrey113.github.io/Adb-Device-Manager/",
+        "language": "HTML",
+        "stars": 678,
+        "forks": 38,
+        "open_issues": 0,
+        "created_at": "2025-11-10T15:29:00Z",
+        "updated_at": "2026-12-16T17:02:03Z",
+        "pushed_at": "2026-12-06T22:22:16Z",
+        "starred_at": "2026-11-30T15:00:57Z"
+      },
+      "last_updated": "2026-12-16T21:12:40.721163+00:00"
     }
   },
   "last_processed_index": 0,
@@ -261078,5 +261158,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"c49cc117ffd5a89929a635c08da33ca1eb374f38a0bbad30937ffb4f44d45710\""
+  "profile_etag": "W/\"097146f14b1cf88bb8dafeaed9799c5bb816ef32f384204b748053aabdb6b4c3\""
 }
