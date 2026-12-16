@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T21:22:37.529740+00:00",
+  "last_updated": "2026-12-16T21:22:55.292214+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261090,7 +261090,15 @@
         "pushed_at": "2026-12-15T17:44:23Z",
         "starred_at": "2026-12-16T19:39:13Z"
       },
-      "last_updated": "2026-12-16T21:12:39.680071+00:00"
+      "last_updated": "2026-12-16T21:12:39.680071+00:00",
+      "readme": {
+        "path": "readmes/manfredi90+OSSC-Downscaler+README.md",
+        "etag": "W/\"7c15bc32dd10903b2ca88e62f48c75212faa4619\"",
+        "sha": "7c15bc32dd10903b2ca88e62f48c75212faa4619",
+        "size": 10847,
+        "fetched_at": "2026-12-16T21:22:55.286094+00:00",
+        "status": "ok"
+      }
     },
     "apple/container-examples": {
       "lists": [
@@ -261114,7 +261122,15 @@
         "pushed_at": "2026-11-30T19:08:54Z",
         "starred_at": "2026-12-16T17:55:27Z"
       },
-      "last_updated": "2026-12-16T21:12:40.028597+00:00"
+      "last_updated": "2026-12-16T21:12:40.028597+00:00",
+      "readme": {
+        "path": "readmes/apple+container-examples+README.md",
+        "etag": "W/\"2384355ef8d75a85a4eebfddbf6809401397765a\"",
+        "sha": "2384355ef8d75a85a4eebfddbf6809401397765a",
+        "size": 3038,
+        "fetched_at": "2026-12-16T21:22:54.669611+00:00",
+        "status": "ok"
+      }
     },
     "cleett/amda": {
       "lists": [
@@ -261136,7 +261152,15 @@
         "pushed_at": "2026-12-16T14:48:29Z",
         "starred_at": "2026-12-16T16:32:27Z"
       },
-      "last_updated": "2026-12-16T21:12:40.363247+00:00"
+      "last_updated": "2026-12-16T21:12:40.363247+00:00",
+      "readme": {
+        "path": "readmes/cleett+amda+README.md",
+        "etag": "W/\"2772196120f92bb184b1a91a2f1cb91bf4132b71\"",
+        "sha": "2772196120f92bb184b1a91a2f1cb91bf4132b71",
+        "size": 11554,
+        "fetched_at": "2026-12-16T21:22:54.955585+00:00",
+        "status": "ok"
+      }
     },
     "Shrey113/Adb-Device-Manager": {
       "lists": [
@@ -261158,7 +261182,15 @@
         "pushed_at": "2026-12-06T22:22:16Z",
         "starred_at": "2026-11-30T15:00:57Z"
       },
-      "last_updated": "2026-12-16T21:12:40.721163+00:00"
+      "last_updated": "2026-12-16T21:12:40.721163+00:00",
+      "readme": {
+        "path": "readmes/Shrey113+Adb-Device-Manager+README.md",
+        "etag": "W/\"2dcc5d8ff5a6137fcc15035e9de13f1f6694e90d\"",
+        "sha": "2dcc5d8ff5a6137fcc15035e9de13f1f6694e90d",
+        "size": 13069,
+        "fetched_at": "2026-12-16T21:22:54.243616+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
