@@ -1,4 +1,4 @@
-"""Add starred repos to a GitHub star list through the GraphQL API.
+"""Change GitHub star lists through the GraphQL API: add repos, merge lists, rename a list.
 
 GitHub has no REST API for star lists. The GraphQL mutation that changes a repo's lists,
 ``updateUserListsForItem``, REPLACES the repo's whole list membership, so this script first
@@ -15,12 +15,15 @@ command line, and never printed or logged. Give it one of two ways:
 * run in a terminal: you are prompted for it, without echo;
 * pipe it: ``pbpaste | uv run python scripts/star_lists.py add ... --token-stdin``.
 
-Example:
+Commands (each is a dry run unless --apply is given):
 
+    # Move Serverless's repos into Devops, then delete Serverless
+    uv run python scripts/star_lists.py merge --from Serverless --into Devops
+    # Rename a list, keeping its description
+    uv run python scripts/star_lists.py rename --list "Apple and M1 virtualization" --to macOS
+    # Add the repos in a file to a list, creating it if needed
     uv run python scripts/star_lists.py add --list Virtualization --create \\
-        --repos-file data/star-lists/virtualization.txt            # dry run
-    uv run python scripts/star_lists.py add --list Virtualization --create \\
-        --repos-file data/star-lists/virtualization.txt --apply    # write
+        --repos-file data/star-lists/virtualization.txt
 """
 
 import argparse
@@ -97,7 +100,7 @@ query($after: String) {
     lists(first: 100, after: $after) {
       totalCount
       pageInfo { hasNextPage endCursor }
-      nodes { id name items { totalCount } }
+      nodes { id name description items { totalCount } }
     }
   }
 }"""
@@ -123,37 +126,53 @@ def get_lists(gql):
         data = gql.query(LISTS_QUERY, {"after": after})["viewer"]
         login = data["login"]
         page = data["lists"]
-        lists += [{"id": n["id"], "name": n["name"], "count": n["items"]["totalCount"]}
-                  for n in page["nodes"]]
+        lists += [{"id": n["id"], "name": n["name"], "description": n.get("description"),
+                   "count": n["items"]["totalCount"]} for n in page["nodes"]]
         if not page["pageInfo"]["hasNextPage"]:
             return login, lists
         after = page["pageInfo"]["endCursor"]
 
 
 def get_memberships(gql, lists):
-    """Map repo node id -> set of list ids, reading every list's items.
+    """Return (repo id -> set of list ids, repo id -> owner/name), reading every list's items.
 
-    Raises if the number of items read for a list differs from its totalCount, because a
-    missed membership would be dropped by updateUserListsForItem.
+    updateUserListsForItem drops any membership it isn't sent, so every visible item must be
+    read. A list's totalCount can include repos the token can't see (private repos, when the
+    token has no 'repo' scope, or deleted ones). Those are safe to skip: a repo the token
+    can't see can't be looked up or updated either. To tell them apart from a read that
+    missed something, a list that comes up short is read a second time; the result is
+    accepted only if both reads return the same repos and count. Otherwise it raises.
     """
-    members = {}
+    members, repo_names = {}, {}
     for i, lst in enumerate(lists, 1):
-        seen, after, total = 0, None, None
-        while True:
-            items = gql.query(LIST_ITEMS_QUERY, {"id": lst["id"], "after": after})["node"]["items"]
-            total = items["totalCount"]
-            for node in items["nodes"]:
-                if node and node.get("id"):
-                    members.setdefault(node["id"], set()).add(lst["id"])
-                    seen += 1
-            if not items["pageInfo"]["hasNextPage"]:
-                break
-            after = items["pageInfo"]["endCursor"]
-        if seen != total:
-            raise GraphQLError(f"list {lst['name']!r}: read {seen} of {total} items; refusing to "
-                               "continue, since a missed membership would be removed")
-        logger.info(f"read list {i}/{len(lists)}: {lst['name']} ({seen} repos)")
-    return members
+        found, total = read_list_items(gql, lst["id"])
+        hidden = total - len(found)
+        if hidden:
+            again, total_again = read_list_items(gql, lst["id"])
+            if again.keys() != found.keys() or total_again != total or hidden < 0:
+                raise GraphQLError(f"list {lst['name']!r}: two reads disagree ({len(found)} and "
+                                   f"{len(again)} of {total}/{total_again} items); refusing to "
+                                   "continue, since a missed membership would be removed")
+            logger.warning(f"list {lst['name']!r}: {hidden} of {total} items not visible to this "
+                           "token (private or deleted repos); this run can't change them")
+        for rid, name in found.items():
+            members.setdefault(rid, set()).add(lst["id"])
+            repo_names[rid] = name
+        logger.info(f"read list {i}/{len(lists)}: {lst['name']} ({len(found)} repos)")
+    return members, repo_names
+
+
+def read_list_items(gql, list_id):
+    """Return ({repo id: owner/name}, totalCount) for one list."""
+    found, after = {}, None
+    while True:
+        items = gql.query(LIST_ITEMS_QUERY, {"id": list_id, "after": after})["node"]["items"]
+        for node in items["nodes"]:
+            if node and node.get("id"):
+                found[node["id"]] = node.get("nameWithOwner", node["id"])
+        if not items["pageInfo"]["hasNextPage"]:
+            return found, items["totalCount"]
+        after = items["pageInfo"]["endCursor"]
 
 
 def lookup_repos(gql, names):
@@ -193,6 +212,28 @@ mutation($itemId: ID!, $listIds: [ID!]!) {
     lists { id name }
   }
 }"""
+
+
+UPDATE_LIST_MUTATION = """
+mutation($listId: ID!, $name: String!, $description: String) {
+  updateUserList(input: {listId: $listId, name: $name, description: $description}) {
+    list { id name }
+  }
+}"""
+
+DELETE_LIST_MUTATION = """
+mutation($listId: ID!) {
+  deleteUserList(input: {listId: $listId}) { clientMutationId }
+}"""
+
+
+def rename_list(gql, list_id, name, description):
+    return gql.query(UPDATE_LIST_MUTATION, {"listId": list_id, "name": name,
+                                            "description": description})["updateUserList"]["list"]
+
+
+def delete_list(gql, list_id):
+    gql.query(DELETE_LIST_MUTATION, {"listId": list_id})
 
 
 def create_list(gql, name, description):
@@ -265,25 +306,77 @@ def read_token(from_stdin):
     return token
 
 
+def load_lists(gql, apply):
+    """Read the token owner's lists and log who is signed in and with which scopes."""
+    login, lists = get_lists(gql)
+    scopes = ", ".join(gql.scopes) if gql.scopes is not None else "not reported (not a classic token?)"
+    logger.info(f"signed in as {login}; {len(lists)} lists; token scopes: {scopes}")
+    if apply and gql.scopes is not None and "user" not in gql.scopes:
+        logger.warning("token has no 'user' scope; list changes will probably be refused")
+    return lists
+
+
+def find_list(lists, name):
+    return {lst["name"].casefold(): lst for lst in lists}.get(name.casefold())
+
+
+def require_list(lists, name):
+    lst = find_list(lists, name)
+    if lst is None:
+        raise SystemExit(f"No list named {name!r}. Lists: {', '.join(sorted(l['name'] for l in lists))}")
+    return lst
+
+
+def apply_updates(gql, updates, list_names):
+    """Send updateUserListsForItem for each (label, repo_id, wanted_list_ids). Return failures.
+
+    Stops at once if the first update fails, since that usually means the token can't
+    change lists at all.
+    """
+    failures = 0
+    for i, (label, repo_id, wanted) in enumerate(updates, 1):
+        try:
+            result = set_item_lists(gql, repo_id, wanted)
+        except GraphQLError as e:
+            failures += 1
+            logger.error(f"{label}: {e}")
+            if i == 1:
+                raise SystemExit("The first change failed, so stopping. If the error is about "
+                                 "permissions, the token probably needs the classic 'user' scope.")
+            continue
+        if result != wanted:
+            failures += 1
+            logger.error(f"{label}: lists after update differ from what was sent "
+                         f"(missing {sorted(list_names.get(x, x) for x in wanted - result)})")
+        if i % 10 == 0 or i == len(updates):
+            logger.info(f"updated {i}/{len(updates)}")
+        gql.sleep(MUTATION_DELAY)
+    return failures
+
+
+def keeps(current, list_names):
+    return ", ".join(sorted(list_names[i] for i in current)) or "no other lists"
+
+
+def dry_run_done():
+    print("\nDry run: nothing changed. Re-run with --apply to make these changes.")
+    return 0
+
+
 def cmd_add(args, gql):
     names = read_repos_file(args.repos_file)
     logger.info(f"{len(names)} repos in {args.repos_file}")
+    lists = load_lists(gql, args.apply)
 
-    login, lists = get_lists(gql)
-    logger.info(f"signed in as {login}; {len(lists)} lists; token scopes: "
-                f"{', '.join(gql.scopes) if gql.scopes is not None else 'not reported (not a classic token?)'}")
-    if args.apply and gql.scopes is not None and "user" not in gql.scopes:
-        logger.warning("token has no 'user' scope; list changes will probably be refused")
-
-    by_name = {lst["name"].casefold(): lst for lst in lists}
-    target = by_name.get(args.list.casefold())
+    target = find_list(lists, args.list)
     if target is None and not args.create:
         raise SystemExit(f"No list named {args.list!r}. Pass --create to create it.")
-    if target is None and len(lists) >= MAX_LISTS:
+    at_cap = target is None and len(lists) >= MAX_LISTS
+    if at_cap and args.apply:
         raise SystemExit(f"You have {len(lists)} lists, GitHub's reported limit of {MAX_LISTS}. "
                          "Merge or delete one before creating another.")
 
-    members = get_memberships(gql, lists)
+    members, _ = get_memberships(gql, lists)
     resolved = lookup_repos(gql, names)
     plan = plan_additions(names, resolved, members, target["id"] if target else None)
     list_names = {lst["id"]: lst["name"] for lst in lists}
@@ -292,16 +385,17 @@ def cmd_add(args, gql):
     print(f"  to add: {len(plan['to_add'])}, already in it: {len(plan['already'])}, "
           f"not found: {len(plan['missing'])}, not starred (skipped): {len(plan['unstarred'])}")
     for name, repo, current in plan["to_add"]:
-        keep = ", ".join(sorted(list_names[i] for i in current)) or "no other lists"
         shown = repo["nameWithOwner"] + (f" (listed as {name})" if repo["nameWithOwner"] != name else "")
-        print(f"  + {shown}  [keeps: {keep}]")
+        print(f"  + {shown}  [keeps: {keeps(current, list_names)}]")
     for key, label in (("missing", "not found"), ("unstarred", "not starred, skipped")):
         for name in plan[key]:
             print(f"  ! {name}: {label}")
+    if at_cap:
+        print(f"\nWARNING: you have {len(lists)} lists, GitHub's reported limit of {MAX_LISTS}. "
+              "--apply will refuse until a list is merged or deleted.")
 
     if not args.apply:
-        print("\nDry run: nothing changed. Re-run with --apply to make these changes.")
-        return 0
+        return dry_run_done()
     if not plan["to_add"]:
         print("\nNothing to do.")
         return 0
@@ -311,40 +405,101 @@ def cmd_add(args, gql):
         logger.info(f"created list {target['name']!r}")
         list_names[target["id"]] = target["name"]
 
-    failures = 0
-    for i, (name, repo, current) in enumerate(plan["to_add"], 1):
-        wanted = current | {target["id"]}
-        try:
-            result = set_item_lists(gql, repo["id"], wanted)
-        except GraphQLError as e:
-            failures += 1
-            logger.error(f"{name}: {e}")
-            if i == 1:
-                raise SystemExit("The first change failed, so stopping. If the error is about "
-                                 "permissions, the token probably needs the classic 'user' scope.")
-            continue
-        if result != wanted:
-            failures += 1
-            logger.error(f"{name}: lists after update differ from what was sent "
-                         f"(missing {sorted(list_names.get(x, x) for x in wanted - result)})")
-        if i % 10 == 0 or i == len(plan["to_add"]):
-            logger.info(f"updated {i}/{len(plan['to_add'])}")
-        gql.sleep(MUTATION_DELAY)
-
-    print(f"\nDone: {len(plan['to_add']) - failures} added, {failures} failed.")
+    updates = [(name, repo["id"], current | {target["id"]}) for name, repo, current in plan["to_add"]]
+    failures = apply_updates(gql, updates, list_names)
+    print(f"\nDone: {len(updates) - failures} added, {failures} failed.")
     return 1 if failures else 0
+
+
+def cmd_merge(args, gql):
+    lists = load_lists(gql, args.apply)
+    source, target = require_list(lists, args.source), require_list(lists, args.into)
+    if source["id"] == target["id"]:
+        raise SystemExit("--from and --into are the same list.")
+
+    members, repo_names = get_memberships(gql, lists)
+    list_names = {lst["id"]: lst["name"] for lst in lists}
+    in_source = sorted((rid for rid, ids in members.items() if source["id"] in ids),
+                       key=lambda rid: repo_names[rid].casefold())
+    updates, already = [], []
+    for rid in in_source:
+        current = members[rid]
+        if target["id"] in current:
+            already.append(rid)
+        else:
+            updates.append((repo_names[rid], rid, current | {target["id"]}))
+
+    print(f"\nMerge {source['name']!r} ({len(in_source)} repos) into {target['name']!r}, "
+          f"then {'keep' if args.keep_source else 'delete'} {source['name']!r}")
+    print(f"  to add: {len(updates)}, already in {target['name']!r}: {len(already)}")
+    for label, rid, _ in updates:
+        print(f"  + {label}  [keeps: {keeps(members[rid] - {source['id']}, list_names)}]")
+    for rid in already:
+        print(f"  = {repo_names[rid]}")
+
+    if not args.apply:
+        return dry_run_done()
+
+    failures = apply_updates(gql, updates, list_names)
+    if failures:
+        print(f"\n{failures} repos could not be added to {target['name']!r}; "
+              f"{source['name']!r} was NOT deleted. Fix and re-run.")
+        return 1
+    if not args.keep_source:
+        delete_list(gql, source["id"])
+        logger.info(f"deleted list {source['name']!r}")
+    print(f"\nDone: {len(updates)} added to {target['name']!r}"
+          + ("" if args.keep_source else f", {source['name']!r} deleted") + ".")
+    return 0
+
+
+def cmd_rename(args, gql):
+    lists = load_lists(gql, args.apply)
+    lst = require_list(lists, args.list)
+    new = args.to.strip()
+    if not new:
+        raise SystemExit("--to is empty.")
+    if "|" in new:
+        raise SystemExit("List names can't contain '|': the dashboard splits selected lists on it.")
+    clash = find_list(lists, new)
+    if clash is not None and clash["id"] != lst["id"]:
+        raise SystemExit(f"A list named {clash['name']!r} already exists. Use merge instead.")
+
+    print(f"\nRename {lst['name']!r} ({lst['count']} repos) to {new!r}; description kept: "
+          f"{lst['description']!r}")
+    if not args.apply:
+        return dry_run_done()
+    renamed = rename_list(gql, lst["id"], new, lst["description"])
+    print(f"\nDone: list is now {renamed['name']!r}.")
+    return 0
+
+
+COMMANDS = {"add": cmd_add, "merge": cmd_merge, "rename": cmd_rename}
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    common = argparse.ArgumentParser(add_help=False)
+    common.add_argument("--apply", action="store_true", help="make the changes (default: dry run)")
+    common.add_argument("--token-stdin", action="store_true", help="read the token from stdin")
     sub = parser.add_subparsers(dest="command", required=True)
-    add = sub.add_parser("add", help="add repos from a file to a star list")
+
+    add = sub.add_parser("add", parents=[common], help="add repos from a file to a star list")
     add.add_argument("--list", required=True, help="star list name (matched ignoring case)")
     add.add_argument("--repos-file", required=True, help="file with one owner/repo per line")
     add.add_argument("--create", action="store_true", help="create the list if it doesn't exist")
     add.add_argument("--description", default=None, help="description for a newly created list")
-    add.add_argument("--apply", action="store_true", help="make the changes (default: dry run)")
-    add.add_argument("--token-stdin", action="store_true", help="read the token from stdin")
+
+    merge = sub.add_parser("merge", parents=[common],
+                           help="add one list's repos to another, then delete the first")
+    merge.add_argument("--from", dest="source", required=True, help="list to merge and delete")
+    merge.add_argument("--into", required=True, help="list that receives the repos")
+    merge.add_argument("--keep-source", action="store_true", help="don't delete the --from list")
+
+    rename = sub.add_parser("rename", parents=[common], help="rename a star list")
+    rename.add_argument("--list", required=True, help="current name (matched ignoring case)")
+    rename.add_argument("--to", required=True, help="new name")
+
     args = parser.parse_args(argv)
 
     logger.remove()
@@ -352,7 +507,7 @@ def main(argv=None):
 
     gql = GitHubGraphQL(read_token(args.token_stdin))
     try:
-        return cmd_add(args, gql)
+        return COMMANDS[args.command](args, gql)
     except GraphQLError as e:
         logger.error(str(e))
         return 1
