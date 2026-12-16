@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T21:12:40.721199+00:00",
+  "last_updated": "2026-12-16T21:22:37.529740+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -138210,7 +138210,8 @@
         "SBOM and Reproducible Builds",
         "Devops",
         "CI/CD",
-        "GoLang"
+        "GoLang",
+        "Infosec"
       ],
       "metadata": {
         "id": 333981819,
@@ -258777,9 +258778,7 @@
       }
     },
     "Shrey113/Adb-Device-Manager-2": {
-      "lists": [
-        "DIY"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1093596767,
         "name": "Adb-Device-Manager-2",
@@ -261071,7 +261070,10 @@
       }
     },
     "manfredi90/OSSC-Downscaler": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1440648291,
         "name": "OSSC-Downscaler",
@@ -261091,7 +261093,11 @@
       "last_updated": "2026-12-16T21:12:39.680071+00:00"
     },
     "apple/container-examples": {
-      "lists": [],
+      "lists": [
+        "Apple and M1 virtualization",
+        "Devops",
+        "Docker and OCI containers"
+      ],
       "metadata": {
         "id": 1431409878,
         "name": "container-examples",
@@ -261111,7 +261117,9 @@
       "last_updated": "2026-12-16T21:12:40.028597+00:00"
     },
     "cleett/amda": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1465013787,
         "name": "amda",
@@ -261131,7 +261139,9 @@
       "last_updated": "2026-12-16T21:12:40.363247+00:00"
     },
     "Shrey113/Adb-Device-Manager": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1093596767,
         "name": "Adb-Device-Manager",
