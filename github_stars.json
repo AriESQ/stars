@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T23:18:40.977723+00:00",
+  "last_updated": "2026-12-16T14:57:07.599708+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -138208,7 +138208,9 @@
       "lists": [
         "Python",
         "SBOM and Reproducible Builds",
-        "Devops"
+        "Devops",
+        "CI/CD",
+        "GoLang"
       ],
       "metadata": {
         "id": 333981819,
