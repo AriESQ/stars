@@ -15,19 +15,19 @@ jobs:
   scrape:
     permissions:
       contents: write # commit updated github_stars.json
-    uses: ./.github/workflows/scrape-stars.yml
+    uses: $/.github/workflows/scrape-stars.yml
 
   update-lists:
     needs: scrape
     permissions:
       contents: write # commit updated github_stars.json
-    uses: ./.github/workflows/update_star_lists.yml
+    uses: $/.github/workflows/update_star_lists.yml
 
   scrape-readmes:
     needs: update-lists
     permissions:
       contents: write # commit updated github_stars.json and readmes/
-    uses: ./.github/workflows/scrape-readmes.yml
+    uses: $/.github/workflows/scrape-readmes.yml
 
   deploy:
     needs: scrape-readmes
@@ -35,4 +35,4 @@ jobs:
       contents: read # read site files for Pages build
       pages: write # deploy to GitHub Pages
       id-token: write # verify deployment origin (OIDC)
-    uses: ./.github/workflows/deploy-to-gh-pages.yml
+    uses: $/.github/workflows/deploy-to-gh-pages.yml
