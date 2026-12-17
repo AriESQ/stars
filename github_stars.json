@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T10:02:52.253220+00:00",
+  "last_updated": "2026-12-17T10:03:09.472706+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261212,7 +261212,15 @@
         "pushed_at": "2026-12-17T05:30:47Z",
         "starred_at": "2026-12-17T03:53:44Z"
       },
-      "last_updated": "2026-12-17T09:53:03.441510+00:00"
+      "last_updated": "2026-12-17T09:53:03.441510+00:00",
+      "readme": {
+        "path": "readmes/fmhy+edit+README.md",
+        "etag": "W/\"43a0e23d4121551af097ab5a1ed20592c9f05847\"",
+        "sha": "43a0e23d4121551af097ab5a1ed20592c9f05847",
+        "size": 1669,
+        "fetched_at": "2026-12-17T10:03:09.465649+00:00",
+        "status": "ok"
+      }
     },
     "catfullofghosts/Video_eq": {
       "lists": [
@@ -261235,7 +261243,15 @@
         "pushed_at": "2026-04-23T02:21:50Z",
         "starred_at": "2026-12-17T03:26:03Z"
       },
-      "last_updated": "2026-12-17T09:53:03.797768+00:00"
+      "last_updated": "2026-12-17T09:53:03.797768+00:00",
+      "readme": {
+        "path": "readmes/catfullofghosts+Video_eq+README.md",
+        "etag": "W/\"bd40f00c0e8f5622689b2ed8344302fd4d7d7852\"",
+        "sha": "bd40f00c0e8f5622689b2ed8344302fd4d7d7852",
+        "size": 1772,
+        "fetched_at": "2026-12-17T10:03:09.154530+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
