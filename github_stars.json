@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T09:53:03.797877+00:00",
+  "last_updated": "2026-12-17T10:02:52.253220+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261193,7 +261193,9 @@
       }
     },
     "fmhy/edit": {
-      "lists": [],
+      "lists": [
+        "Infosec"
+      ],
       "metadata": {
         "id": 394102612,
         "name": "edit",
@@ -261213,7 +261215,10 @@
       "last_updated": "2026-12-17T09:53:03.441510+00:00"
     },
     "catfullofghosts/Video_eq": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1218565243,
         "name": "Video_eq",
