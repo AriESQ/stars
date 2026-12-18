@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T10:03:09.472706+00:00",
+  "last_updated": "2026-12-18T09:39:04.774250+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261252,6 +261252,86 @@
         "fetched_at": "2026-12-17T10:03:09.154530+00:00",
         "status": "ok"
       }
+    },
+    "eunomia-bpf/agentsight": {
+      "lists": [],
+      "metadata": {
+        "id": 1015665264,
+        "name": "agentsight",
+        "full_name": "eunomia-bpf/agentsight",
+        "description": "lightweight system-level observability for AI Agents",
+        "url": "https://github.com/eunomia-bpf/agentsight",
+        "homepage": "https://eunomia.dev/agentsight/",
+        "language": "C",
+        "stars": 838,
+        "forks": 125,
+        "open_issues": 66,
+        "created_at": "2025-07-07T21:16:41Z",
+        "updated_at": "2026-12-17T19:09:04Z",
+        "pushed_at": "2026-12-15T07:57:18Z",
+        "starred_at": "2026-12-17T19:09:04Z"
+      },
+      "last_updated": "2026-12-18T09:39:03.645824+00:00"
+    },
+    "justinfrankel/reaper-sdk": {
+      "lists": [],
+      "metadata": {
+        "id": 323143244,
+        "name": "reaper-sdk",
+        "full_name": "justinfrankel/reaper-sdk",
+        "description": "REAPER C/C++ extension SDK",
+        "url": "https://github.com/justinfrankel/reaper-sdk",
+        "homepage": null,
+        "language": "C++",
+        "stars": 205,
+        "forks": 43,
+        "open_issues": 9,
+        "created_at": "2020-12-20T18:54:20Z",
+        "updated_at": "2026-12-17T18:43:40Z",
+        "pushed_at": "2026-11-13T21:14:31Z",
+        "starred_at": "2026-12-17T18:43:40Z"
+      },
+      "last_updated": "2026-12-18T09:39:03.989386+00:00"
+    },
+    "dragonflyoss/dragonfly": {
+      "lists": [],
+      "metadata": {
+        "id": 309874357,
+        "name": "dragonfly",
+        "full_name": "dragonflyoss/dragonfly",
+        "description": "Delivers efficient, stable, and secure data distribution and acceleration powered by P2P technology, with an optional content\u2011addressable filesystem that accelerates OCI container launch.",
+        "url": "https://github.com/dragonflyoss/dragonfly",
+        "homepage": "https://d7y.io",
+        "language": "Go",
+        "stars": 3389,
+        "forks": 450,
+        "open_issues": 54,
+        "created_at": "2020-11-04T03:37:33Z",
+        "updated_at": "2026-12-17T17:10:22Z",
+        "pushed_at": "2026-12-18T06:21:30Z",
+        "starred_at": "2026-12-17T17:10:22Z"
+      },
+      "last_updated": "2026-12-18T09:39:04.276876+00:00"
+    },
+    "vmware-archive/sbom-composer": {
+      "lists": [],
+      "metadata": {
+        "id": 515991391,
+        "name": "sbom-composer",
+        "full_name": "vmware-archive/sbom-composer",
+        "description": "A tool that takes two or more micro SBOMs and composes them into one distributable SBOM",
+        "url": "https://github.com/vmware-archive/sbom-composer",
+        "homepage": null,
+        "language": "Go",
+        "stars": 23,
+        "forks": 3,
+        "open_issues": 10,
+        "created_at": "2022-07-20T13:22:52Z",
+        "updated_at": "2026-12-17T19:53:14Z",
+        "pushed_at": "2023-03-23T13:48:41Z",
+        "starred_at": "2024-05-03T00:39:11Z"
+      },
+      "last_updated": "2026-12-18T09:39:04.774218+00:00"
     }
   },
   "last_processed_index": 0,
@@ -261261,5 +261341,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"0de32e5a96e478c643cdec1bedbcb75b817ab7164c50de7667007e66b4feeb0f\""
+  "profile_etag": "W/\"0870148a4159e8abcbe14622e4790ecea856cad41a461df25720fe7c3b1e30df\""
 }
