@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T09:39:04.774250+00:00",
+  "last_updated": "2026-12-18T09:49:08.536697+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -109727,10 +109727,7 @@
       }
     },
     "vmware-samples/sbom-composer": {
-      "lists": [
-        "Devops",
-        "SBOM and Reproducible Builds"
-      ],
+      "lists": [],
       "metadata": {
         "id": 515991391,
         "name": "sbom-composer",
@@ -261254,7 +261251,10 @@
       }
     },
     "eunomia-bpf/agentsight": {
-      "lists": [],
+      "lists": [
+        "eBPF",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1015665264,
         "name": "agentsight",
@@ -261274,7 +261274,9 @@
       "last_updated": "2026-12-18T09:39:03.645824+00:00"
     },
     "justinfrankel/reaper-sdk": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 323143244,
         "name": "reaper-sdk",
@@ -261294,7 +261296,11 @@
       "last_updated": "2026-12-18T09:39:03.989386+00:00"
     },
     "dragonflyoss/dragonfly": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "GoLang",
+        "Networking"
+      ],
       "metadata": {
         "id": 309874357,
         "name": "dragonfly",
@@ -261314,7 +261320,10 @@
       "last_updated": "2026-12-18T09:39:04.276876+00:00"
     },
     "vmware-archive/sbom-composer": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "SBOM and Reproducible Builds"
+      ],
       "metadata": {
         "id": 515991391,
         "name": "sbom-composer",
