@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T09:49:08.536697+00:00",
+  "last_updated": "2026-12-18T09:49:27.738822+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261271,7 +261271,15 @@
         "pushed_at": "2026-12-15T07:57:18Z",
         "starred_at": "2026-12-17T19:09:04Z"
       },
-      "last_updated": "2026-12-18T09:39:03.645824+00:00"
+      "last_updated": "2026-12-18T09:39:03.645824+00:00",
+      "readme": {
+        "path": "readmes/eunomia-bpf+agentsight+README.md",
+        "etag": "W/\"b7e829cc6d02a04823a88c260ec83e109a2414ae\"",
+        "sha": "b7e829cc6d02a04823a88c260ec83e109a2414ae",
+        "size": 18617,
+        "fetched_at": "2026-12-18T09:49:27.054136+00:00",
+        "status": "ok"
+      }
     },
     "justinfrankel/reaper-sdk": {
       "lists": [
@@ -261293,7 +261301,15 @@
         "pushed_at": "2026-11-13T21:14:31Z",
         "starred_at": "2026-12-17T18:43:40Z"
       },
-      "last_updated": "2026-12-18T09:39:03.989386+00:00"
+      "last_updated": "2026-12-18T09:39:03.989386+00:00",
+      "readme": {
+        "path": "readmes/justinfrankel+reaper-sdk+README",
+        "etag": "W/\"35e4c6d768cbe0c1160093cb5eede755940df52d\"",
+        "sha": "35e4c6d768cbe0c1160093cb5eede755940df52d",
+        "size": 587,
+        "fetched_at": "2026-12-18T09:49:27.336609+00:00",
+        "status": "ok"
+      }
     },
     "dragonflyoss/dragonfly": {
       "lists": [
@@ -261317,7 +261333,15 @@
         "pushed_at": "2026-12-18T06:21:30Z",
         "starred_at": "2026-12-17T17:10:22Z"
       },
-      "last_updated": "2026-12-18T09:39:04.276876+00:00"
+      "last_updated": "2026-12-18T09:39:04.276876+00:00",
+      "readme": {
+        "path": "readmes/dragonflyoss+dragonfly+README.md",
+        "etag": "W/\"1fff83435db2ac94a6d46f9893a6842fd4c9bbac\"",
+        "sha": "1fff83435db2ac94a6d46f9893a6842fd4c9bbac",
+        "size": 4635,
+        "fetched_at": "2026-12-18T09:49:26.815219+00:00",
+        "status": "ok"
+      }
     },
     "vmware-archive/sbom-composer": {
       "lists": [
@@ -261340,7 +261364,15 @@
         "pushed_at": "2023-03-23T13:48:41Z",
         "starred_at": "2024-05-03T00:39:11Z"
       },
-      "last_updated": "2026-12-18T09:39:04.774218+00:00"
+      "last_updated": "2026-12-18T09:39:04.774218+00:00",
+      "readme": {
+        "path": "readmes/vmware-archive+sbom-composer+README.md",
+        "etag": "W/\"6f84a0157ca69365dc7ee1ef6b50beb84861f67d\"",
+        "sha": "6f84a0157ca69365dc7ee1ef6b50beb84861f67d",
+        "size": 1956,
+        "fetched_at": "2026-12-18T09:49:27.737452+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
