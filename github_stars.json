@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T09:15:13.224028+00:00",
+  "last_updated": "2026-12-19T09:25:18.180524+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -63625,11 +63625,7 @@
       }
     },
     "NASA-IMPACT/veda-keycloak": {
-      "lists": [
-        "Authentication",
-        "CI/CD",
-        "Devops"
-      ],
+      "lists": [],
       "metadata": {
         "id": 873751237,
         "name": "veda-keycloak",
@@ -261375,7 +261371,9 @@
       }
     },
     "trailofbits/migrate-the-planet": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1502527304,
         "name": "migrate-the-planet",
@@ -261395,7 +261393,10 @@
       "last_updated": "2026-12-19T09:15:10.388700+00:00"
     },
     "kenn-io/agentsview": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "GoLang"
+      ],
       "metadata": {
         "id": 1162021647,
         "name": "agentsview",
@@ -261415,7 +261416,9 @@
       "last_updated": "2026-12-19T09:15:10.759629+00:00"
     },
     "pgsty/vchord": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1442714515,
         "name": "vchord",
@@ -261435,7 +261438,10 @@
       "last_updated": "2026-12-19T09:15:11.143959+00:00"
     },
     "aja-video/libajantv2": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 644813164,
         "name": "libajantv2",
@@ -261455,7 +261461,9 @@
       "last_updated": "2026-12-19T09:15:11.519019+00:00"
     },
     "jonathanmuller/NoModem": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1500399727,
         "name": "NoModem",
@@ -261475,7 +261483,9 @@
       "last_updated": "2026-12-19T09:15:11.876191+00:00"
     },
     "1CatAI/1CatRT": {
-      "lists": [],
+      "lists": [
+        "Rust"
+      ],
       "metadata": {
         "id": 1177945438,
         "name": "1CatRT",
@@ -261495,7 +261505,11 @@
       "last_updated": "2026-12-19T09:15:12.305750+00:00"
     },
     "HumpbackLab/tidesense": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Machine Learning",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1382686081,
         "name": "tidesense",
@@ -261515,7 +261529,11 @@
       "last_updated": "2026-12-19T09:15:12.698939+00:00"
     },
     "team-odsi/veda-keycloak": {
-      "lists": [],
+      "lists": [
+        "Authentication",
+        "CI/CD",
+        "Devops"
+      ],
       "metadata": {
         "id": 873751237,
         "name": "veda-keycloak",
