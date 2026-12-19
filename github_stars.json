@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T09:25:18.180524+00:00",
+  "last_updated": "2026-12-19T09:25:35.005359+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261390,7 +261390,15 @@
         "pushed_at": "2026-12-18T21:24:38Z",
         "starred_at": "2026-12-19T03:58:16Z"
       },
-      "last_updated": "2026-12-19T09:15:10.388700+00:00"
+      "last_updated": "2026-12-19T09:15:10.388700+00:00",
+      "readme": {
+        "path": "readmes/trailofbits+migrate-the-planet+README.md",
+        "etag": "W/\"3ce979d7f9be43e0bc12f37a640aec7f380aeacb\"",
+        "sha": "3ce979d7f9be43e0bc12f37a640aec7f380aeacb",
+        "size": 2075,
+        "fetched_at": "2026-12-19T09:25:35.003893+00:00",
+        "status": "ok"
+      }
     },
     "kenn-io/agentsview": {
       "lists": [
@@ -261413,7 +261421,15 @@
         "pushed_at": "2026-12-19T07:03:39Z",
         "starred_at": "2026-12-19T02:20:45Z"
       },
-      "last_updated": "2026-12-19T09:15:10.759629+00:00"
+      "last_updated": "2026-12-19T09:15:10.759629+00:00",
+      "readme": {
+        "path": "readmes/kenn-io+agentsview+README.md",
+        "etag": "W/\"a9d9b8495df3bd96732485f49d8c103ae8ada63e\"",
+        "sha": "a9d9b8495df3bd96732485f49d8c103ae8ada63e",
+        "size": 56301,
+        "fetched_at": "2026-12-19T09:25:34.136577+00:00",
+        "status": "ok"
+      }
     },
     "pgsty/vchord": {
       "lists": [
@@ -261435,7 +261451,15 @@
         "pushed_at": "2026-12-07T19:01:20Z",
         "starred_at": "2026-12-19T00:24:21Z"
       },
-      "last_updated": "2026-12-19T09:15:11.143959+00:00"
+      "last_updated": "2026-12-19T09:15:11.143959+00:00",
+      "readme": {
+        "path": "readmes/pgsty+vchord+README.md",
+        "etag": "W/\"97b49ac846cc692455857fbda426a5d3b26b55f4\"",
+        "sha": "97b49ac846cc692455857fbda426a5d3b26b55f4",
+        "size": 7720,
+        "fetched_at": "2026-12-19T09:25:34.447927+00:00",
+        "status": "ok"
+      }
     },
     "aja-video/libajantv2": {
       "lists": [
@@ -261458,7 +261482,15 @@
         "pushed_at": "2026-12-13T20:00:34Z",
         "starred_at": "2026-12-18T20:51:31Z"
       },
-      "last_updated": "2026-12-19T09:15:11.519019+00:00"
+      "last_updated": "2026-12-19T09:15:11.519019+00:00",
+      "readme": {
+        "path": "readmes/aja-video+libajantv2+README.md",
+        "etag": "W/\"2a7b345380f08b2ebdbb54b71722a8f8433fea25\"",
+        "sha": "2a7b345380f08b2ebdbb54b71722a8f8433fea25",
+        "size": 71092,
+        "fetched_at": "2026-12-19T09:25:33.629681+00:00",
+        "status": "ok"
+      }
     },
     "jonathanmuller/NoModem": {
       "lists": [
@@ -261480,7 +261512,15 @@
         "pushed_at": "2026-12-17T09:39:45Z",
         "starred_at": "2026-12-18T18:40:24Z"
       },
-      "last_updated": "2026-12-19T09:15:11.876191+00:00"
+      "last_updated": "2026-12-19T09:15:11.876191+00:00",
+      "readme": {
+        "path": "readmes/jonathanmuller+NoModem+README.md",
+        "etag": "W/\"b7102fcb59ea13dc42146ffdc72135a450b95499\"",
+        "sha": "b7102fcb59ea13dc42146ffdc72135a450b95499",
+        "size": 18091,
+        "fetched_at": "2026-12-19T09:25:33.897982+00:00",
+        "status": "ok"
+      }
     },
     "1CatAI/1CatRT": {
       "lists": [
@@ -261502,7 +261542,15 @@
         "pushed_at": "2026-12-19T06:26:25Z",
         "starred_at": "2026-12-18T18:14:02Z"
       },
-      "last_updated": "2026-12-19T09:15:12.305750+00:00"
+      "last_updated": "2026-12-19T09:15:12.305750+00:00",
+      "readme": {
+        "path": "readmes/1CatAI+1CatRT+README.md",
+        "etag": "W/\"308ee45ba58e4bbe24d5fde8e1d072817faf9a4e\"",
+        "sha": "308ee45ba58e4bbe24d5fde8e1d072817faf9a4e",
+        "size": 26839,
+        "fetched_at": "2026-12-19T09:25:33.077336+00:00",
+        "status": "ok"
+      }
     },
     "HumpbackLab/tidesense": {
       "lists": [
@@ -261526,7 +261574,15 @@
         "pushed_at": "2026-12-18T03:15:15Z",
         "starred_at": "2026-12-18T16:24:55Z"
       },
-      "last_updated": "2026-12-19T09:15:12.698939+00:00"
+      "last_updated": "2026-12-19T09:15:12.698939+00:00",
+      "readme": {
+        "path": "readmes/HumpbackLab+tidesense+README.md",
+        "etag": "W/\"419fc30b4750cdee4bdc2deb22515ba812862574\"",
+        "sha": "419fc30b4750cdee4bdc2deb22515ba812862574",
+        "size": 5028,
+        "fetched_at": "2026-12-19T09:25:33.330694+00:00",
+        "status": "ok"
+      }
     },
     "team-odsi/veda-keycloak": {
       "lists": [
@@ -261550,7 +261606,15 @@
         "pushed_at": "2026-12-19T02:53:29Z",
         "starred_at": "2025-01-22T16:43:59Z"
       },
-      "last_updated": "2026-12-19T09:15:13.223932+00:00"
+      "last_updated": "2026-12-19T09:15:13.223932+00:00",
+      "readme": {
+        "path": "readmes/team-odsi+veda-keycloak+README.md",
+        "etag": "W/\"0d1b0fcdc8764bd0ed0463c50bffc4fd20ecac5e\"",
+        "sha": "0d1b0fcdc8764bd0ed0463c50bffc4fd20ecac5e",
+        "size": 21273,
+        "fetched_at": "2026-12-19T09:25:34.798192+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
