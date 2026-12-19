@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T09:49:27.738822+00:00",
+  "last_updated": "2026-12-19T09:15:13.224028+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261373,6 +261373,166 @@
         "fetched_at": "2026-12-18T09:49:27.737452+00:00",
         "status": "ok"
       }
+    },
+    "trailofbits/migrate-the-planet": {
+      "lists": [],
+      "metadata": {
+        "id": 1502527304,
+        "name": "migrate-the-planet",
+        "full_name": "trailofbits/migrate-the-planet",
+        "description": "Inventories cryptographic uses and assesses their path to post-quantum cryptography.",
+        "url": "https://github.com/trailofbits/migrate-the-planet",
+        "homepage": "",
+        "language": "Python",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-18T20:31:16Z",
+        "updated_at": "2026-12-19T03:58:16Z",
+        "pushed_at": "2026-12-18T21:24:38Z",
+        "starred_at": "2026-12-19T03:58:16Z"
+      },
+      "last_updated": "2026-12-19T09:15:10.388700+00:00"
+    },
+    "kenn-io/agentsview": {
+      "lists": [],
+      "metadata": {
+        "id": 1162021647,
+        "name": "agentsview",
+        "full_name": "kenn-io/agentsview",
+        "description": "Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents. ",
+        "url": "https://github.com/kenn-io/agentsview",
+        "homepage": "https://agentsview.io",
+        "language": "Go",
+        "stars": 6743,
+        "forks": 652,
+        "open_issues": 167,
+        "created_at": "2026-02-19T19:33:24Z",
+        "updated_at": "2026-12-19T09:12:41Z",
+        "pushed_at": "2026-12-19T07:03:39Z",
+        "starred_at": "2026-12-19T02:20:45Z"
+      },
+      "last_updated": "2026-12-19T09:15:10.759629+00:00"
+    },
+    "pgsty/vchord": {
+      "lists": [],
+      "metadata": {
+        "id": 1442714515,
+        "name": "vchord",
+        "full_name": "pgsty/vchord",
+        "description": "Scalable, fast, and disk-friendly vector search in Postgres, the successor of pgvecto.rs. VectorChord fork by PGSTY",
+        "url": "https://github.com/pgsty/vchord",
+        "homepage": "https://vchord.pgsty.com/docs/vchord",
+        "language": "Rust",
+        "stars": 32,
+        "forks": 6,
+        "open_issues": 10,
+        "created_at": "2026-11-02T08:43:07Z",
+        "updated_at": "2026-12-19T00:24:22Z",
+        "pushed_at": "2026-12-07T19:01:20Z",
+        "starred_at": "2026-12-19T00:24:21Z"
+      },
+      "last_updated": "2026-12-19T09:15:11.143959+00:00"
+    },
+    "aja-video/libajantv2": {
+      "lists": [],
+      "metadata": {
+        "id": 644813164,
+        "name": "libajantv2",
+        "full_name": "aja-video/libajantv2",
+        "description": "Open-source library for AJA Video Systems desktop IO cards.",
+        "url": "https://github.com/aja-video/libajantv2",
+        "homepage": null,
+        "language": "C",
+        "stars": 50,
+        "forks": 28,
+        "open_issues": 29,
+        "created_at": "2023-05-24T10:03:19Z",
+        "updated_at": "2026-12-18T20:51:31Z",
+        "pushed_at": "2026-12-13T20:00:34Z",
+        "starred_at": "2026-12-18T20:51:31Z"
+      },
+      "last_updated": "2026-12-19T09:15:11.519019+00:00"
+    },
+    "jonathanmuller/NoModem": {
+      "lists": [],
+      "metadata": {
+        "id": 1500399727,
+        "name": "NoModem",
+        "full_name": "jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "homepage": null,
+        "language": "C",
+        "stars": 3300,
+        "forks": 323,
+        "open_issues": 12,
+        "created_at": "2026-12-17T08:51:46Z",
+        "updated_at": "2026-12-19T09:14:19Z",
+        "pushed_at": "2026-12-17T09:39:45Z",
+        "starred_at": "2026-12-18T18:40:24Z"
+      },
+      "last_updated": "2026-12-19T09:15:11.876191+00:00"
+    },
+    "1CatAI/1CatRT": {
+      "lists": [],
+      "metadata": {
+        "id": 1177945438,
+        "name": "1CatRT",
+        "full_name": "1CatAI/1CatRT",
+        "description": "Pure-Rust 2024 + AOT CUDA 12.8 (SM70) LLM inference engine for NVIDIA Tesla V100. Make Volta Fast Again.",
+        "url": "https://github.com/1CatAI/1CatRT",
+        "homepage": "https://1catai.com/results/2.0.0/",
+        "language": "Rust",
+        "stars": 1728,
+        "forks": 345,
+        "open_issues": 274,
+        "created_at": "2026-03-10T14:31:44Z",
+        "updated_at": "2026-12-19T09:02:48Z",
+        "pushed_at": "2026-12-19T06:26:25Z",
+        "starred_at": "2026-12-18T18:14:02Z"
+      },
+      "last_updated": "2026-12-19T09:15:12.305750+00:00"
+    },
+    "HumpbackLab/tidesense": {
+      "lists": [],
+      "metadata": {
+        "id": 1382686081,
+        "name": "tidesense",
+        "full_name": "HumpbackLab/tidesense",
+        "description": "Lightweight, open-source (hardware and software) stereo VIO",
+        "url": "https://github.com/HumpbackLab/tidesense",
+        "homepage": "",
+        "language": "C++",
+        "stars": 348,
+        "forks": 53,
+        "open_issues": 1,
+        "created_at": "2026-09-23T03:37:38Z",
+        "updated_at": "2026-12-19T09:09:08Z",
+        "pushed_at": "2026-12-18T03:15:15Z",
+        "starred_at": "2026-12-18T16:24:55Z"
+      },
+      "last_updated": "2026-12-19T09:15:12.698939+00:00"
+    },
+    "team-odsi/veda-keycloak": {
+      "lists": [],
+      "metadata": {
+        "id": 873751237,
+        "name": "veda-keycloak",
+        "full_name": "team-odsi/veda-keycloak",
+        "description": null,
+        "url": "https://github.com/team-odsi/veda-keycloak",
+        "homepage": "https://auth.openveda.cloud",
+        "language": "Java",
+        "stars": 7,
+        "forks": 4,
+        "open_issues": 72,
+        "created_at": "2024-10-16T16:51:26Z",
+        "updated_at": "2026-11-11T23:02:46Z",
+        "pushed_at": "2026-12-19T02:53:29Z",
+        "starred_at": "2025-01-22T16:43:59Z"
+      },
+      "last_updated": "2026-12-19T09:15:13.223932+00:00"
     }
   },
   "last_processed_index": 0,
@@ -261382,5 +261542,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"0870148a4159e8abcbe14622e4790ecea856cad41a461df25720fe7c3b1e30df\""
+  "profile_etag": "W/\"29e80f6606343c09774f9a3ec5a57b96a5e6ec8dbac0b0d7c3ba1f84624da557\""
 }
