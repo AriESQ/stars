@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T09:25:35.005359+00:00",
+  "last_updated": "2026-12-20T09:25:11.574455+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261615,6 +261615,326 @@
         "fetched_at": "2026-12-19T09:25:34.798192+00:00",
         "status": "ok"
       }
+    },
+    "theoephraim/sshush": {
+      "lists": [],
+      "metadata": {
+        "id": 1489134096,
+        "name": "sshush",
+        "full_name": "theoephraim/sshush",
+        "description": "manage ssh keys behind biometric unlock (secure enclave) and smart session logic",
+        "url": "https://github.com/theoephraim/sshush",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 54,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-08T23:08:37Z",
+        "updated_at": "2026-12-20T09:04:40Z",
+        "pushed_at": "2026-12-18T21:32:36Z",
+        "starred_at": "2026-12-20T08:46:15Z"
+      },
+      "last_updated": "2026-12-20T09:25:05.348082+00:00"
+    },
+    "HamRadioDude/NanoVNA-DipStick": {
+      "lists": [],
+      "metadata": {
+        "id": 1485760956,
+        "name": "NanoVNA-DipStick",
+        "full_name": "HamRadioDude/NanoVNA-DipStick",
+        "description": "Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVNA-D",
+        "url": "https://github.com/HamRadioDude/NanoVNA-DipStick",
+        "homepage": null,
+        "language": "C",
+        "stars": 894,
+        "forks": 121,
+        "open_issues": 133,
+        "created_at": "2026-12-06T12:46:32Z",
+        "updated_at": "2026-12-20T08:59:41Z",
+        "pushed_at": "2026-12-19T21:46:04Z",
+        "starred_at": "2026-12-20T02:31:30Z"
+      },
+      "last_updated": "2026-12-20T09:25:05.742002+00:00"
+    },
+    "libre213x/libre213x": {
+      "lists": [],
+      "metadata": {
+        "id": 1484464669,
+        "name": "libre213x",
+        "full_name": "libre213x/libre213x",
+        "description": "Free and Open Source firmware for MacroSilicon MS213x HDMI capture cards",
+        "url": "https://github.com/libre213x/libre213x",
+        "homepage": "https://libre213x.org",
+        "language": "Rust",
+        "stars": 12,
+        "forks": 3,
+        "open_issues": 4,
+        "created_at": "2026-12-05T08:29:44Z",
+        "updated_at": "2026-12-20T01:03:04Z",
+        "pushed_at": "2026-12-19T16:31:25Z",
+        "starred_at": "2026-12-20T01:03:04Z"
+      },
+      "last_updated": "2026-12-20T09:25:06.113554+00:00"
+    },
+    "Draftmode25/FeedForward-for-LichtFeld-Studio": {
+      "lists": [],
+      "metadata": {
+        "id": 1487568123,
+        "name": "FeedForward-for-LichtFeld-Studio",
+        "full_name": "Draftmode25/FeedForward-for-LichtFeld-Studio",
+        "description": "FeedForward for LichtFeld Studio turns video and photos into COLMAP datasets for Gaussian splatting using LingBot-Map, VGGT-Omega or LoopMap.",
+        "url": "https://github.com/Draftmode25/FeedForward-for-LichtFeld-Studio",
+        "homepage": "https://draftmode25.github.io/FeedForward-for-LichtFeld-Studio/",
+        "language": "Python",
+        "stars": 98,
+        "forks": 6,
+        "open_issues": 0,
+        "created_at": "2026-12-07T20:23:18Z",
+        "updated_at": "2026-12-20T08:46:06Z",
+        "pushed_at": "2026-12-19T23:24:40Z",
+        "starred_at": "2026-12-20T00:40:48Z"
+      },
+      "last_updated": "2026-12-20T09:25:06.489968+00:00"
+    },
+    "SIDN/rootviz": {
+      "lists": [],
+      "metadata": {
+        "id": 1109089772,
+        "name": "rootviz",
+        "full_name": "SIDN/rootviz",
+        "description": "Documentation on https://rootviz.sidnlabs.nl",
+        "url": "https://github.com/SIDN/rootviz",
+        "homepage": null,
+        "language": "Python",
+        "stars": 3,
+        "forks": 0,
+        "open_issues": 2,
+        "created_at": "2025-12-03T10:20:23Z",
+        "updated_at": "2026-12-20T00:26:38Z",
+        "pushed_at": "2026-11-26T08:57:25Z",
+        "starred_at": "2026-12-20T00:26:37Z"
+      },
+      "last_updated": "2026-12-20T09:25:06.908329+00:00"
+    },
+    "SIDN/pqc-rpki": {
+      "lists": [],
+      "metadata": {
+        "id": 991967466,
+        "name": "pqc-rpki",
+        "full_name": "SIDN/pqc-rpki",
+        "description": "Data and scripts related to a thesis on PQC for the RPKI",
+        "url": "https://github.com/SIDN/pqc-rpki",
+        "homepage": "",
+        "language": "Jupyter Notebook",
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2025-05-28T12:20:35Z",
+        "updated_at": "2026-12-20T00:25:13Z",
+        "pushed_at": "2025-06-27T09:42:16Z",
+        "starred_at": "2026-12-20T00:25:13Z"
+      },
+      "last_updated": "2026-12-20T09:25:07.314987+00:00"
+    },
+    "JanTurek/TurVJ": {
+      "lists": [],
+      "metadata": {
+        "id": 1483575860,
+        "name": "TurVJ",
+        "full_name": "JanTurek/TurVJ",
+        "description": "Real-time VJ app for the Anbernic RG35XX Plus handheld (HDMI out, 4 layers, HAP, shaders, MIDI, web remote)",
+        "url": "https://github.com/JanTurek/TurVJ",
+        "homepage": null,
+        "language": "C",
+        "stars": 15,
+        "forks": 1,
+        "open_issues": 1,
+        "created_at": "2026-12-04T14:00:43Z",
+        "updated_at": "2026-12-19T21:38:39Z",
+        "pushed_at": "2026-12-09T22:48:47Z",
+        "starred_at": "2026-12-19T21:38:39Z"
+      },
+      "last_updated": "2026-12-20T09:25:07.746165+00:00"
+    },
+    "repology/repology-rules": {
+      "lists": [],
+      "metadata": {
+        "id": 126047919,
+        "name": "repology-rules",
+        "full_name": "repology/repology-rules",
+        "description": "Package normalization ruleset for Repology",
+        "url": "https://github.com/repology/repology-rules",
+        "homepage": "https://repology.org",
+        "language": "Python",
+        "stars": 164,
+        "forks": 195,
+        "open_issues": 23,
+        "created_at": "2018-03-20T16:26:03Z",
+        "updated_at": "2026-12-19T20:08:41Z",
+        "pushed_at": "2026-12-18T19:56:22Z",
+        "starred_at": "2026-12-19T20:08:41Z"
+      },
+      "last_updated": "2026-12-20T09:25:08.117153+00:00"
+    },
+    "HeimdallOS/heimdall": {
+      "lists": [],
+      "metadata": {
+        "id": 1491772837,
+        "name": "heimdall",
+        "full_name": "HeimdallOS/heimdall",
+        "description": "A community-governed fork of Talos Linux, compatible with the Talos API",
+        "url": "https://github.com/HeimdallOS/heimdall",
+        "homepage": "https://heimdallos.github.io",
+        "language": "Go",
+        "stars": 263,
+        "forks": 4,
+        "open_issues": 68,
+        "created_at": "2026-12-10T19:45:37Z",
+        "updated_at": "2026-12-20T01:32:17Z",
+        "pushed_at": "2026-12-18T10:57:22Z",
+        "starred_at": "2026-12-19T19:50:16Z"
+      },
+      "last_updated": "2026-12-20T09:25:08.572884+00:00"
+    },
+    "cavoirom/sekey-sh": {
+      "lists": [],
+      "metadata": {
+        "id": 1309682864,
+        "name": "sekey-sh",
+        "full_name": "cavoirom/sekey-sh",
+        "description": "Manage SSH Keys in Apple Secure Enclave. Inspired by SeKey.",
+        "url": "https://github.com/cavoirom/sekey-sh",
+        "homepage": "",
+        "language": "Shell",
+        "stars": 6,
+        "forks": 1,
+        "open_issues": 0,
+        "created_at": "2026-07-23T07:59:36Z",
+        "updated_at": "2026-12-19T19:44:55Z",
+        "pushed_at": "2026-12-19T19:10:39Z",
+        "starred_at": "2026-12-19T19:44:54Z"
+      },
+      "last_updated": "2026-12-20T09:25:08.991536+00:00"
+    },
+    "lstoll/networkrelay2tailscale": {
+      "lists": [],
+      "metadata": {
+        "id": 1476825321,
+        "name": "networkrelay2tailscale",
+        "full_name": "lstoll/networkrelay2tailscale",
+        "description": "Apple network relay terminator that bridges device traffic into a Tailscale tailnet",
+        "url": "https://github.com/lstoll/networkrelay2tailscale",
+        "homepage": null,
+        "language": "Go",
+        "stars": 46,
+        "forks": 1,
+        "open_issues": 0,
+        "created_at": "2026-11-29T16:27:34Z",
+        "updated_at": "2026-12-19T19:40:36Z",
+        "pushed_at": "2026-12-06T11:13:09Z",
+        "starred_at": "2026-12-19T19:40:35Z"
+      },
+      "last_updated": "2026-12-20T09:25:09.409065+00:00"
+    },
+    "manifold-security/chicane": {
+      "lists": [],
+      "metadata": {
+        "id": 1500533390,
+        "name": "chicane",
+        "full_name": "manifold-security/chicane",
+        "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+        "url": "https://github.com/manifold-security/chicane",
+        "homepage": "https://manifold.security",
+        "language": "Go",
+        "stars": 137,
+        "forks": 7,
+        "open_issues": 8,
+        "created_at": "2026-12-17T10:51:39Z",
+        "updated_at": "2026-12-20T09:23:39Z",
+        "pushed_at": "2026-12-20T09:16:39Z",
+        "starred_at": "2026-12-19T19:21:23Z"
+      },
+      "last_updated": "2026-12-20T09:25:09.806514+00:00"
+    },
+    "cloudspannerecosystem/spannercg": {
+      "lists": [],
+      "metadata": {
+        "id": 1478274710,
+        "name": "spannercg",
+        "full_name": "cloudspannerecosystem/spannercg",
+        "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+        "url": "https://github.com/cloudspannerecosystem/spannercg",
+        "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+        "language": "TypeScript",
+        "stars": 104,
+        "forks": 4,
+        "open_issues": 17,
+        "created_at": "2026-11-30T18:29:29Z",
+        "updated_at": "2026-12-20T09:23:55Z",
+        "pushed_at": "2026-12-17T17:06:01Z",
+        "starred_at": "2026-12-19T19:01:31Z"
+      },
+      "last_updated": "2026-12-20T09:25:10.222905+00:00"
+    },
+    "manfredi90/OSSC-VHS": {
+      "lists": [],
+      "metadata": {
+        "id": 1494425241,
+        "name": "OSSC-VHS",
+        "full_name": "manfredi90/OSSC-VHS",
+        "description": "Line TBC firmware for the OSSC: steady HDMI from VHS tapes, for TVs and capture cards",
+        "url": "https://github.com/manfredi90/OSSC-VHS",
+        "homepage": "",
+        "language": "C",
+        "stars": 4,
+        "forks": 0,
+        "open_issues": 1,
+        "created_at": "2026-12-12T22:38:44Z",
+        "updated_at": "2026-12-20T08:49:36Z",
+        "pushed_at": "2026-12-20T09:19:19Z",
+        "starred_at": "2026-12-19T16:45:24Z"
+      },
+      "last_updated": "2026-12-20T09:25:10.650921+00:00"
+    },
+    "JonasCz/MarvinCapture": {
+      "lists": [],
+      "metadata": {
+        "id": 1382088725,
+        "name": "MarvinCapture",
+        "full_name": "JonasCz/MarvinCapture",
+        "description": "An open-source user-space driver & application for DV and analog video capture using Pinnacle MovieBox USB \"Marvin\" devices (MovieBox 500-USB, 510-USB, 700-USB, 710-USB & MovieBox Classic)",
+        "url": "https://github.com/JonasCz/MarvinCapture",
+        "homepage": "",
+        "language": "C",
+        "stars": 10,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-09-22T17:56:51Z",
+        "updated_at": "2026-12-19T16:44:09Z",
+        "pushed_at": "2026-12-19T20:51:42Z",
+        "starred_at": "2026-12-19T16:44:08Z"
+      },
+      "last_updated": "2026-12-20T09:25:11.011920+00:00"
+    },
+    "cactus-compute/jacobi": {
+      "lists": [],
+      "metadata": {
+        "id": 971447302,
+        "name": "jacobi",
+        "full_name": "cactus-compute/jacobi",
+        "description": "ML framework for Rust via XLA/PJRT for all backends.",
+        "url": "https://github.com/cactus-compute/jacobi",
+        "homepage": "https://cactus-compute.github.io/jacobi/",
+        "language": "Rust",
+        "stars": 6214,
+        "forks": 518,
+        "open_issues": 113,
+        "created_at": "2025-04-23T14:33:43Z",
+        "updated_at": "2026-12-20T07:35:33Z",
+        "pushed_at": "2026-12-20T05:28:23Z",
+        "starred_at": "2026-10-08T20:03:47Z"
+      },
+      "last_updated": "2026-12-20T09:25:11.574391+00:00"
     }
   },
   "last_processed_index": 0,
@@ -261624,5 +261944,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"29e80f6606343c09774f9a3ec5a57b96a5e6ec8dbac0b0d7c3ba1f84624da557\""
+  "profile_etag": "W/\"4c8b703ab4d497c5f401842295c0a31d21fe1a2e90fc86517f5d7eeddb50674b\""
 }
