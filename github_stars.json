@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T09:35:05.176006+00:00",
+  "last_updated": "2026-12-20T09:35:32.270813+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -261638,7 +261638,15 @@
         "pushed_at": "2026-12-18T21:32:36Z",
         "starred_at": "2026-12-20T08:46:15Z"
       },
-      "last_updated": "2026-12-20T09:25:05.348082+00:00"
+      "last_updated": "2026-12-20T09:25:05.348082+00:00",
+      "readme": {
+        "path": "readmes/theoephraim+sshush+README.md",
+        "etag": "W/\"a9b047db456d8cd61fd7d81e2be0f5d56d112244\"",
+        "sha": "a9b047db456d8cd61fd7d81e2be0f5d56d112244",
+        "size": 4849,
+        "fetched_at": "2026-12-20T09:35:32.269094+00:00",
+        "status": "ok"
+      }
     },
     "HamRadioDude/NanoVNA-DipStick": {
       "lists": [
@@ -261660,7 +261668,15 @@
         "pushed_at": "2026-12-19T21:46:04Z",
         "starred_at": "2026-12-20T02:31:30Z"
       },
-      "last_updated": "2026-12-20T09:25:05.742002+00:00"
+      "last_updated": "2026-12-20T09:25:05.742002+00:00",
+      "readme": {
+        "path": "readmes/HamRadioDude+NanoVNA-DipStick+README.md",
+        "etag": "W/\"8f712cde292b8e34f382ec64bd90078feeddb973\"",
+        "sha": "8f712cde292b8e34f382ec64bd90078feeddb973",
+        "size": 41082,
+        "fetched_at": "2026-12-20T09:35:26.311667+00:00",
+        "status": "ok"
+      }
     },
     "libre213x/libre213x": {
       "lists": [
@@ -261683,7 +261699,15 @@
         "pushed_at": "2026-12-19T16:31:25Z",
         "starred_at": "2026-12-20T01:03:04Z"
       },
-      "last_updated": "2026-12-20T09:25:06.113554+00:00"
+      "last_updated": "2026-12-20T09:25:06.113554+00:00",
+      "readme": {
+        "path": "readmes/libre213x+libre213x+README.md",
+        "etag": "W/\"ab0c1630766ba129ad54433eba13d7699550265e\"",
+        "sha": "ab0c1630766ba129ad54433eba13d7699550265e",
+        "size": 6542,
+        "fetched_at": "2026-12-20T09:35:30.113448+00:00",
+        "status": "ok"
+      }
     },
     "Draftmode25/FeedForward-for-LichtFeld-Studio": {
       "lists": [
@@ -261705,7 +261729,15 @@
         "pushed_at": "2026-12-19T23:24:40Z",
         "starred_at": "2026-12-20T00:40:48Z"
       },
-      "last_updated": "2026-12-20T09:25:06.489968+00:00"
+      "last_updated": "2026-12-20T09:25:06.489968+00:00",
+      "readme": {
+        "path": "readmes/Draftmode25+FeedForward-for-LichtFeld-Studio+README.md",
+        "etag": "W/\"72dbdd5e8615781da95e3720e336500876d439e6\"",
+        "sha": "72dbdd5e8615781da95e3720e336500876d439e6",
+        "size": 14215,
+        "fetched_at": "2026-12-20T09:35:25.890711+00:00",
+        "status": "ok"
+      }
     },
     "SIDN/rootviz": {
       "lists": [
@@ -261727,7 +261759,15 @@
         "pushed_at": "2026-11-26T08:57:25Z",
         "starred_at": "2026-12-20T00:26:37Z"
       },
-      "last_updated": "2026-12-20T09:25:06.908329+00:00"
+      "last_updated": "2026-12-20T09:25:06.908329+00:00",
+      "readme": {
+        "path": "readmes/SIDN+rootviz+README.md",
+        "etag": "W/\"e8ebbe7c33bdc93c6fa5bfa600edaa0e4e078730\"",
+        "sha": "e8ebbe7c33bdc93c6fa5bfa600edaa0e4e078730",
+        "size": 15643,
+        "fetched_at": "2026-12-20T09:35:28.543992+00:00",
+        "status": "ok"
+      }
     },
     "SIDN/pqc-rpki": {
       "lists": [
@@ -261749,7 +261789,15 @@
         "pushed_at": "2025-06-27T09:42:16Z",
         "starred_at": "2026-12-20T00:25:13Z"
       },
-      "last_updated": "2026-12-20T09:25:07.314987+00:00"
+      "last_updated": "2026-12-20T09:25:07.314987+00:00",
+      "readme": {
+        "path": "readmes/SIDN+pqc-rpki+README.md",
+        "etag": "W/\"50eb7604c9ea1e3cd468d376dcf208404d4ff29c\"",
+        "sha": "50eb7604c9ea1e3cd468d376dcf208404d4ff29c",
+        "size": 2580,
+        "fetched_at": "2026-12-20T09:35:28.090974+00:00",
+        "status": "ok"
+      }
     },
     "JanTurek/TurVJ": {
       "lists": [
@@ -261771,7 +261819,15 @@
         "pushed_at": "2026-12-09T22:48:47Z",
         "starred_at": "2026-12-19T21:38:39Z"
       },
-      "last_updated": "2026-12-20T09:25:07.746165+00:00"
+      "last_updated": "2026-12-20T09:25:07.746165+00:00",
+      "readme": {
+        "path": "readmes/JanTurek+TurVJ+README.md",
+        "etag": "W/\"95ca4cf7b08c56f135271f4ee93e94c8495cbac9\"",
+        "sha": "95ca4cf7b08c56f135271f4ee93e94c8495cbac9",
+        "size": 14907,
+        "fetched_at": "2026-12-20T09:35:27.219210+00:00",
+        "status": "ok"
+      }
     },
     "repology/repology-rules": {
       "lists": [
@@ -261794,7 +261850,15 @@
         "pushed_at": "2026-12-18T19:56:22Z",
         "starred_at": "2026-12-19T20:08:41Z"
       },
-      "last_updated": "2026-12-20T09:25:08.117153+00:00"
+      "last_updated": "2026-12-20T09:25:08.117153+00:00",
+      "readme": {
+        "path": "readmes/repology+repology-rules+README.md",
+        "etag": "W/\"0fa096f823023606825440673e0138b3598c8338\"",
+        "sha": "0fa096f823023606825440673e0138b3598c8338",
+        "size": 23788,
+        "fetched_at": "2026-12-20T09:35:31.883395+00:00",
+        "status": "ok"
+      }
     },
     "HeimdallOS/heimdall": {
       "lists": [
@@ -261817,7 +261881,15 @@
         "pushed_at": "2026-12-18T10:57:22Z",
         "starred_at": "2026-12-19T19:50:16Z"
       },
-      "last_updated": "2026-12-20T09:25:08.572884+00:00"
+      "last_updated": "2026-12-20T09:25:08.572884+00:00",
+      "readme": {
+        "path": "readmes/HeimdallOS+heimdall+README.md",
+        "etag": "W/\"26e33efbc4b42ca1d98e5eebb0deba9a7ae3a56f\"",
+        "sha": "26e33efbc4b42ca1d98e5eebb0deba9a7ae3a56f",
+        "size": 6328,
+        "fetched_at": "2026-12-20T09:35:26.730947+00:00",
+        "status": "ok"
+      }
     },
     "cavoirom/sekey-sh": {
       "lists": [
@@ -261843,7 +261915,15 @@
         "pushed_at": "2026-12-19T19:10:39Z",
         "starred_at": "2026-12-19T19:44:54Z"
       },
-      "last_updated": "2026-12-20T09:25:08.991536+00:00"
+      "last_updated": "2026-12-20T09:25:08.991536+00:00",
+      "readme": {
+        "path": "readmes/cavoirom+sekey-sh+README.md",
+        "etag": "W/\"46d3a603de0f723d632ee6d6c124c0324ca9401a\"",
+        "sha": "46d3a603de0f723d632ee6d6c124c0324ca9401a",
+        "size": 2377,
+        "fetched_at": "2026-12-20T09:35:29.304002+00:00",
+        "status": "ok"
+      }
     },
     "lstoll/networkrelay2tailscale": {
       "lists": [
@@ -261866,7 +261946,15 @@
         "pushed_at": "2026-12-06T11:13:09Z",
         "starred_at": "2026-12-19T19:40:35Z"
       },
-      "last_updated": "2026-12-20T09:25:09.409065+00:00"
+      "last_updated": "2026-12-20T09:25:09.409065+00:00",
+      "readme": {
+        "path": "readmes/lstoll+networkrelay2tailscale+README.md",
+        "etag": "W/\"4e8f1868e3cb7ffdb0aa0625e4c1205b369115f4\"",
+        "sha": "4e8f1868e3cb7ffdb0aa0625e4c1205b369115f4",
+        "size": 10770,
+        "fetched_at": "2026-12-20T09:35:30.612014+00:00",
+        "status": "ok"
+      }
     },
     "manifold-security/chicane": {
       "lists": [
@@ -261889,7 +261977,15 @@
         "pushed_at": "2026-12-20T09:16:39Z",
         "starred_at": "2026-12-19T19:21:23Z"
       },
-      "last_updated": "2026-12-20T09:25:09.806514+00:00"
+      "last_updated": "2026-12-20T09:25:09.806514+00:00",
+      "readme": {
+        "path": "readmes/manifold-security+chicane+README.md",
+        "etag": "W/\"f86972e72747bcbf79bec03f9306dfa0a4b4d6ba\"",
+        "sha": "f86972e72747bcbf79bec03f9306dfa0a4b4d6ba",
+        "size": 15798,
+        "fetched_at": "2026-12-20T09:35:31.386027+00:00",
+        "status": "ok"
+      }
     },
     "cloudspannerecosystem/spannercg": {
       "lists": [
@@ -261913,7 +262009,15 @@
         "pushed_at": "2026-12-17T17:06:01Z",
         "starred_at": "2026-12-19T19:01:31Z"
       },
-      "last_updated": "2026-12-20T09:25:10.222905+00:00"
+      "last_updated": "2026-12-20T09:25:10.222905+00:00",
+      "readme": {
+        "path": "readmes/cloudspannerecosystem+spannercg+README.md",
+        "etag": "W/\"3abc24211e4e1f8d9ddb206ff6b0660d35ddc457\"",
+        "sha": "3abc24211e4e1f8d9ddb206ff6b0660d35ddc457",
+        "size": 21592,
+        "fetched_at": "2026-12-20T09:35:29.713005+00:00",
+        "status": "ok"
+      }
     },
     "manfredi90/OSSC-VHS": {
       "lists": [
@@ -261936,7 +262040,15 @@
         "pushed_at": "2026-12-20T09:19:19Z",
         "starred_at": "2026-12-19T16:45:24Z"
       },
-      "last_updated": "2026-12-20T09:25:10.650921+00:00"
+      "last_updated": "2026-12-20T09:25:10.650921+00:00",
+      "readme": {
+        "path": "readmes/manfredi90+OSSC-VHS+README.md",
+        "etag": "W/\"d2f2d3b5c981d1b8dce4ed8d179fc08769940561\"",
+        "sha": "d2f2d3b5c981d1b8dce4ed8d179fc08769940561",
+        "size": 8629,
+        "fetched_at": "2026-12-20T09:35:31.023401+00:00",
+        "status": "ok"
+      }
     },
     "JonasCz/MarvinCapture": {
       "lists": [
@@ -261959,7 +262071,15 @@
         "pushed_at": "2026-12-19T20:51:42Z",
         "starred_at": "2026-12-19T16:44:08Z"
       },
-      "last_updated": "2026-12-20T09:25:11.011920+00:00"
+      "last_updated": "2026-12-20T09:25:11.011920+00:00",
+      "readme": {
+        "path": "readmes/JonasCz+MarvinCapture+README.md",
+        "etag": "W/\"c39a3c9e25460ef5fffe4ae64bc4d28580e1a220\"",
+        "sha": "c39a3c9e25460ef5fffe4ae64bc4d28580e1a220",
+        "size": 20660,
+        "fetched_at": "2026-12-20T09:35:27.682496+00:00",
+        "status": "ok"
+      }
     },
     "cactus-compute/jacobi": {
       "lists": [
@@ -261983,7 +262103,15 @@
         "pushed_at": "2026-12-20T05:28:23Z",
         "starred_at": "2026-10-08T20:03:47Z"
       },
-      "last_updated": "2026-12-20T09:25:11.574391+00:00"
+      "last_updated": "2026-12-20T09:25:11.574391+00:00",
+      "readme": {
+        "path": "readmes/cactus-compute+jacobi+README.md",
+        "etag": "W/\"71f07b366fce58616dcfc1ce0e6b99074744f6e3\"",
+        "sha": "71f07b366fce58616dcfc1ce0e6b99074744f6e3",
+        "size": 5798,
+        "fetched_at": "2026-12-20T09:35:28.921278+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
