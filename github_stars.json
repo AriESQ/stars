@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T09:25:11.574455+00:00",
+  "last_updated": "2026-12-20T09:35:05.176006+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -224627,7 +224627,9 @@
       }
     },
     "2600hz-oscillator/patchtogether.live": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1229636166,
         "name": "patchtogether.live",
@@ -254166,11 +254168,7 @@
       }
     },
     "cactus-compute/engine": {
-      "lists": [
-        "DIY",
-        "Machine Learning",
-        "Python"
-      ],
+      "lists": [],
       "metadata": {
         "id": 971447302,
         "name": "engine",
@@ -261617,7 +261615,13 @@
       }
     },
     "theoephraim/sshush": {
-      "lists": [],
+      "lists": [
+        "Apple and M1 virtualization",
+        "Infosec",
+        "Linux CLI Tools",
+        "PKI",
+        "Rust"
+      ],
       "metadata": {
         "id": 1489134096,
         "name": "sshush",
@@ -261637,7 +261641,9 @@
       "last_updated": "2026-12-20T09:25:05.348082+00:00"
     },
     "HamRadioDude/NanoVNA-DipStick": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1485760956,
         "name": "NanoVNA-DipStick",
@@ -261657,7 +261663,10 @@
       "last_updated": "2026-12-20T09:25:05.742002+00:00"
     },
     "libre213x/libre213x": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1484464669,
         "name": "libre213x",
@@ -261677,7 +261686,9 @@
       "last_updated": "2026-12-20T09:25:06.113554+00:00"
     },
     "Draftmode25/FeedForward-for-LichtFeld-Studio": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 1487568123,
         "name": "FeedForward-for-LichtFeld-Studio",
@@ -261697,7 +261708,9 @@
       "last_updated": "2026-12-20T09:25:06.489968+00:00"
     },
     "SIDN/rootviz": {
-      "lists": [],
+      "lists": [
+        "Devops"
+      ],
       "metadata": {
         "id": 1109089772,
         "name": "rootviz",
@@ -261717,7 +261730,9 @@
       "last_updated": "2026-12-20T09:25:06.908329+00:00"
     },
     "SIDN/pqc-rpki": {
-      "lists": [],
+      "lists": [
+        "PKI"
+      ],
       "metadata": {
         "id": 991967466,
         "name": "pqc-rpki",
@@ -261737,7 +261752,9 @@
       "last_updated": "2026-12-20T09:25:07.314987+00:00"
     },
     "JanTurek/TurVJ": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1483575860,
         "name": "TurVJ",
@@ -261757,7 +261774,10 @@
       "last_updated": "2026-12-20T09:25:07.746165+00:00"
     },
     "repology/repology-rules": {
-      "lists": [],
+      "lists": [
+        "CI/CD",
+        "Devops"
+      ],
       "metadata": {
         "id": 126047919,
         "name": "repology-rules",
@@ -261777,7 +261797,10 @@
       "last_updated": "2026-12-20T09:25:08.117153+00:00"
     },
     "HeimdallOS/heimdall": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "K8S - Kubernetes"
+      ],
       "metadata": {
         "id": 1491772837,
         "name": "heimdall",
@@ -261797,7 +261820,13 @@
       "last_updated": "2026-12-20T09:25:08.572884+00:00"
     },
     "cavoirom/sekey-sh": {
-      "lists": [],
+      "lists": [
+        "Apple and M1 virtualization",
+        "Devops",
+        "Infosec",
+        "Linux CLI Tools",
+        "PKI"
+      ],
       "metadata": {
         "id": 1309682864,
         "name": "sekey-sh",
@@ -261817,7 +261846,10 @@
       "last_updated": "2026-12-20T09:25:08.991536+00:00"
     },
     "lstoll/networkrelay2tailscale": {
-      "lists": [],
+      "lists": [
+        "Apple and M1 virtualization",
+        "Networking"
+      ],
       "metadata": {
         "id": 1476825321,
         "name": "networkrelay2tailscale",
@@ -261837,7 +261869,10 @@
       "last_updated": "2026-12-20T09:25:09.409065+00:00"
     },
     "manifold-security/chicane": {
-      "lists": [],
+      "lists": [
+        "Infosec",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1500533390,
         "name": "chicane",
@@ -261857,7 +261892,11 @@
       "last_updated": "2026-12-20T09:25:09.806514+00:00"
     },
     "cloudspannerecosystem/spannercg": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "GoLang",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1478274710,
         "name": "spannercg",
@@ -261877,7 +261916,10 @@
       "last_updated": "2026-12-20T09:25:10.222905+00:00"
     },
     "manfredi90/OSSC-VHS": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1494425241,
         "name": "OSSC-VHS",
@@ -261897,7 +261939,10 @@
       "last_updated": "2026-12-20T09:25:10.650921+00:00"
     },
     "JonasCz/MarvinCapture": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1382088725,
         "name": "MarvinCapture",
@@ -261917,7 +261962,11 @@
       "last_updated": "2026-12-20T09:25:11.011920+00:00"
     },
     "cactus-compute/jacobi": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Machine Learning",
+        "Python"
+      ],
       "metadata": {
         "id": 971447302,
         "name": "jacobi",
