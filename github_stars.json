@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T09:35:32.270813+00:00",
+  "last_updated": "2026-12-21T10:37:09.370670+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262112,6 +262112,86 @@
         "fetched_at": "2026-12-20T09:35:28.921278+00:00",
         "status": "ok"
       }
+    },
+    "Moonfin-Client/Moonfin-Core": {
+      "lists": [],
+      "metadata": {
+        "id": 1192102287,
+        "name": "Moonfin-Core",
+        "full_name": "Moonfin-Client/Moonfin-Core",
+        "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
+        "url": "https://github.com/Moonfin-Client/Moonfin-Core",
+        "homepage": "https://moonfin.io",
+        "language": "Dart",
+        "stars": 1423,
+        "forks": 276,
+        "open_issues": 185,
+        "created_at": "2026-03-25T22:29:29Z",
+        "updated_at": "2026-12-21T10:36:20Z",
+        "pushed_at": "2026-12-21T10:30:53Z",
+        "starred_at": "2026-12-20T22:29:33Z"
+      },
+      "last_updated": "2026-12-21T10:37:08.125443+00:00"
+    },
+    "Trashsurgery/Quake3VJ-Blender-32": {
+      "lists": [],
+      "metadata": {
+        "id": 1504175542,
+        "name": "Quake3VJ-Blender-32",
+        "full_name": "Trashsurgery/Quake3VJ-Blender-32",
+        "description": "The original 32 Quake3VJ characters as animated GLBs, with procedural Python source and a Blender guide",
+        "url": "https://github.com/Trashsurgery/Quake3VJ-Blender-32",
+        "homepage": null,
+        "language": "Python",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-20T09:14:01Z",
+        "updated_at": "2026-12-20T20:16:58Z",
+        "pushed_at": "2026-12-20T09:24:51Z",
+        "starred_at": "2026-12-20T20:16:57Z"
+      },
+      "last_updated": "2026-12-21T10:37:08.567770+00:00"
+    },
+    "icecc/icecream": {
+      "lists": [],
+      "metadata": {
+        "id": 6349186,
+        "name": "icecream",
+        "full_name": "icecc/icecream",
+        "description": "Distributed compiler with a central scheduler to share build load",
+        "url": "https://github.com/icecc/icecream",
+        "homepage": null,
+        "language": "C++",
+        "stars": 1837,
+        "forks": 270,
+        "open_issues": 94,
+        "created_at": "2012-10-23T08:33:43Z",
+        "updated_at": "2026-12-20T19:43:10Z",
+        "pushed_at": "2026-03-04T22:13:20Z",
+        "starred_at": "2026-12-20T19:43:10Z"
+      },
+      "last_updated": "2026-12-21T10:37:09.001817+00:00"
+    },
+    "Trashsurgery/vj-showcases": {
+      "lists": [],
+      "metadata": {
+        "id": 1504082386,
+        "name": "vj-showcases",
+        "full_name": "Trashsurgery/vj-showcases",
+        "description": "64 transparent VJ loops for 32 custom characters. Download the compact 1080p60 WebM collection from Releases.",
+        "url": "https://github.com/Trashsurgery/vj-showcases",
+        "homepage": null,
+        "language": null,
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-20T07:10:49Z",
+        "updated_at": "2026-12-20T19:31:10Z",
+        "pushed_at": "2026-12-20T07:19:39Z",
+        "starred_at": "2026-12-20T19:31:09Z"
+      },
+      "last_updated": "2026-12-21T10:37:09.370569+00:00"
     }
   },
   "last_processed_index": 0,
@@ -262121,5 +262201,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"4c8b703ab4d497c5f401842295c0a31d21fe1a2e90fc86517f5d7eeddb50674b\""
+  "profile_etag": "W/\"e6086344c718bbf6a782a7da3fa0860db8e853277b089506ae44ad30d8b4c8a3\""
 }
