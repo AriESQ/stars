@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T10:37:09.370670+00:00",
+  "last_updated": "2026-12-21T10:51:14.368414+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262114,7 +262114,9 @@
       }
     },
     "Moonfin-Client/Moonfin-Core": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1192102287,
         "name": "Moonfin-Core",
@@ -262134,7 +262136,9 @@
       "last_updated": "2026-12-21T10:37:08.125443+00:00"
     },
     "Trashsurgery/Quake3VJ-Blender-32": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1504175542,
         "name": "Quake3VJ-Blender-32",
@@ -262154,7 +262158,10 @@
       "last_updated": "2026-12-21T10:37:08.567770+00:00"
     },
     "icecc/icecream": {
-      "lists": [],
+      "lists": [
+        "CI/CD",
+        "Devops"
+      ],
       "metadata": {
         "id": 6349186,
         "name": "icecream",
@@ -262174,7 +262181,9 @@
       "last_updated": "2026-12-21T10:37:09.001817+00:00"
     },
     "Trashsurgery/vj-showcases": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1504082386,
         "name": "vj-showcases",
