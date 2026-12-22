@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T10:16:15.680828+00:00",
+  "last_updated": "2026-12-22T10:26:25.616248+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -246678,9 +246678,7 @@
       }
     },
     "paulneja/Linux-on-esp32-S3": {
-      "lists": [
-        "DIY"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1299607949,
         "name": "Linux-on-esp32-S3",
@@ -262235,7 +262233,10 @@
       }
     },
     "pydantic/jiter": {
-      "lists": [],
+      "lists": [
+        "JSON",
+        "Python"
+      ],
       "metadata": {
         "id": 555491597,
         "name": "jiter",
@@ -262255,7 +262256,10 @@
       "last_updated": "2026-12-22T10:16:12.328598+00:00"
     },
     "NVIDIA/NOCA": {
-      "lists": [],
+      "lists": [
+        "Machine Learning",
+        "Python"
+      ],
       "metadata": {
         "id": 1308157901,
         "name": "NOCA",
@@ -262275,7 +262279,9 @@
       "last_updated": "2026-12-22T10:16:12.677287+00:00"
     },
     "hkoosha/hanteker": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 467473376,
         "name": "hanteker",
@@ -262295,7 +262301,9 @@
       "last_updated": "2026-12-22T10:16:13.022870+00:00"
     },
     "rust-windowing/raw-window-handle": {
-      "lists": [],
+      "lists": [
+        "Rust"
+      ],
       "metadata": {
         "id": 198849379,
         "name": "raw-window-handle",
@@ -262315,7 +262323,9 @@
       "last_updated": "2026-12-22T10:16:13.344066+00:00"
     },
     "fltk-rs/fltk-rs": {
-      "lists": [],
+      "lists": [
+        "Rust"
+      ],
       "metadata": {
         "id": 217347233,
         "name": "fltk-rs",
@@ -262335,7 +262345,9 @@
       "last_updated": "2026-12-22T10:16:13.660973+00:00"
     },
     "anarsoul/hantek2xx2-fw": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1495943738,
         "name": "hantek2xx2-fw",
@@ -262355,7 +262367,9 @@
       "last_updated": "2026-12-22T10:16:14.010062+00:00"
     },
     "GatCode/OpenSnout": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1492695389,
         "name": "OpenSnout",
@@ -262375,7 +262389,9 @@
       "last_updated": "2026-12-22T10:16:14.440717+00:00"
     },
     "repology/libversion-rs": {
-      "lists": [],
+      "lists": [
+        "Devops"
+      ],
       "metadata": {
         "id": 745528156,
         "name": "libversion-rs",
@@ -262395,7 +262411,11 @@
       "last_updated": "2026-12-22T10:16:14.795204+00:00"
     },
     "facebookresearch/actionmeshv2": {
-      "lists": [],
+      "lists": [
+        "Machine Learning",
+        "Music and Video",
+        "Python"
+      ],
       "metadata": {
         "id": 1497621096,
         "name": "actionmeshv2",
@@ -262415,7 +262435,9 @@
       "last_updated": "2026-12-22T10:16:15.171333+00:00"
     },
     "paulneja/Waiti-Linux": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1299607949,
         "name": "Waiti-Linux",
