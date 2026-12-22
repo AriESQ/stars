@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T10:26:25.616248+00:00",
+  "last_updated": "2026-12-22T10:26:49.474783+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262253,7 +262253,15 @@
         "pushed_at": "2026-12-18T21:11:12Z",
         "starred_at": "2026-12-22T06:42:31Z"
       },
-      "last_updated": "2026-12-22T10:16:12.328598+00:00"
+      "last_updated": "2026-12-22T10:16:12.328598+00:00",
+      "readme": {
+        "path": "readmes/pydantic+jiter+README.md",
+        "etag": "W/\"5915bedb58cb8236744e938d3f96cfa212d95da4\"",
+        "sha": "5915bedb58cb8236744e938d3f96cfa212d95da4",
+        "size": 7796,
+        "fetched_at": "2026-12-22T10:26:48.506245+00:00",
+        "status": "ok"
+      }
     },
     "NVIDIA/NOCA": {
       "lists": [
@@ -262276,7 +262284,15 @@
         "pushed_at": "2026-12-22T07:43:05Z",
         "starred_at": "2026-12-22T00:43:44Z"
       },
-      "last_updated": "2026-12-22T10:16:12.677287+00:00"
+      "last_updated": "2026-12-22T10:16:12.677287+00:00",
+      "readme": {
+        "path": "readmes/NVIDIA+NOCA+README.md",
+        "etag": "W/\"f6356a4eb498487c78a91bd8b96bd8d78aa1f36a\"",
+        "sha": "f6356a4eb498487c78a91bd8b96bd8d78aa1f36a",
+        "size": 18189,
+        "fetched_at": "2026-12-22T10:26:45.698926+00:00",
+        "status": "ok"
+      }
     },
     "hkoosha/hanteker": {
       "lists": [
@@ -262298,7 +262314,15 @@
         "pushed_at": "2026-12-13T16:52:54Z",
         "starred_at": "2026-12-21T21:29:57Z"
       },
-      "last_updated": "2026-12-22T10:16:13.022870+00:00"
+      "last_updated": "2026-12-22T10:16:13.022870+00:00",
+      "readme": {
+        "path": "readmes/hkoosha+hanteker+README.md",
+        "etag": "W/\"6cddb49da90594367f9c3c268cf7492917b792d5\"",
+        "sha": "6cddb49da90594367f9c3c268cf7492917b792d5",
+        "size": 1885,
+        "fetched_at": "2026-12-22T10:26:47.665597+00:00",
+        "status": "ok"
+      }
     },
     "rust-windowing/raw-window-handle": {
       "lists": [
@@ -262320,7 +262344,15 @@
         "pushed_at": "2026-04-05T04:02:54Z",
         "starred_at": "2026-12-21T20:59:48Z"
       },
-      "last_updated": "2026-12-22T10:16:13.344066+00:00"
+      "last_updated": "2026-12-22T10:16:13.344066+00:00",
+      "readme": {
+        "path": "readmes/rust-windowing+raw-window-handle+README.md",
+        "etag": "W/\"96064bc59fc42ae3abfeda641b8db68d4256742e\"",
+        "sha": "96064bc59fc42ae3abfeda641b8db68d4256742e",
+        "size": 1165,
+        "fetched_at": "2026-12-22T10:26:49.472252+00:00",
+        "status": "ok"
+      }
     },
     "fltk-rs/fltk-rs": {
       "lists": [
@@ -262342,7 +262374,15 @@
         "pushed_at": "2026-11-22T22:22:09Z",
         "starred_at": "2026-12-21T20:57:45Z"
       },
-      "last_updated": "2026-12-22T10:16:13.660973+00:00"
+      "last_updated": "2026-12-22T10:16:13.660973+00:00",
+      "readme": {
+        "path": "readmes/fltk-rs+fltk-rs+README.md",
+        "etag": "W/\"f0d5d0815eff219df1949b1b75eeae2374c1a5d9\"",
+        "sha": "f0d5d0815eff219df1949b1b75eeae2374c1a5d9",
+        "size": 22128,
+        "fetched_at": "2026-12-22T10:26:47.110526+00:00",
+        "status": "ok"
+      }
     },
     "anarsoul/hantek2xx2-fw": {
       "lists": [
@@ -262364,7 +262404,15 @@
         "pushed_at": "2026-12-21T15:13:54Z",
         "starred_at": "2026-12-21T20:27:38Z"
       },
-      "last_updated": "2026-12-22T10:16:14.010062+00:00"
+      "last_updated": "2026-12-22T10:16:14.010062+00:00",
+      "readme": {
+        "path": "readmes/anarsoul+hantek2xx2-fw+README.md",
+        "etag": "W/\"7802de553bd3748b272432737210a85a28be7ef4\"",
+        "sha": "7802de553bd3748b272432737210a85a28be7ef4",
+        "size": 10044,
+        "fetched_at": "2026-12-22T10:26:46.243275+00:00",
+        "status": "ok"
+      }
     },
     "GatCode/OpenSnout": {
       "lists": [
@@ -262386,7 +262434,15 @@
         "pushed_at": "2026-12-22T10:07:13Z",
         "starred_at": "2026-12-21T20:26:10Z"
       },
-      "last_updated": "2026-12-22T10:16:14.440717+00:00"
+      "last_updated": "2026-12-22T10:16:14.440717+00:00",
+      "readme": {
+        "path": "readmes/GatCode+OpenSnout+README.md",
+        "etag": "W/\"9e1801f3cc2958a229b67c123791ceb2262f3a68\"",
+        "sha": "9e1801f3cc2958a229b67c123791ceb2262f3a68",
+        "size": 11221,
+        "fetched_at": "2026-12-22T10:26:45.311904+00:00",
+        "status": "ok"
+      }
     },
     "repology/libversion-rs": {
       "lists": [
@@ -262408,7 +262464,15 @@
         "pushed_at": "2026-12-08T02:53:08Z",
         "starred_at": "2026-12-21T16:25:40Z"
       },
-      "last_updated": "2026-12-22T10:16:14.795204+00:00"
+      "last_updated": "2026-12-22T10:16:14.795204+00:00",
+      "readme": {
+        "path": "readmes/repology+libversion-rs+README.md",
+        "etag": "W/\"ff7ddc543e77fde6ebb9d4cbab5fc6aed90bf893\"",
+        "sha": "ff7ddc543e77fde6ebb9d4cbab5fc6aed90bf893",
+        "size": 5094,
+        "fetched_at": "2026-12-22T10:26:49.010230+00:00",
+        "status": "ok"
+      }
     },
     "facebookresearch/actionmeshv2": {
       "lists": [
@@ -262432,7 +262496,15 @@
         "pushed_at": "2026-12-21T08:28:17Z",
         "starred_at": "2026-12-21T14:45:20Z"
       },
-      "last_updated": "2026-12-22T10:16:15.171333+00:00"
+      "last_updated": "2026-12-22T10:16:15.171333+00:00",
+      "readme": {
+        "path": "readmes/facebookresearch+actionmeshv2+README.md",
+        "etag": "W/\"187e6133bb50c06933819101ef8976d54de090a8\"",
+        "sha": "187e6133bb50c06933819101ef8976d54de090a8",
+        "size": 10411,
+        "fetched_at": "2026-12-22T10:26:46.635658+00:00",
+        "status": "ok"
+      }
     },
     "paulneja/Waiti-Linux": {
       "lists": [
@@ -262454,7 +262526,15 @@
         "pushed_at": "2026-12-22T02:43:39Z",
         "starred_at": "2026-09-20T18:35:03Z"
       },
-      "last_updated": "2026-12-22T10:16:15.680755+00:00"
+      "last_updated": "2026-12-22T10:16:15.680755+00:00",
+      "readme": {
+        "path": "readmes/paulneja+Waiti-Linux+README.md",
+        "etag": "W/\"de75a8e34ddebb21f1fd1ddae8caf37bfe0b173f\"",
+        "sha": "de75a8e34ddebb21f1fd1ddae8caf37bfe0b173f",
+        "size": 23590,
+        "fetched_at": "2026-12-22T10:26:48.107994+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
