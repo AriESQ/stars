@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T10:51:33.241857+00:00",
+  "last_updated": "2026-12-22T10:16:15.680828+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262233,6 +262233,206 @@
         "fetched_at": "2026-12-21T10:51:32.900981+00:00",
         "status": "ok"
       }
+    },
+    "pydantic/jiter": {
+      "lists": [],
+      "metadata": {
+        "id": 555491597,
+        "name": "jiter",
+        "full_name": "pydantic/jiter",
+        "description": "Fast iterable JSON parser for python and rust",
+        "url": "https://github.com/pydantic/jiter",
+        "homepage": "https://pydantic.dev/docs/jiter/",
+        "language": "Rust",
+        "stars": 625,
+        "forks": 86,
+        "open_issues": 22,
+        "created_at": "2022-10-21T17:31:20Z",
+        "updated_at": "2026-12-22T06:42:32Z",
+        "pushed_at": "2026-12-18T21:11:12Z",
+        "starred_at": "2026-12-22T06:42:31Z"
+      },
+      "last_updated": "2026-12-22T10:16:12.328598+00:00"
+    },
+    "NVIDIA/NOCA": {
+      "lists": [],
+      "metadata": {
+        "id": 1308157901,
+        "name": "NOCA",
+        "full_name": "NVIDIA/NOCA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "homepage": "https://docs.nvidia.com/noca/docs/overview",
+        "language": "Python",
+        "stars": 6957,
+        "forks": 671,
+        "open_issues": 45,
+        "created_at": "2026-07-21T22:04:12Z",
+        "updated_at": "2026-12-22T10:15:20Z",
+        "pushed_at": "2026-12-22T07:43:05Z",
+        "starred_at": "2026-12-22T00:43:44Z"
+      },
+      "last_updated": "2026-12-22T10:16:12.677287+00:00"
+    },
+    "hkoosha/hanteker": {
+      "lists": [],
+      "metadata": {
+        "id": 467473376,
+        "name": "hanteker",
+        "full_name": "hkoosha/hanteker",
+        "description": "Hantek 2D42 (and possibly 2D72) handheld oscilloscope tool for Linux, Mac and Windows.",
+        "url": "https://github.com/hkoosha/hanteker",
+        "homepage": "",
+        "language": "Rust",
+        "stars": 11,
+        "forks": 5,
+        "open_issues": 2,
+        "created_at": "2022-03-08T10:54:52Z",
+        "updated_at": "2026-12-22T01:08:51Z",
+        "pushed_at": "2026-12-13T16:52:54Z",
+        "starred_at": "2026-12-21T21:29:57Z"
+      },
+      "last_updated": "2026-12-22T10:16:13.022870+00:00"
+    },
+    "rust-windowing/raw-window-handle": {
+      "lists": [],
+      "metadata": {
+        "id": 198849379,
+        "name": "raw-window-handle",
+        "full_name": "rust-windowing/raw-window-handle",
+        "description": "A common windowing interoperability library for Rust",
+        "url": "https://github.com/rust-windowing/raw-window-handle",
+        "homepage": "",
+        "language": "Rust",
+        "stars": 448,
+        "forks": 66,
+        "open_issues": 29,
+        "created_at": "2019-07-25T14:42:55Z",
+        "updated_at": "2026-12-21T20:59:49Z",
+        "pushed_at": "2026-04-05T04:02:54Z",
+        "starred_at": "2026-12-21T20:59:48Z"
+      },
+      "last_updated": "2026-12-22T10:16:13.344066+00:00"
+    },
+    "fltk-rs/fltk-rs": {
+      "lists": [],
+      "metadata": {
+        "id": 217347233,
+        "name": "fltk-rs",
+        "full_name": "fltk-rs/fltk-rs",
+        "description": "Rust bindings for the FLTK GUI library.",
+        "url": "https://github.com/fltk-rs/fltk-rs",
+        "homepage": "",
+        "language": "Rust",
+        "stars": 1877,
+        "forks": 119,
+        "open_issues": 8,
+        "created_at": "2019-10-24T16:44:19Z",
+        "updated_at": "2026-12-21T20:57:46Z",
+        "pushed_at": "2026-11-22T22:22:09Z",
+        "starred_at": "2026-12-21T20:57:45Z"
+      },
+      "last_updated": "2026-12-22T10:16:13.660973+00:00"
+    },
+    "anarsoul/hantek2xx2-fw": {
+      "lists": [],
+      "metadata": {
+        "id": 1495943738,
+        "name": "hantek2xx2-fw",
+        "full_name": "anarsoul/hantek2xx2-fw",
+        "description": "Open-source firmware for Hantek 2C42, 2D42, 2C72, 2D72 oscilloscopes",
+        "url": "https://github.com/anarsoul/hantek2xx2-fw",
+        "homepage": "",
+        "language": "Rust",
+        "stars": 6,
+        "forks": 2,
+        "open_issues": 2,
+        "created_at": "2026-12-14T07:03:16Z",
+        "updated_at": "2026-12-21T20:27:38Z",
+        "pushed_at": "2026-12-21T15:13:54Z",
+        "starred_at": "2026-12-21T20:27:38Z"
+      },
+      "last_updated": "2026-12-22T10:16:14.010062+00:00"
+    },
+    "GatCode/OpenSnout": {
+      "lists": [],
+      "metadata": {
+        "id": 1492695389,
+        "name": "OpenSnout",
+        "full_name": "GatCode/OpenSnout",
+        "description": "\ud83d\udc3d Open-source Bluetooth Low Energy sniffer, built for collaboration, extensibility and AI",
+        "url": "https://github.com/GatCode/OpenSnout",
+        "homepage": "",
+        "language": "JavaScript",
+        "stars": 36,
+        "forks": 5,
+        "open_issues": 0,
+        "created_at": "2026-12-11T13:23:14Z",
+        "updated_at": "2026-12-22T09:35:36Z",
+        "pushed_at": "2026-12-22T10:07:13Z",
+        "starred_at": "2026-12-21T20:26:10Z"
+      },
+      "last_updated": "2026-12-22T10:16:14.440717+00:00"
+    },
+    "repology/libversion-rs": {
+      "lists": [],
+      "metadata": {
+        "id": 745528156,
+        "name": "libversion-rs",
+        "full_name": "repology/libversion-rs",
+        "description": "libversion version comparison algorithm in rust",
+        "url": "https://github.com/repology/libversion-rs",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 10,
+        "forks": 0,
+        "open_issues": 3,
+        "created_at": "2024-01-19T14:31:32Z",
+        "updated_at": "2026-12-21T16:25:41Z",
+        "pushed_at": "2026-12-08T02:53:08Z",
+        "starred_at": "2026-12-21T16:25:40Z"
+      },
+      "last_updated": "2026-12-22T10:16:14.795204+00:00"
+    },
+    "facebookresearch/actionmeshv2": {
+      "lists": [],
+      "metadata": {
+        "id": 1497621096,
+        "name": "actionmeshv2",
+        "full_name": "facebookresearch/actionmeshv2",
+        "description": "A fast model to generate animated meshes or animated 3D Gaussians from video",
+        "url": "https://github.com/facebookresearch/actionmeshv2",
+        "homepage": "https://actionmeshv2.rsabathier.com/",
+        "language": "Python",
+        "stars": 204,
+        "forks": 29,
+        "open_issues": 2,
+        "created_at": "2026-12-15T10:29:35Z",
+        "updated_at": "2026-12-22T10:02:06Z",
+        "pushed_at": "2026-12-21T08:28:17Z",
+        "starred_at": "2026-12-21T14:45:20Z"
+      },
+      "last_updated": "2026-12-22T10:16:15.171333+00:00"
+    },
+    "paulneja/Waiti-Linux": {
+      "lists": [],
+      "metadata": {
+        "id": 1299607949,
+        "name": "Waiti-Linux",
+        "full_name": "paulneja/Waiti-Linux",
+        "description": "Real Linux 7.2.4 running natively on the ESP32-S3's Xtensa cores (not emulated), with working WiFi and the chip's hardware RSA accelerator exposed to the Linux Crypto API and fork(). One flashable image; 16MB flash / 8MB PSRAM; NOMMU; STA-only.",
+        "url": "https://github.com/paulneja/Waiti-Linux",
+        "homepage": "https://waitilinux.org/",
+        "language": "C",
+        "stars": 275,
+        "forks": 44,
+        "open_issues": 5,
+        "created_at": "2026-07-13T18:20:32Z",
+        "updated_at": "2026-12-22T07:38:22Z",
+        "pushed_at": "2026-12-22T02:43:39Z",
+        "starred_at": "2026-09-20T18:35:03Z"
+      },
+      "last_updated": "2026-12-22T10:16:15.680755+00:00"
     }
   },
   "last_processed_index": 0,
@@ -262242,5 +262442,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"e6086344c718bbf6a782a7da3fa0860db8e853277b089506ae44ad30d8b4c8a3\""
+  "profile_etag": "W/\"4254f8d2758f77b4fb2c71c43ee87f96bc11b13cfe00c7590b49769d1383d845\""
 }
