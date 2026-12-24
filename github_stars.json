@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T10:12:29.388637+00:00",
+  "last_updated": "2026-12-24T10:25:50.637645+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262535,6 +262535,46 @@
         "fetched_at": "2026-12-22T10:26:48.107994+00:00",
         "status": "ok"
       }
+    },
+    "mr-Native/PSWloader": {
+      "lists": [],
+      "metadata": {
+        "id": 1465719475,
+        "name": "PSWloader",
+        "full_name": "mr-Native/PSWloader",
+        "description": "Native Windows 11 on PS5",
+        "url": "https://github.com/mr-Native/PSWloader",
+        "homepage": "",
+        "language": "C",
+        "stars": 483,
+        "forks": 22,
+        "open_issues": 12,
+        "created_at": "2026-11-20T17:34:35Z",
+        "updated_at": "2026-12-24T09:11:48Z",
+        "pushed_at": "2026-12-24T02:29:34Z",
+        "starred_at": "2026-12-23T17:05:46Z"
+      },
+      "last_updated": "2026-12-24T10:25:50.354489+00:00"
+    },
+    "Dheerajsom/PinHub": {
+      "lists": [],
+      "metadata": {
+        "id": 1266860100,
+        "name": "PinHub",
+        "full_name": "Dheerajsom/PinHub",
+        "description": "Searchable pinout catalog for SBCs and development boards.",
+        "url": "https://github.com/Dheerajsom/PinHub",
+        "homepage": "https://pinhub.dev",
+        "language": "TypeScript",
+        "stars": 11,
+        "forks": 1,
+        "open_issues": 0,
+        "created_at": "2026-06-12T02:42:03Z",
+        "updated_at": "2026-12-24T03:55:06Z",
+        "pushed_at": "2026-12-24T03:05:01Z",
+        "starred_at": "2026-12-23T16:37:55Z"
+      },
+      "last_updated": "2026-12-24T10:25:50.637537+00:00"
     }
   },
   "last_processed_index": 0,
@@ -262544,5 +262584,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"3d2350b14c949244178eebc93d098e195462209e8f2a337a2a9d21550c613525\""
+  "profile_etag": "W/\"4899b6301d055d266527d2af5a177bbb56e309b335ac1763ddd242b5912cf06a\""
 }
