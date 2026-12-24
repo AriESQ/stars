@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T10:36:06.435970+00:00",
+  "last_updated": "2026-12-24T10:36:25.131969+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262557,7 +262557,15 @@
         "pushed_at": "2026-12-24T02:29:34Z",
         "starred_at": "2026-12-23T17:05:46Z"
       },
-      "last_updated": "2026-12-24T10:25:50.354489+00:00"
+      "last_updated": "2026-12-24T10:25:50.354489+00:00",
+      "readme": {
+        "path": "readmes/mr-Native+PSWloader+README.md",
+        "etag": "W/\"639a91cc73fcd02e9eb7c9c5f7691c6c3fc0f39d\"",
+        "sha": "639a91cc73fcd02e9eb7c9c5f7691c6c3fc0f39d",
+        "size": 13797,
+        "fetched_at": "2026-12-24T10:36:25.127850+00:00",
+        "status": "ok"
+      }
     },
     "Dheerajsom/PinHub": {
       "lists": [
@@ -262579,7 +262587,15 @@
         "pushed_at": "2026-12-24T03:05:01Z",
         "starred_at": "2026-12-23T16:37:55Z"
       },
-      "last_updated": "2026-12-24T10:25:50.637537+00:00"
+      "last_updated": "2026-12-24T10:25:50.637537+00:00",
+      "readme": {
+        "path": "readmes/Dheerajsom+PinHub+README.md",
+        "etag": "W/\"d37989bfad428696f1687d9d6254e40653e224d0\"",
+        "sha": "d37989bfad428696f1687d9d6254e40653e224d0",
+        "size": 4941,
+        "fetched_at": "2026-12-24T10:36:24.889153+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
