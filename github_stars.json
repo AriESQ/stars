@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T10:25:50.637645+00:00",
+  "last_updated": "2026-12-24T10:36:06.435970+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262537,7 +262537,10 @@
       }
     },
     "mr-Native/PSWloader": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1465719475,
         "name": "PSWloader",
@@ -262557,7 +262560,9 @@
       "last_updated": "2026-12-24T10:25:50.354489+00:00"
     },
     "Dheerajsom/PinHub": {
-      "lists": [],
+      "lists": [
+        "JavaScript"
+      ],
       "metadata": {
         "id": 1266860100,
         "name": "PinHub",
