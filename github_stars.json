@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T10:44:43.428895+00:00",
+  "last_updated": "2026-12-26T10:00:42.062170+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262621,6 +262621,66 @@
         "fetched_at": "2026-12-25T10:44:43.424959+00:00",
         "status": "ok"
       }
+    },
+    "cpq/cpq.github.io": {
+      "lists": [],
+      "metadata": {
+        "id": 49592399,
+        "name": "cpq.github.io",
+        "full_name": "cpq/cpq.github.io",
+        "description": null,
+        "url": "https://github.com/cpq/cpq.github.io",
+        "homepage": null,
+        "language": "C",
+        "stars": 2,
+        "forks": 2,
+        "open_issues": 0,
+        "created_at": "2016-01-13T18:13:19Z",
+        "updated_at": "2026-12-26T06:54:01Z",
+        "pushed_at": "2026-12-26T02:18:41Z",
+        "starred_at": "2026-12-26T06:54:01Z"
+      },
+      "last_updated": "2026-12-26T10:00:41.052291+00:00"
+    },
+    "rendi-api/ffmpeg-plugin": {
+      "lists": [],
+      "metadata": {
+        "id": 1221084482,
+        "name": "ffmpeg-plugin",
+        "full_name": "rendi-api/ffmpeg-plugin",
+        "description": "An FFmpeg plugin for Claude Code. Describe what you want, get the command.",
+        "url": "https://github.com/rendi-api/ffmpeg-plugin",
+        "homepage": "",
+        "language": null,
+        "stars": 31,
+        "forks": 3,
+        "open_issues": 1,
+        "created_at": "2026-04-25T18:24:06Z",
+        "updated_at": "2026-12-25T10:32:50Z",
+        "pushed_at": "2026-12-25T17:37:40Z",
+        "starred_at": "2026-06-01T17:42:47Z"
+      },
+      "last_updated": "2026-12-26T10:00:41.533210+00:00"
+    },
+    "cgPonkotsu/TVOutColor_Minimal_FSC": {
+      "lists": [],
+      "metadata": {
+        "id": 440997900,
+        "name": "TVOutColor_Minimal_FSC",
+        "full_name": "cgPonkotsu/TVOutColor_Minimal_FSC",
+        "description": "2.5kb arduino project which generates only the FSC (full screen color) - built from NabeRMC's TVOutColor",
+        "url": "https://github.com/cgPonkotsu/TVOutColor_Minimal_FSC",
+        "homepage": "",
+        "language": "C++",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-12-22T22:20:31Z",
+        "updated_at": "2023-12-31T00:54:55Z",
+        "pushed_at": "2021-12-26T20:21:45Z",
+        "starred_at": "2023-12-31T00:54:54Z"
+      },
+      "last_updated": "2026-12-26T10:00:42.062067+00:00"
     }
   },
   "last_processed_index": 0,
@@ -262630,5 +262690,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"cf3fcbe5d8ea9447fb33c2e1664131e343259f5ccf7e8c1b82ad314cc0d02c30\""
+  "profile_etag": "W/\"1e05d747886fd3d034cc998b67c1994a853e6ad70a55681063bc12c86a9fb693\""
 }
