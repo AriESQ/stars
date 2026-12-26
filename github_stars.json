@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T10:10:36.002669+00:00",
+  "last_updated": "2026-12-26T21:49:57.780632+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262706,6 +262706,166 @@
         "fetched_at": "2026-12-26T10:10:35.563749+00:00",
         "status": "ok"
       }
+    },
+    "iodn/android-ir-blaster": {
+      "lists": [],
+      "metadata": {
+        "id": 945760388,
+        "name": "android-ir-blaster",
+        "full_name": "iodn/android-ir-blaster",
+        "description": "Create custom infrared (IR) remotes using hex codes, raw signals, or import Flipper Zero, LIRC, and IRPLUS files",
+        "url": "https://github.com/iodn/android-ir-blaster",
+        "homepage": "https://play.google.com/store/apps/details?id=org.nslabs.ir_blaster",
+        "language": "Dart",
+        "stars": 681,
+        "forks": 75,
+        "open_issues": 32,
+        "created_at": "2025-03-10T04:43:47Z",
+        "updated_at": "2026-12-26T21:46:47Z",
+        "pushed_at": "2026-11-21T02:17:07Z",
+        "starred_at": "2026-12-26T21:46:46Z"
+      },
+      "last_updated": "2026-12-26T21:49:55.356193+00:00"
+    },
+    "Irdroid/USB-Infrared-Transmitter-v3": {
+      "lists": [],
+      "metadata": {
+        "id": 926112900,
+        "name": "USB-Infrared-Transmitter-v3",
+        "full_name": "Irdroid/USB-Infrared-Transmitter-v3",
+        "description": "Irdroid USB Infrared Tranceiver v3.0",
+        "url": "https://github.com/Irdroid/USB-Infrared-Transmitter-v3",
+        "homepage": null,
+        "language": "C",
+        "stars": 9,
+        "forks": 1,
+        "open_issues": 0,
+        "created_at": "2025-02-02T15:32:28Z",
+        "updated_at": "2026-12-26T21:22:01Z",
+        "pushed_at": "2026-03-13T07:07:04Z",
+        "starred_at": "2026-12-26T21:22:01Z"
+      },
+      "last_updated": "2026-12-26T21:49:55.674344+00:00"
+    },
+    "Irdroid/measure_carrier": {
+      "lists": [],
+      "metadata": {
+        "id": 1397332790,
+        "name": "measure_carrier",
+        "full_name": "Irdroid/measure_carrier",
+        "description": "Measure IR carrier frequency with the Irdroid USB Infrared Transceiver and a QSE159 detector",
+        "url": "https://github.com/Irdroid/measure_carrier",
+        "homepage": null,
+        "language": "C",
+        "stars": 2,
+        "forks": 1,
+        "open_issues": 0,
+        "created_at": "2026-09-30T07:57:57Z",
+        "updated_at": "2026-12-26T21:00:42Z",
+        "pushed_at": "2026-10-01T11:27:03Z",
+        "starred_at": "2026-12-26T21:00:41Z"
+      },
+      "last_updated": "2026-12-26T21:49:55.993038+00:00"
+    },
+    "deadboy18/iRemote": {
+      "lists": [],
+      "metadata": {
+        "id": 1235317342,
+        "name": "iRemote",
+        "full_name": "deadboy18/iRemote",
+        "description": "Universal USB IR blaster web interface \u2014 control any TV, AC, or device via Tiqiaa & Ocrustar/ElkSmart blasters. Python backend, works in any browser.",
+        "url": "https://github.com/deadboy18/iRemote",
+        "homepage": "https://deadboy18.github.io/iRemote/",
+        "language": "HTML",
+        "stars": 11,
+        "forks": 2,
+        "open_issues": 2,
+        "created_at": "2026-05-11T07:58:03Z",
+        "updated_at": "2026-12-26T20:51:13Z",
+        "pushed_at": "2026-11-11T06:40:56Z",
+        "starred_at": "2026-12-26T20:51:13Z"
+      },
+      "last_updated": "2026-12-26T21:49:56.359711+00:00"
+    },
+    "deadboy18/Ocrustar-USB-IR": {
+      "lists": [],
+      "metadata": {
+        "id": 1234491758,
+        "name": "Ocrustar-USB-IR",
+        "full_name": "deadboy18/Ocrustar-USB-IR",
+        "description": "Reverse-engineered protocol and open-source Python driver for the Ocrustar / ElkSmart USB IR blaster (VID 045C / PID 02AA). Learn and transmit IR signals without the app. Includes full APK decompilation, Huffman encoding analysis, Kookong cloud API documentation, and BLE protocol.",
+        "url": "https://github.com/deadboy18/Ocrustar-USB-IR",
+        "homepage": "",
+        "language": "Python",
+        "stars": 35,
+        "forks": 4,
+        "open_issues": 0,
+        "created_at": "2026-05-10T08:53:06Z",
+        "updated_at": "2026-12-26T20:47:25Z",
+        "pushed_at": "2026-11-11T04:26:33Z",
+        "starred_at": "2026-12-26T20:47:25Z"
+      },
+      "last_updated": "2026-12-26T21:49:56.689763+00:00"
+    },
+    "regulad/SupIR": {
+      "lists": [],
+      "metadata": {
+        "id": 861072224,
+        "name": "SupIR",
+        "full_name": "regulad/SupIR",
+        "description": "Open-source IR blaster for Android, using the irdb database",
+        "url": "https://github.com/regulad/SupIR",
+        "homepage": "",
+        "language": "Kotlin",
+        "stars": 87,
+        "forks": 2,
+        "open_issues": 4,
+        "created_at": "2024-09-21T23:30:23Z",
+        "updated_at": "2026-12-26T20:46:41Z",
+        "pushed_at": "2026-12-02T20:02:23Z",
+        "starred_at": "2026-12-26T20:46:40Z"
+      },
+      "last_updated": "2026-12-26T21:49:57.011358+00:00"
+    },
+    "shiolabs/nami": {
+      "lists": [],
+      "metadata": {
+        "id": 1472352664,
+        "name": "nami",
+        "full_name": "shiolabs/nami",
+        "description": "The easy declarative package manager for Linux and macOS: list the apps you want in one file, and nami installs them on any distro.",
+        "url": "https://github.com/shiolabs/nami",
+        "homepage": "https://namios.dev",
+        "language": "Rust",
+        "stars": 225,
+        "forks": 3,
+        "open_issues": 4,
+        "created_at": "2026-11-25T21:21:34Z",
+        "updated_at": "2026-12-26T21:22:41Z",
+        "pushed_at": "2026-12-26T20:41:48Z",
+        "starred_at": "2026-12-26T17:48:08Z"
+      },
+      "last_updated": "2026-12-26T21:49:57.411987+00:00"
+    },
+    "Kaliiiiiiiiii-Vinyzu/patchright": {
+      "lists": [],
+      "metadata": {
+        "id": 715769622,
+        "name": "patchright",
+        "full_name": "Kaliiiiiiiiii-Vinyzu/patchright",
+        "description": "Undetected version of the Playwright testing and automation library.",
+        "url": "https://github.com/Kaliiiiiiiiii-Vinyzu/patchright",
+        "homepage": "https://playwright.dev/",
+        "language": "TypeScript",
+        "stars": 5542,
+        "forks": 269,
+        "open_issues": 4,
+        "created_at": "2023-11-07T19:50:56Z",
+        "updated_at": "2026-12-26T20:18:58Z",
+        "pushed_at": "2026-12-22T21:54:48Z",
+        "starred_at": "2026-12-26T17:46:41Z"
+      },
+      "last_updated": "2026-12-26T21:49:57.780514+00:00"
     }
   },
   "last_processed_index": 0,
@@ -262715,5 +262875,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"1e05d747886fd3d034cc998b67c1994a853e6ad70a55681063bc12c86a9fb693\""
+  "profile_etag": "W/\"5c0c8d058022ba747b95afd6b8beb14729f1aae33d849152c4c21dfd9ecd81d0\""
 }
