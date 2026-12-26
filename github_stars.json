@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T10:10:16.943129+00:00",
+  "last_updated": "2026-12-26T10:10:36.002669+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262639,7 +262639,11 @@
         "pushed_at": "2026-12-26T02:18:41Z",
         "starred_at": "2026-12-26T06:54:01Z"
       },
-      "last_updated": "2026-12-26T10:00:41.052291+00:00"
+      "last_updated": "2026-12-26T10:00:41.052291+00:00",
+      "readme": {
+        "fetched_at": "2026-12-26T10:10:35.764509+00:00",
+        "status": "missing"
+      }
     },
     "rendi-api/ffmpeg-plugin": {
       "lists": [
@@ -262662,7 +262666,15 @@
         "pushed_at": "2026-12-25T17:37:40Z",
         "starred_at": "2026-06-01T17:42:47Z"
       },
-      "last_updated": "2026-12-26T10:00:41.533210+00:00"
+      "last_updated": "2026-12-26T10:00:41.533210+00:00",
+      "readme": {
+        "path": "readmes/rendi-api+ffmpeg-plugin+README.md",
+        "etag": "W/\"8e0a2bb9b24c70d3b4e588006a81e21741e8c357\"",
+        "sha": "8e0a2bb9b24c70d3b4e588006a81e21741e8c357",
+        "size": 3745,
+        "fetched_at": "2026-12-26T10:10:36.000109+00:00",
+        "status": "ok"
+      }
     },
     "cgPonkotsu/TVOutColor_Minimal_FSC": {
       "lists": [
@@ -262685,7 +262697,15 @@
         "pushed_at": "2021-12-26T20:21:45Z",
         "starred_at": "2023-12-31T00:54:54Z"
       },
-      "last_updated": "2026-12-26T10:00:42.062067+00:00"
+      "last_updated": "2026-12-26T10:00:42.062067+00:00",
+      "readme": {
+        "path": "readmes/cgPonkotsu+TVOutColor_Minimal_FSC+README.md",
+        "etag": "W/\"b27b0177e3a1876076bffbd873daa2efc070f90f\"",
+        "sha": "b27b0177e3a1876076bffbd873daa2efc070f90f",
+        "size": 5516,
+        "fetched_at": "2026-12-26T10:10:35.563749+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
