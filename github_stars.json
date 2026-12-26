@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T21:49:57.780632+00:00",
+  "last_updated": "2026-12-26T21:59:26.128381+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262708,7 +262708,9 @@
       }
     },
     "iodn/android-ir-blaster": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 945760388,
         "name": "android-ir-blaster",
@@ -262728,7 +262730,9 @@
       "last_updated": "2026-12-26T21:49:55.356193+00:00"
     },
     "Irdroid/USB-Infrared-Transmitter-v3": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 926112900,
         "name": "USB-Infrared-Transmitter-v3",
@@ -262748,7 +262752,9 @@
       "last_updated": "2026-12-26T21:49:55.674344+00:00"
     },
     "Irdroid/measure_carrier": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1397332790,
         "name": "measure_carrier",
@@ -262768,7 +262774,10 @@
       "last_updated": "2026-12-26T21:49:55.993038+00:00"
     },
     "deadboy18/iRemote": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1235317342,
         "name": "iRemote",
@@ -262788,7 +262797,9 @@
       "last_updated": "2026-12-26T21:49:56.359711+00:00"
     },
     "deadboy18/Ocrustar-USB-IR": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 1234491758,
         "name": "Ocrustar-USB-IR",
@@ -262808,7 +262819,10 @@
       "last_updated": "2026-12-26T21:49:56.689763+00:00"
     },
     "regulad/SupIR": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 861072224,
         "name": "SupIR",
@@ -262828,7 +262842,10 @@
       "last_updated": "2026-12-26T21:49:57.011358+00:00"
     },
     "shiolabs/nami": {
-      "lists": [],
+      "lists": [
+        "Apple and M1 virtualization",
+        "Devops"
+      ],
       "metadata": {
         "id": 1472352664,
         "name": "nami",
@@ -262848,7 +262865,9 @@
       "last_updated": "2026-12-26T21:49:57.411987+00:00"
     },
     "Kaliiiiiiiiii-Vinyzu/patchright": {
-      "lists": [],
+      "lists": [
+        "JavaScript"
+      ],
       "metadata": {
         "id": 715769622,
         "name": "patchright",
