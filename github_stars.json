@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T21:59:26.128381+00:00",
+  "last_updated": "2026-12-26T21:59:47.176349+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262727,7 +262727,15 @@
         "pushed_at": "2026-11-21T02:17:07Z",
         "starred_at": "2026-12-26T21:46:46Z"
       },
-      "last_updated": "2026-12-26T21:49:55.356193+00:00"
+      "last_updated": "2026-12-26T21:49:55.356193+00:00",
+      "readme": {
+        "path": "readmes/iodn+android-ir-blaster+README.md",
+        "etag": "W/\"f6bb617ec4641bca911b46c52a5f6a111f753207\"",
+        "sha": "f6bb617ec4641bca911b46c52a5f6a111f753207",
+        "size": 30529,
+        "fetched_at": "2026-12-26T21:59:46.317874+00:00",
+        "status": "ok"
+      }
     },
     "Irdroid/USB-Infrared-Transmitter-v3": {
       "lists": [
@@ -262749,7 +262757,15 @@
         "pushed_at": "2026-03-13T07:07:04Z",
         "starred_at": "2026-12-26T21:22:01Z"
       },
-      "last_updated": "2026-12-26T21:49:55.674344+00:00"
+      "last_updated": "2026-12-26T21:49:55.674344+00:00",
+      "readme": {
+        "path": "readmes/Irdroid+USB-Infrared-Transmitter-v3+README.md",
+        "etag": "W/\"bfea2deb1ac166b730dce572e15ef8cc795f7de9\"",
+        "sha": "bfea2deb1ac166b730dce572e15ef8cc795f7de9",
+        "size": 6034,
+        "fetched_at": "2026-12-26T21:59:44.096563+00:00",
+        "status": "ok"
+      }
     },
     "Irdroid/measure_carrier": {
       "lists": [
@@ -262771,7 +262787,15 @@
         "pushed_at": "2026-10-01T11:27:03Z",
         "starred_at": "2026-12-26T21:00:41Z"
       },
-      "last_updated": "2026-12-26T21:49:55.993038+00:00"
+      "last_updated": "2026-12-26T21:49:55.993038+00:00",
+      "readme": {
+        "path": "readmes/Irdroid+measure_carrier+README.md",
+        "etag": "W/\"40115de163573aac86a3e72c5a7beb36f6c6c604\"",
+        "sha": "40115de163573aac86a3e72c5a7beb36f6c6c604",
+        "size": 1735,
+        "fetched_at": "2026-12-26T21:59:44.452725+00:00",
+        "status": "ok"
+      }
     },
     "deadboy18/iRemote": {
       "lists": [
@@ -262794,7 +262818,15 @@
         "pushed_at": "2026-11-11T06:40:56Z",
         "starred_at": "2026-12-26T20:51:13Z"
       },
-      "last_updated": "2026-12-26T21:49:56.359711+00:00"
+      "last_updated": "2026-12-26T21:49:56.359711+00:00",
+      "readme": {
+        "path": "readmes/deadboy18+iRemote+README.md",
+        "etag": "W/\"109796a5d31caea93f96004b6e56411474a2a77e\"",
+        "sha": "109796a5d31caea93f96004b6e56411474a2a77e",
+        "size": 11138,
+        "fetched_at": "2026-12-26T21:59:45.850288+00:00",
+        "status": "ok"
+      }
     },
     "deadboy18/Ocrustar-USB-IR": {
       "lists": [
@@ -262816,7 +262848,15 @@
         "pushed_at": "2026-11-11T04:26:33Z",
         "starred_at": "2026-12-26T20:47:25Z"
       },
-      "last_updated": "2026-12-26T21:49:56.689763+00:00"
+      "last_updated": "2026-12-26T21:49:56.689763+00:00",
+      "readme": {
+        "path": "readmes/deadboy18+Ocrustar-USB-IR+README.md",
+        "etag": "W/\"d0fe66ae32f01adf4a81b64428df22f32d0c7462\"",
+        "sha": "d0fe66ae32f01adf4a81b64428df22f32d0c7462",
+        "size": 38430,
+        "fetched_at": "2026-12-26T21:59:45.419252+00:00",
+        "status": "ok"
+      }
     },
     "regulad/SupIR": {
       "lists": [
@@ -262839,7 +262879,15 @@
         "pushed_at": "2026-12-02T20:02:23Z",
         "starred_at": "2026-12-26T20:46:40Z"
       },
-      "last_updated": "2026-12-26T21:49:57.011358+00:00"
+      "last_updated": "2026-12-26T21:49:57.011358+00:00",
+      "readme": {
+        "path": "readmes/regulad+SupIR+README.md",
+        "etag": "W/\"0b578771c25d70e75517a7b0707da078cd94744d\"",
+        "sha": "0b578771c25d70e75517a7b0707da078cd94744d",
+        "size": 6063,
+        "fetched_at": "2026-12-26T21:59:46.776613+00:00",
+        "status": "ok"
+      }
     },
     "shiolabs/nami": {
       "lists": [
@@ -262862,7 +262910,15 @@
         "pushed_at": "2026-12-26T20:41:48Z",
         "starred_at": "2026-12-26T17:48:08Z"
       },
-      "last_updated": "2026-12-26T21:49:57.411987+00:00"
+      "last_updated": "2026-12-26T21:49:57.411987+00:00",
+      "readme": {
+        "path": "readmes/shiolabs+nami+README.md",
+        "etag": "W/\"f1776ed6062a0827a3bd9f801723b246d23998ee\"",
+        "sha": "f1776ed6062a0827a3bd9f801723b246d23998ee",
+        "size": 16682,
+        "fetched_at": "2026-12-26T21:59:47.174134+00:00",
+        "status": "ok"
+      }
     },
     "Kaliiiiiiiiii-Vinyzu/patchright": {
       "lists": [
@@ -262884,7 +262940,15 @@
         "pushed_at": "2026-12-22T21:54:48Z",
         "starred_at": "2026-12-26T17:46:41Z"
       },
-      "last_updated": "2026-12-26T21:49:57.780514+00:00"
+      "last_updated": "2026-12-26T21:49:57.780514+00:00",
+      "readme": {
+        "path": "readmes/Kaliiiiiiiiii-Vinyzu+patchright+README.md",
+        "etag": "W/\"845059befe247eba30c0e46c139577f755326112\"",
+        "sha": "845059befe247eba30c0e46c139577f755326112",
+        "size": 13402,
+        "fetched_at": "2026-12-26T21:59:44.833587+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
