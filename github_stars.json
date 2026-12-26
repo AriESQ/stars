@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T10:00:42.062170+00:00",
+  "last_updated": "2026-12-26T10:10:16.943129+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -123288,10 +123288,7 @@
       }
     },
     "cybergrunge-ops/TVOutColor_Minimal_FSC": {
-      "lists": [
-        "DIY",
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 440997900,
         "name": "TVOutColor_Minimal_FSC",
@@ -262623,7 +262620,9 @@
       }
     },
     "cpq/cpq.github.io": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 49592399,
         "name": "cpq.github.io",
@@ -262643,7 +262642,10 @@
       "last_updated": "2026-12-26T10:00:41.052291+00:00"
     },
     "rendi-api/ffmpeg-plugin": {
-      "lists": [],
+      "lists": [
+        "FFmpeg",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1221084482,
         "name": "ffmpeg-plugin",
@@ -262663,7 +262665,10 @@
       "last_updated": "2026-12-26T10:00:41.533210+00:00"
     },
     "cgPonkotsu/TVOutColor_Minimal_FSC": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 440997900,
         "name": "TVOutColor_Minimal_FSC",
