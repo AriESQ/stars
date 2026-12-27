@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T21:59:47.176349+00:00",
+  "last_updated": "2026-12-27T10:18:26.351977+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262949,6 +262949,66 @@
         "fetched_at": "2026-12-26T21:59:44.833587+00:00",
         "status": "ok"
       }
+    },
+    "ignatsolovey/gostreamfaq": {
+      "lists": [],
+      "metadata": {
+        "id": 947963436,
+        "name": "gostreamfaq",
+        "full_name": "ignatsolovey/gostreamfaq",
+        "description": "GoStream video switchers FAQ",
+        "url": "https://github.com/ignatsolovey/gostreamfaq",
+        "homepage": null,
+        "language": "Python",
+        "stars": 6,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2025-03-13T14:25:18Z",
+        "updated_at": "2026-12-27T06:37:17Z",
+        "pushed_at": "2026-12-26T00:43:19Z",
+        "starred_at": "2026-12-27T06:37:17Z"
+      },
+      "last_updated": "2026-12-27T10:18:25.682597+00:00"
+    },
+    "foxharp/avrlirc": {
+      "lists": [],
+      "metadata": {
+        "id": 9699911,
+        "name": "avrlirc",
+        "full_name": "foxharp/avrlirc",
+        "description": "AVR-based IR interface for lircd",
+        "url": "https://github.com/foxharp/avrlirc",
+        "homepage": null,
+        "language": "C",
+        "stars": 30,
+        "forks": 6,
+        "open_issues": 0,
+        "created_at": "2013-04-26T16:49:30Z",
+        "updated_at": "2026-12-26T21:50:28Z",
+        "pushed_at": "2021-02-27T12:54:46Z",
+        "starred_at": "2026-12-26T21:50:28Z"
+      },
+      "last_updated": "2026-12-27T10:18:26.020612+00:00"
+    },
+    "dilshan/ir-clone": {
+      "lists": [],
+      "metadata": {
+        "id": 458392235,
+        "name": "ir-clone",
+        "full_name": "dilshan/ir-clone",
+        "description": "Open-source infrared remote control signal analysis and generating tool",
+        "url": "https://github.com/dilshan/ir-clone",
+        "homepage": "",
+        "language": "C",
+        "stars": 59,
+        "forks": 9,
+        "open_issues": 0,
+        "created_at": "2022-02-12T01:42:44Z",
+        "updated_at": "2026-12-26T21:48:10Z",
+        "pushed_at": "2022-02-25T01:51:39Z",
+        "starred_at": "2026-12-26T21:48:10Z"
+      },
+      "last_updated": "2026-12-27T10:18:26.351856+00:00"
     }
   },
   "last_processed_index": 0,
@@ -262958,5 +263018,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"5c0c8d058022ba747b95afd6b8beb14729f1aae33d849152c4c21dfd9ecd81d0\""
+  "profile_etag": "W/\"44a5659b9aea0ff325550ce11b8cb62cae37de9750b24d59d1862633246a448d\""
 }
