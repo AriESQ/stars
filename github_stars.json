@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:18:26.351977+00:00",
+  "last_updated": "2026-12-27T10:27:55.064861+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262951,7 +262951,9 @@
       }
     },
     "ignatsolovey/gostreamfaq": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 947963436,
         "name": "gostreamfaq",
@@ -262971,7 +262973,10 @@
       "last_updated": "2026-12-27T10:18:25.682597+00:00"
     },
     "foxharp/avrlirc": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 9699911,
         "name": "avrlirc",
@@ -262991,7 +262996,10 @@
       "last_updated": "2026-12-27T10:18:26.020612+00:00"
     },
     "dilshan/ir-clone": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 458392235,
         "name": "ir-clone",
