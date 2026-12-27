@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:27:55.064861+00:00",
+  "last_updated": "2026-12-27T10:28:17.242849+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -262970,7 +262970,15 @@
         "pushed_at": "2026-12-26T00:43:19Z",
         "starred_at": "2026-12-27T06:37:17Z"
       },
-      "last_updated": "2026-12-27T10:18:25.682597+00:00"
+      "last_updated": "2026-12-27T10:18:25.682597+00:00",
+      "readme": {
+        "path": "readmes/ignatsolovey+gostreamfaq+README.md",
+        "etag": "W/\"9e5866d8cf1d72e1d32d662effd22745f988a09a\"",
+        "sha": "9e5866d8cf1d72e1d32d662effd22745f988a09a",
+        "size": 325,
+        "fetched_at": "2026-12-27T10:28:17.235436+00:00",
+        "status": "ok"
+      }
     },
     "foxharp/avrlirc": {
       "lists": [
@@ -262993,7 +263001,15 @@
         "pushed_at": "2021-02-27T12:54:46Z",
         "starred_at": "2026-12-26T21:50:28Z"
       },
-      "last_updated": "2026-12-27T10:18:26.020612+00:00"
+      "last_updated": "2026-12-27T10:18:26.020612+00:00",
+      "readme": {
+        "path": "readmes/foxharp+avrlirc+README.md",
+        "etag": "W/\"0733afafee427a3c5fc247bbc3b3f81d974fbca0\"",
+        "sha": "0733afafee427a3c5fc247bbc3b3f81d974fbca0",
+        "size": 7618,
+        "fetched_at": "2026-12-27T10:28:16.799192+00:00",
+        "status": "ok"
+      }
     },
     "dilshan/ir-clone": {
       "lists": [
@@ -263016,7 +263032,15 @@
         "pushed_at": "2022-02-25T01:51:39Z",
         "starred_at": "2026-12-26T21:48:10Z"
       },
-      "last_updated": "2026-12-27T10:18:26.351856+00:00"
+      "last_updated": "2026-12-27T10:18:26.351856+00:00",
+      "readme": {
+        "path": "readmes/dilshan+ir-clone+README.MD",
+        "etag": "W/\"2137cc8608f11a7cf66a81c861fb05b5fbf9e21a\"",
+        "sha": "2137cc8608f11a7cf66a81c861fb05b5fbf9e21a",
+        "size": 1772,
+        "fetched_at": "2026-12-27T10:28:16.420403+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
