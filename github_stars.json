@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T11:32:16.070857+00:00",
+  "last_updated": "2026-12-28T11:42:12.489967+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -7660,9 +7660,7 @@
       }
     },
     "Ylianst/MeshCentral": {
-      "lists": [
-        "Windows"
-      ],
+      "lists": [],
       "metadata": {
         "id": 101663032,
         "name": "MeshCentral",
@@ -263043,7 +263041,11 @@
       }
     },
     "ardia-browser/ardia": {
-      "lists": [],
+      "lists": [
+        "JavaScript",
+        "Machine Learning",
+        "Rust"
+      ],
       "metadata": {
         "id": 1274703665,
         "name": "ardia",
@@ -263063,7 +263065,9 @@
       "last_updated": "2026-12-28T11:32:15.101791+00:00"
     },
     "ninofiliu/supermosh-obs-plugin": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1514447319,
         "name": "supermosh-obs-plugin",
@@ -263083,7 +263087,9 @@
       "last_updated": "2026-12-28T11:32:15.553410+00:00"
     },
     "MeshCentral-org/MeshCentral": {
-      "lists": [],
+      "lists": [
+        "Windows"
+      ],
       "metadata": {
         "id": 101663032,
         "name": "MeshCentral",
