@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:28:17.242849+00:00",
+  "last_updated": "2026-12-28T11:32:16.070857+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263041,6 +263041,66 @@
         "fetched_at": "2026-12-27T10:28:16.420403+00:00",
         "status": "ok"
       }
+    },
+    "ardia-browser/ardia": {
+      "lists": [],
+      "metadata": {
+        "id": 1274703665,
+        "name": "ardia",
+        "full_name": "ardia-browser/ardia",
+        "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+        "url": "https://github.com/ardia-browser/ardia",
+        "homepage": "https://ardia.dev",
+        "language": "Rust",
+        "stars": 6246,
+        "forks": 786,
+        "open_issues": 3881,
+        "created_at": "2026-06-19T19:56:08Z",
+        "updated_at": "2026-12-28T11:23:14Z",
+        "pushed_at": "2026-12-28T11:28:36Z",
+        "starred_at": "2026-12-28T08:01:24Z"
+      },
+      "last_updated": "2026-12-28T11:32:15.101791+00:00"
+    },
+    "ninofiliu/supermosh-obs-plugin": {
+      "lists": [],
+      "metadata": {
+        "id": 1514447319,
+        "name": "supermosh-obs-plugin",
+        "full_name": "ninofiliu/supermosh-obs-plugin",
+        "description": "Datamosh support inside of OBS",
+        "url": "https://github.com/ninofiliu/supermosh-obs-plugin",
+        "homepage": "",
+        "language": "CMake",
+        "stars": 3,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-28T01:01:16Z",
+        "updated_at": "2026-12-28T07:30:53Z",
+        "pushed_at": "2026-12-28T02:00:19Z",
+        "starred_at": "2026-12-28T07:30:53Z"
+      },
+      "last_updated": "2026-12-28T11:32:15.553410+00:00"
+    },
+    "MeshCentral-org/MeshCentral": {
+      "lists": [],
+      "metadata": {
+        "id": 101663032,
+        "name": "MeshCentral",
+        "full_name": "MeshCentral-org/MeshCentral",
+        "description": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.",
+        "url": "https://github.com/MeshCentral-org/MeshCentral",
+        "homepage": "https://meshcentral-org.github.io/MeshCentral/",
+        "language": "JavaScript",
+        "stars": 7995,
+        "forks": 1160,
+        "open_issues": 199,
+        "created_at": "2017-08-28T16:21:11Z",
+        "updated_at": "2026-12-28T00:51:40Z",
+        "pushed_at": "2026-12-28T01:17:23Z",
+        "starred_at": "2026-01-30T18:01:57Z"
+      },
+      "last_updated": "2026-12-28T11:32:16.070754+00:00"
     }
   },
   "last_processed_index": 0,
@@ -263050,5 +263110,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"44a5659b9aea0ff325550ce11b8cb62cae37de9750b24d59d1862633246a448d\""
+  "profile_etag": "W/\"002748103ead7cbc0ff2ba3fb08484c07eca971ba033cc69f68418cd8cc825f7\""
 }
