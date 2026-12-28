@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T11:42:12.489967+00:00",
+  "last_updated": "2026-12-28T11:42:30.322659+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263062,7 +263062,15 @@
         "pushed_at": "2026-12-28T11:28:36Z",
         "starred_at": "2026-12-28T08:01:24Z"
       },
-      "last_updated": "2026-12-28T11:32:15.101791+00:00"
+      "last_updated": "2026-12-28T11:32:15.101791+00:00",
+      "readme": {
+        "path": "readmes/ardia-browser+ardia+README.md",
+        "etag": "W/\"5205eb4b8afe3a1dfd5239f94fb88fa0bffe1b2f\"",
+        "sha": "5205eb4b8afe3a1dfd5239f94fb88fa0bffe1b2f",
+        "size": 3460,
+        "fetched_at": "2026-12-28T11:42:30.011381+00:00",
+        "status": "ok"
+      }
     },
     "ninofiliu/supermosh-obs-plugin": {
       "lists": [
@@ -263084,7 +263092,15 @@
         "pushed_at": "2026-12-28T02:00:19Z",
         "starred_at": "2026-12-28T07:30:53Z"
       },
-      "last_updated": "2026-12-28T11:32:15.553410+00:00"
+      "last_updated": "2026-12-28T11:32:15.553410+00:00",
+      "readme": {
+        "path": "readmes/ninofiliu+supermosh-obs-plugin+README.md",
+        "etag": "W/\"2a75b15e4ddff08db880701ef23d1ef4d660d355\"",
+        "sha": "2a75b15e4ddff08db880701ef23d1ef4d660d355",
+        "size": 1407,
+        "fetched_at": "2026-12-28T11:42:30.318610+00:00",
+        "status": "ok"
+      }
     },
     "MeshCentral-org/MeshCentral": {
       "lists": [
@@ -263106,7 +263122,15 @@
         "pushed_at": "2026-12-28T01:17:23Z",
         "starred_at": "2026-01-30T18:01:57Z"
       },
-      "last_updated": "2026-12-28T11:32:16.070754+00:00"
+      "last_updated": "2026-12-28T11:32:16.070754+00:00",
+      "readme": {
+        "path": "readmes/MeshCentral-org+MeshCentral+readme.md",
+        "etag": "W/\"e3bd370811781687515aca8039dfd61a1b82af24\"",
+        "sha": "e3bd370811781687515aca8039dfd61a1b82af24",
+        "size": 4735,
+        "fetched_at": "2026-12-28T11:42:29.705465+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
