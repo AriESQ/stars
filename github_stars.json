@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T11:42:30.322659+00:00",
+  "last_updated": "2026-12-29T11:00:52.762331+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263131,6 +263131,126 @@
         "fetched_at": "2026-12-28T11:42:29.705465+00:00",
         "status": "ok"
       }
+    },
+    "facebookresearch/DeFormer": {
+      "lists": [],
+      "metadata": {
+        "id": 1498053402,
+        "name": "DeFormer",
+        "full_name": "facebookresearch/DeFormer",
+        "description": "Music Source Separation",
+        "url": "https://github.com/facebookresearch/DeFormer",
+        "homepage": null,
+        "language": "Python",
+        "stars": 1141,
+        "forks": 107,
+        "open_issues": 6,
+        "created_at": "2026-12-15T16:28:11Z",
+        "updated_at": "2026-12-29T10:45:12Z",
+        "pushed_at": "2026-12-23T11:35:28Z",
+        "starred_at": "2026-12-29T04:14:08Z"
+      },
+      "last_updated": "2026-12-29T11:00:50.204052+00:00"
+    },
+    "fournarin/claymation": {
+      "lists": [],
+      "metadata": {
+        "id": 1492355998,
+        "name": "claymation",
+        "full_name": "fournarin/claymation",
+        "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+        "url": "https://github.com/fournarin/claymation",
+        "homepage": "https://fournarin.github.io/claymation/",
+        "language": "JavaScript",
+        "stars": 1528,
+        "forks": 92,
+        "open_issues": 22,
+        "created_at": "2026-12-11T07:48:09Z",
+        "updated_at": "2026-12-29T10:59:19Z",
+        "pushed_at": "2026-12-29T10:51:25Z",
+        "starred_at": "2026-12-29T02:53:09Z"
+      },
+      "last_updated": "2026-12-29T11:00:50.686168+00:00"
+    },
+    "sipeed/SPI2HDMI_demo": {
+      "lists": [],
+      "metadata": {
+        "id": 1469968164,
+        "name": "SPI2HDMI_demo",
+        "full_name": "sipeed/SPI2HDMI_demo",
+        "description": "Demo code for SPI2HDMI module",
+        "url": "https://github.com/sipeed/SPI2HDMI_demo",
+        "homepage": null,
+        "language": "C",
+        "stars": 17,
+        "forks": 3,
+        "open_issues": 0,
+        "created_at": "2026-11-24T10:02:10Z",
+        "updated_at": "2026-12-29T04:27:37Z",
+        "pushed_at": "2026-12-09T06:29:40Z",
+        "starred_at": "2026-12-28T21:46:21Z"
+      },
+      "last_updated": "2026-12-29T11:00:51.169002+00:00"
+    },
+    "sparkfun/Pocket_AVR_Programmer": {
+      "lists": [],
+      "metadata": {
+        "id": 9605284,
+        "name": "Pocket_AVR_Programmer",
+        "full_name": "sparkfun/Pocket_AVR_Programmer",
+        "description": "Example firmware and board files for the Pocket AVR Programmer",
+        "url": "https://github.com/sparkfun/Pocket_AVR_Programmer",
+        "homepage": "https://www.sparkfun.com/products/9825",
+        "language": "Python",
+        "stars": 82,
+        "forks": 128,
+        "open_issues": 3,
+        "created_at": "2013-04-22T18:01:06Z",
+        "updated_at": "2026-12-28T21:42:12Z",
+        "pushed_at": "2025-06-27T12:25:12Z",
+        "starred_at": "2026-12-28T21:42:11Z"
+      },
+      "last_updated": "2026-12-29T11:00:51.625106+00:00"
+    },
+    "LayoutXML/Umber-Finch-check": {
+      "lists": [],
+      "metadata": {
+        "id": 1515658454,
+        "name": "Umber-Finch-check",
+        "full_name": "LayoutXML/Umber-Finch-check",
+        "description": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "homepage": "",
+        "language": "Python",
+        "stars": 279,
+        "forks": 10,
+        "open_issues": 8,
+        "created_at": "2026-12-28T20:20:34Z",
+        "updated_at": "2026-12-29T10:47:42Z",
+        "pushed_at": "2026-12-29T10:59:59Z",
+        "starred_at": "2026-12-28T21:07:35Z"
+      },
+      "last_updated": "2026-12-29T11:00:52.123460+00:00"
+    },
+    "OpenCut-app/editor": {
+      "lists": [],
+      "metadata": {
+        "id": 1006414368,
+        "name": "editor",
+        "full_name": "OpenCut-app/editor",
+        "description": "The open-source CapCut alternative",
+        "url": "https://github.com/OpenCut-app/editor",
+        "homepage": "https://opencut.app",
+        "language": "TypeScript",
+        "stars": 101306,
+        "forks": 10181,
+        "open_issues": 391,
+        "created_at": "2025-06-22T08:02:17Z",
+        "updated_at": "2026-12-29T10:56:48Z",
+        "pushed_at": "2026-09-24T09:24:44Z",
+        "starred_at": "2025-07-13T21:24:15Z"
+      },
+      "last_updated": "2026-12-29T11:00:52.762260+00:00"
     }
   },
   "last_processed_index": 0,
@@ -263140,5 +263260,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"002748103ead7cbc0ff2ba3fb08484c07eca971ba033cc69f68418cd8cc825f7\""
+  "profile_etag": "W/\"d7348e1e2b33afeb8415afec40c25bc7e9c5e9097bd9cb8dacbe939a41229aee\""
 }
