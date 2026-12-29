@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T11:00:52.762331+00:00",
+  "last_updated": "2026-12-29T11:10:55.501929+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -37060,9 +37060,7 @@
       }
     },
     "OpenCut-app/OpenCut": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1006414368,
         "name": "OpenCut",
@@ -182765,12 +182763,7 @@
       }
     },
     "the-cashman/pre-commit-trufflehog": {
-      "lists": [
-        "Bash",
-        "CI/CD",
-        "Github Actions",
-        "Infosec"
-      ],
+      "lists": [],
       "metadata": {
         "id": 483875816,
         "name": "pre-commit-trufflehog",
@@ -263133,7 +263126,9 @@
       }
     },
     "facebookresearch/DeFormer": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1498053402,
         "name": "DeFormer",
@@ -263153,7 +263148,10 @@
       "last_updated": "2026-12-29T11:00:50.204052+00:00"
     },
     "fournarin/claymation": {
-      "lists": [],
+      "lists": [
+        "JavaScript",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1492355998,
         "name": "claymation",
@@ -263173,7 +263171,10 @@
       "last_updated": "2026-12-29T11:00:50.686168+00:00"
     },
     "sipeed/SPI2HDMI_demo": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1469968164,
         "name": "SPI2HDMI_demo",
@@ -263193,7 +263194,9 @@
       "last_updated": "2026-12-29T11:00:51.169002+00:00"
     },
     "sparkfun/Pocket_AVR_Programmer": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 9605284,
         "name": "Pocket_AVR_Programmer",
@@ -263213,7 +263216,9 @@
       "last_updated": "2026-12-29T11:00:51.625106+00:00"
     },
     "LayoutXML/Umber-Finch-check": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1515658454,
         "name": "Umber-Finch-check",
@@ -263233,7 +263238,9 @@
       "last_updated": "2026-12-29T11:00:52.123460+00:00"
     },
     "OpenCut-app/editor": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1006414368,
         "name": "editor",
