@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T11:10:55.501929+00:00",
+  "last_updated": "2026-12-29T11:11:15.966712+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263145,7 +263145,15 @@
         "pushed_at": "2026-12-23T11:35:28Z",
         "starred_at": "2026-12-29T04:14:08Z"
       },
-      "last_updated": "2026-12-29T11:00:50.204052+00:00"
+      "last_updated": "2026-12-29T11:00:50.204052+00:00",
+      "readme": {
+        "path": "readmes/facebookresearch+DeFormer+README.md",
+        "etag": "W/\"0c1356215faa9cd7c772ac319b83f8e48c2b8d0a\"",
+        "sha": "0c1356215faa9cd7c772ac319b83f8e48c2b8d0a",
+        "size": 8379,
+        "fetched_at": "2026-12-29T11:11:14.935335+00:00",
+        "status": "ok"
+      }
     },
     "fournarin/claymation": {
       "lists": [
@@ -263168,7 +263176,15 @@
         "pushed_at": "2026-12-29T10:51:25Z",
         "starred_at": "2026-12-29T02:53:09Z"
       },
-      "last_updated": "2026-12-29T11:00:50.686168+00:00"
+      "last_updated": "2026-12-29T11:00:50.686168+00:00",
+      "readme": {
+        "path": "readmes/fournarin+claymation+README.md",
+        "etag": "W/\"bd3979ec292ac4877b2c3a3933c4afd610855986\"",
+        "sha": "bd3979ec292ac4877b2c3a3933c4afd610855986",
+        "size": 30043,
+        "fetched_at": "2026-12-29T11:11:15.261774+00:00",
+        "status": "ok"
+      }
     },
     "sipeed/SPI2HDMI_demo": {
       "lists": [
@@ -263191,7 +263207,15 @@
         "pushed_at": "2026-12-09T06:29:40Z",
         "starred_at": "2026-12-28T21:46:21Z"
       },
-      "last_updated": "2026-12-29T11:00:51.169002+00:00"
+      "last_updated": "2026-12-29T11:00:51.169002+00:00",
+      "readme": {
+        "path": "readmes/sipeed+SPI2HDMI_demo+README.md",
+        "etag": "W/\"0f3c994d601b273207a3671bea9bd571a915f048\"",
+        "sha": "0f3c994d601b273207a3671bea9bd571a915f048",
+        "size": 4391,
+        "fetched_at": "2026-12-29T11:11:15.576451+00:00",
+        "status": "ok"
+      }
     },
     "sparkfun/Pocket_AVR_Programmer": {
       "lists": [
@@ -263213,7 +263237,15 @@
         "pushed_at": "2025-06-27T12:25:12Z",
         "starred_at": "2026-12-28T21:42:11Z"
       },
-      "last_updated": "2026-12-29T11:00:51.625106+00:00"
+      "last_updated": "2026-12-29T11:00:51.625106+00:00",
+      "readme": {
+        "path": "readmes/sparkfun+Pocket_AVR_Programmer+README.md",
+        "etag": "W/\"767684a88d43cae0f07f372e166a50e9c21fe06e\"",
+        "sha": "767684a88d43cae0f07f372e166a50e9c21fe06e",
+        "size": 1532,
+        "fetched_at": "2026-12-29T11:11:15.964782+00:00",
+        "status": "ok"
+      }
     },
     "LayoutXML/Umber-Finch-check": {
       "lists": [
@@ -263235,7 +263267,15 @@
         "pushed_at": "2026-12-29T10:59:59Z",
         "starred_at": "2026-12-28T21:07:35Z"
       },
-      "last_updated": "2026-12-29T11:00:52.123460+00:00"
+      "last_updated": "2026-12-29T11:00:52.123460+00:00",
+      "readme": {
+        "path": "readmes/LayoutXML+Umber-Finch-check+README.md",
+        "etag": "W/\"c4e9e6af1baa9dcf1c73b290490ef79d05ca0c98\"",
+        "sha": "c4e9e6af1baa9dcf1c73b290490ef79d05ca0c98",
+        "size": 11000,
+        "fetched_at": "2026-12-29T11:11:14.352662+00:00",
+        "status": "ok"
+      }
     },
     "OpenCut-app/editor": {
       "lists": [
@@ -263257,7 +263297,15 @@
         "pushed_at": "2026-09-24T09:24:44Z",
         "starred_at": "2025-07-13T21:24:15Z"
       },
-      "last_updated": "2026-12-29T11:00:52.762260+00:00"
+      "last_updated": "2026-12-29T11:00:52.762260+00:00",
+      "readme": {
+        "path": "readmes/OpenCut-app+editor+README.md",
+        "etag": "W/\"2c715d8e2b99237322f7be93512b603a399155fb\"",
+        "sha": "2c715d8e2b99237322f7be93512b603a399155fb",
+        "size": 2661,
+        "fetched_at": "2026-12-29T11:11:14.646062+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
