@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T11:11:15.966712+00:00",
+  "last_updated": "2026-12-30T10:47:30.631697+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263306,6 +263306,66 @@
         "fetched_at": "2026-12-29T11:11:14.646062+00:00",
         "status": "ok"
       }
+    },
+    "kklemon/gpucc": {
+      "lists": [],
+      "metadata": {
+        "id": 1511863282,
+        "name": "gpucc",
+        "full_name": "kklemon/gpucc",
+        "description": "An experimental fully GPU-based C compiler",
+        "url": "https://github.com/kklemon/gpucc",
+        "homepage": "https://github.com/kklemon/gpucc",
+        "language": "Cuda",
+        "stars": 823,
+        "forks": 52,
+        "open_issues": 13,
+        "created_at": "2026-12-25T22:15:27Z",
+        "updated_at": "2026-12-30T10:32:06Z",
+        "pushed_at": "2026-12-27T22:41:20Z",
+        "starred_at": "2026-12-30T05:18:35Z"
+      },
+      "last_updated": "2026-12-30T10:47:29.869049+00:00"
+    },
+    "ReBIOS-Project/ReBIOS": {
+      "lists": [],
+      "metadata": {
+        "id": 1421757263,
+        "name": "ReBIOS",
+        "full_name": "ReBIOS-Project/ReBIOS",
+        "description": "Get legacy BIOS back on UEFI only systems!",
+        "url": "https://github.com/ReBIOS-Project/ReBIOS",
+        "homepage": "",
+        "language": "C",
+        "stars": 222,
+        "forks": 15,
+        "open_issues": 26,
+        "created_at": "2026-10-16T06:39:41Z",
+        "updated_at": "2026-12-30T10:31:24Z",
+        "pushed_at": "2026-12-13T09:19:34Z",
+        "starred_at": "2026-12-30T05:13:52Z"
+      },
+      "last_updated": "2026-12-30T10:47:30.237361+00:00"
+    },
+    "jentfoo/ajent": {
+      "lists": [],
+      "metadata": {
+        "id": 1329083444,
+        "name": "ajent",
+        "full_name": "jentfoo/ajent",
+        "description": "Lightweight terminal agent harness implemented in Golang",
+        "url": "https://github.com/jentfoo/ajent",
+        "homepage": "",
+        "language": "Go",
+        "stars": 16,
+        "forks": 3,
+        "open_issues": 0,
+        "created_at": "2026-08-09T18:25:16Z",
+        "updated_at": "2026-12-30T05:14:34Z",
+        "pushed_at": "2026-12-30T02:31:10Z",
+        "starred_at": "2026-12-29T23:47:50Z"
+      },
+      "last_updated": "2026-12-30T10:47:30.631577+00:00"
     }
   },
   "last_processed_index": 0,
@@ -263315,5 +263375,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"d7348e1e2b33afeb8415afec40c25bc7e9c5e9097bd9cb8dacbe939a41229aee\""
+  "profile_etag": "W/\"347bea0c52a62c68aa002def45074fb9296cb79e29ad5c53646813c9708266a4\""
 }
