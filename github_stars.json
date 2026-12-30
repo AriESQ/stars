@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T10:47:30.631697+00:00",
+  "last_updated": "2026-12-30T10:57:15.605148+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263308,7 +263308,9 @@
       }
     },
     "kklemon/gpucc": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1511863282,
         "name": "gpucc",
@@ -263328,7 +263330,9 @@
       "last_updated": "2026-12-30T10:47:29.869049+00:00"
     },
     "ReBIOS-Project/ReBIOS": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1421757263,
         "name": "ReBIOS",
@@ -263348,7 +263352,10 @@
       "last_updated": "2026-12-30T10:47:30.237361+00:00"
     },
     "jentfoo/ajent": {
-      "lists": [],
+      "lists": [
+        "GoLang",
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1329083444,
         "name": "ajent",
