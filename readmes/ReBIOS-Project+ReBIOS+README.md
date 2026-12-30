@@ -1,0 +1,497 @@
+<h1 align="center">ReBIOS</h1>
+
+<p align="center">
+    <a href="https://github.com/ReBIOS-Project/ReBIOS/actions/workflows/check.yml"><img src="https://github.com/ReBIOS-Project/ReBIOS/actions/workflows/check.yml/badge.svg" alt="Build Status"></a>
+    <a href="https://discord.gg/t5nn4GKTcx"><img src="https://img.shields.io/discord/1390940493873025074?color=5865F2&label=Discord&logo=discord&logoColor=white" alt="Discord"></a>
+    <a href="https://matrix.to/#/#ReBIOS:matrix.org"><img src="https://img.shields.io/matrix/ReBIOS:matrix.org?label=Matrix&logo=matrix" alt="Matrix"></a>
+</p>
+
+<p align="center">
+    <img src="logo.svg?raw=true" alt="ReBIOS logo" title="ReBIOS logo"
+         width="400">
+</p>
+
+ReBIOS is an EFI application designed to be a drop-in solution to enable legacy
+BIOS booting on modern UEFI-only (class 3) systems, and a drop-in replacement
+for [CSMWrap](https://github.com/CSMWrap/CSMWrap). It runs a Compatibility
+Support Module (CSM) build of the [SeaBIOS project](https://www.seabios.org/),
+and the legacy OS SeaBIOS boots, under a minimal hypervisor using Intel VT-x or
+AMD-V. The hypervisor passes the real hardware through to them, and only
+emulates what modern PCs no longer have, effectively recreating a traditional
+PC BIOS environment.
+
+Logo art by [conkkerxd](https://github.com/conkkerxd).
+
+> [!CAUTION]
+> **Ventoy is not supported, and we strongly advise against using it at all.**
+> Issues and pull requests about running ReBIOS, or booting legacy OSes under
+> it, through Ventoy will be closed without being addressed. Anyone who
+> reports an issue while withholding that they use Ventoy will be banned from
+> the ReBIOS-Project organisation.
+>
+> Ventoy is a stack of hacks, and does not boot a disk image as it is. Its own
+> GRUB-based boot manager passes the image file off as a disk or a CD, by
+> hooking the BIOS's INT 13h, or on UEFI by adding a Block I/O device of its
+> own and patching the firmware's boot services. Then, for OSes with drivers
+> of their own, it patches their early boot on the fly, slipping its own
+> scripts, programs, and drivers into the initramfs or the Windows PE image,
+> so that the OS finds the file again once it stops using the firmware. Each
+> kind of OS needs a hack of its own, Ventoy carrying hooks for dozens of Linux
+> distributions alone, and whatever those hacks do not foresee breaks, which is
+> Ventoy's to fix, not ReBIOS's.
+>
+> Its record on security is no better:
+>
+> - Its Secure Boot support has each computer enroll Ventoy's key, and then,
+>   in its own words, "Ventoy default policy is fully bypass secure boot which
+>   means all EFI files can be booted without any check"
+>   ([Ventoy's Secure Boot page](https://www.ventoy.net/en/doc_secure.html)).
+> - Its source tree carries prebuilt binaries, which its releases ship as they
+>   are rather than building them from source
+>   ([#2795](https://github.com/ventoy/Ventoy/issues/2795),
+>   [#3224](https://github.com/ventoy/Ventoy/issues/3224)).
+> - Until version 1.1.01, on Linux it loaded a prebuilt kernel module that
+>   patched the running kernel's device mapper
+>   ([#2234](https://github.com/ventoy/Ventoy/issues/2234)).
+> - Its developer's iVentoy, a mostly closed-source PXE server, made the
+>   Windows PE it boots trust a self-signed root certificate, and loaded a
+>   kernel driver signed with it that the developer had found online, until
+>   version 1.0.21
+>   ([ventoy/PXE#106](https://github.com/ventoy/PXE/issues/106)).
+>
+> Give each OS a medium of its own instead: a CD or DVD, in a drive (USB ones
+> work), or a USB stick prepared for that one image, e.g. with Rufus or
+> balenaEtcher. [The ReBIOS USB stick](#the-rebios-usb-stick) boots it from
+> there.
+
+## Executive Summary
+
+The idea is to drop ReBIOS into a `/EFI/BOOT/` directory on a FAT (12, 16,
+or 32) partition on the medium containing the legacy BIOS OS. UEFI firmware
+will pick this up and show the medium as a bootable device. Ideally, that's all
+that would be needed.
+
+1. **Download:** Get the latest `rebios.efi` from the
+   [Releases page](https://github.com/ReBIOS-Project/ReBIOS/releases), or build
+   it as described in [Building](#building).
+2. **Deploy:** Copy `rebios.efi` to a FAT-formatted partition as
+   `/EFI/BOOT/BOOTX64.EFI` (the hardcoded path is needed so that the firmware
+   picks it up automatically).
+3. **Boot:** Select the UEFI boot entry for the drive onto which ReBIOS was
+   deployed.
+
+SeaBIOS then boots the legacy OS from that same drive first. It is highly
+recommended that the partition table used is MBR (MS-DOS partition table), as
+UEFI firmwares are perfectly capable of booting off of this format, and because
+it is the most compatible with most legacy OSes one may want to boot.
+
+ReBIOS only exists for 64-bit (x86-64) UEFI firmware: there is no
+`BOOTIA32.EFI`.
+
+### The ReBIOS USB stick
+
+ReBIOS can also run from a USB stick of its own, which leaves the legacy OS's
+drives as they are: they need no FAT partition for ReBIOS, which matters for
+OSes installed on other file systems, such as NTFS. The stick takes up a USB
+port while the computer runs.
+
+1. **Download:** Get the latest `rebios-usb.img` from the
+   [Releases page](https://github.com/ReBIOS-Project/ReBIOS/releases), or build
+   it with `make usb` (see [Building](#building)).
+2. **Write:** Write the image to a USB stick, raw, with e.g. `dd`
+   (`dd if=rebios-usb.img of=/dev/sdX bs=4M`), Rufus, or balenaEtcher. Whatever
+   the stick held is lost.
+3. **Boot:** Select the UEFI boot entry for the stick.
+
+ReBIOS then boots the computer's other drives, those with something to boot
+first: internal drives, then CDs and DVDs, then other USB drives. The
+`boot_drive` setting in the stick's `/EFI/BOOT/rebios.ini` names a drive
+instead (see [Options](#options)), and SeaBIOS's boot menu, on Esc, picks any
+drive for one boot.
+
+The stick's partition is an EFI system partition, which legacy OSes give no
+drive letter, so that it moves none of theirs. Linux mounts it as it does any
+FAT partition, for editing the configuration; Windows gives it a drive letter
+only when asked to, e.g. with `diskpart`'s `assign` command.
+
+## Additional Prerequisites
+
+### Hardware
+
+ReBIOS requires:
+
+1. **Hardware virtualisation:** Intel VT-x with EPT and unrestricted guest
+   support, or AMD-V with nested paging.
+2. **An IOMMU:** Intel VT-d or AMD-Vi (AMD IOMMU). ReBIOS uses it to map device
+   DMA the way the legacy OS sees memory. Without one, ReBIOS says so and
+   returns to the firmware. It does the same where the machine's integrated
+   graphics malfunctions under VT-d: Intel's Broadwell, and Ironlake in
+   Arrandale processors, or in Clarkdale ones whose firmware sets up no shadow
+   GTT for VT-d. Sandy Bridge's integrated graphics runs, but Linux's i915
+   driver turns its per-process GTT off only where it sees VT-d, which ReBIOS
+   keeps from the OS, so under ReBIOS that graphics' accesses fault and Xorg
+   crashes (seen on a ThinkPad X220).
+
+### Secure Boot
+
+Secure boot should be disabled unless one wants to manually sign the ReBIOS EFI
+application, which is possible, but beyond the scope of this README.
+
+### Firmware Settings
+
+ReBIOS is designed to be as drop-in as possible, but these settings, which most
+modern firmware that ReBIOS targets exposes, and often enables by default, must
+be enabled:
+
+1. **Virtualisation Technology** (Intel VT-x/VMX, AMD-V/SVM)
+2. **IOMMU** (Intel VT-d, AMD-Vi)
+
+Unlike with CSMWrap, there is no need to disable **X2APIC**: the legacy OS gets
+an xAPIC of its own, whatever mode the hardware's is in. There is also no need
+to disable **Above 4G Decoding** and there *should* be no need to disable
+**Resizable BAR** (please report an issue if your configuration only works with
+**Resizable BAR** disabled!).
+
+### Video Card Considerations
+
+If a video card in a slot has a legacy Video BIOS, ReBIOS has SeaBIOS run it,
+providing a pretty much native-like experience. Graphics in the processor or
+soldered to the board only get that if they came out before 2018, are the Vega
+graphics of AMD's processors from Raven Ridge to Barcelo, or with
+`vga_emulation = never`: ReBIOS knows them by lists of their PCI IDs.
+
+Otherwise, ReBIOS emulates a complete legacy VGA with its own Video BIOS, drawn
+on the UEFI framebuffer and scaled to the screen. It is not SeaVGABIOS: text
+modes (40 and 80 columns, 200, 350, and 400 lines, blinking, underline, the
+cursor, loadable fonts), CGA, EGA, and VGA graphics modes, and programs that
+program the VGA registers and video memory directly (e.g. pretty much all
+MS-DOS games, MS-DOS Editor, etc.) work as on a real VGA. On the tablets and
+handhelds that Linux knows to have their screen mounted sideways, the picture
+is turned upright, as are ReBIOS's own messages.
+
+Its Video BIOS also offers the VESA BIOS Extensions (VBE 3.0): modes in 8, 15,
+16, 24, and 32 bits per pixel up to the screen's resolution, through a banked
+window or a linear framebuffer, and the display's EDID where the firmware has
+it. Operating systems still see the real video card as the only display
+adapter, which its own drivers can drive, while the linear framebuffer is in
+PCI memory that no device uses. Where ReBIOS has the image of the card's own
+legacy Video BIOS, it leaves that image as it is at C0000h, where drivers that
+read their card's tables from the Video BIOS find them, as on a BIOS PC, and
+the emulated VGA's Video BIOS runs from a ROM of its own in the legacy BIOS's
+64 KiB at E0000h, so that the other cards' option ROMs follow the image as on
+that PC (or after the image, where the legacy BIOS has no room). Software
+that runs the card's own code from there, such as `vbetool post`, which calls
+its entry point, or a VBE 3.0 driver that calls its protected-mode interface,
+runs it on the card behind the emulated VGA, which it can leave without a
+picture. While ReBIOS emulates the VGA, its screen stays dark once the OS wakes
+from suspend to RAM (S3), unless the OS's own display driver lights it again,
+as on a PC whose OS drives its display only through the video BIOS.
+
+## Configuration
+
+ReBIOS supports an optional INI-style configuration file. Place a file named
+`rebios.ini` in the same directory as the ReBIOS EFI executable (e.g.
+`/EFI/BOOT/rebios.ini`). Being a CSMWrap replacement, ReBIOS takes CSMWrap's
+configuration as well: it reads, and uses the first it finds of:
+
+1. `rebios.ini` next to the executable,
+2. `csmwrap.ini` next to the executable,
+3. the `ReBIOSConfig` NVRAM variable,
+4. the `CSMWrapConfig` NVRAM variable.
+
+If none is present, sensible defaults are used.
+
+### Setting up NVRAM based config
+
+The NVRAM variable holds the same content as `rebios.ini`, parsed identically:
+newline-separated, one `key=value` per line.
+
+Authoring via the UEFI Shell `setvar` command is **not supported**: its
+quoted-string argument cannot carry a literal newline. Write the variable from
+Linux via efivarfs instead, reusing the exact `rebios.ini` content. It must be
+a single `printf` (efivarfs performs a complete variable set on every
+`write()`): the `\x07\x00\x00\x00` prefix is the `NV|BS|RT` attribute mask
+efivarfs expects, and the double-quoted `%s` argument is emitted verbatim, so
+the file's newline separators and backslash paths survive unmangled (the double
+quotes are required; without them the shell would word-split the config):
+
+```sh
+printf '\x07\x00\x00\x00%s' "$(cat rebios.ini)" > /sys/firmware/efi/efivars/ReBIOSConfig-d559b78d-5494-4c9e-b7f7-e492b0946448
+```
+
+### Options
+
+| Key | Type | Default | Description |
+|-----|------|---------|-------------|
+| `serial` | bool | `false` | Write ReBIOS's log to a serial port |
+| `serial_port` | `auto`/hex/int | `auto` | The serial port's I/O address (COM1=`0x3f8`, COM2=`0x2f8`, COM3=`0x3e8`, COM4=`0x2e8`). `auto`: the port the firmware's SPCR or DBG2 table describes, or none |
+| `serial_baud` | int | `115200` | The serial port's baud rate |
+| `verbose` | bool | `false` | Show ReBIOS's log on screen while it starts |
+| `boot_drive` | `self`/`auto`/drive | `self` | The drive the BIOS boots first, the others following in `auto`'s order. `self`: the drive ReBIOS was started from, which needs a legacy boot sector (on GPT, a hybrid MBR). `auto`: drives with something to boot first, internal drives before CDs and DVDs before USB drives, and ReBIOS's own drive last; the [ReBIOS USB stick](#the-rebios-usb-stick)'s setting. Anything else: a drive's UEFI device path or part of its model name, as `verbose` lists them |
+| `vgabios` | string | *(empty)* | A Video BIOS file to run instead of the card's own: a path on ReBIOS's partition (e.g. `\EFI\ReBIOS\vgabios.bin`), or `cbfs` to take `vgabios.bin`, or else the card's ROM, from coreboot's CBFS (`cbfs:name` for another file name). Empty: the card's own, or else the emulated VGA |
+| `vga` | PCI address | *(empty)* | The VGA card to use, as `BB:DD.F` in hex (e.g. `00:02.0`). Empty: the card the firmware displays on, or else the first with a Video BIOS |
+| `vga_emulation` | `auto`/`always`/`never` | `auto` | When ReBIOS emulates a VGA instead of running the card's Video BIOS. `auto`: where the graphics have no usable Video BIOS, and, unless `vgabios` is set, on Apple's firmware, on sideways screens, and for integrated or soldered graphics from 2018 on but AMD's Vega. `never`: graphics without a Video BIOS get none |
+| `vga_scaling` | `stretch`/`aspect`/`integer`/`center`/`manual` | `stretch` | How the emulated VGA fills the screen: all of it; as much as 4:3 allows; by the largest whole-number scale that fits; unscaled; or by `vga_scale`. All but `stretch` center the picture |
+| `vga_scale` | int | `1` | The scale for `vga_scaling = manual`, from 1 to 16 |
+| `vga_filter` | `nearest`/`bilinear` | `bilinear` | How the emulated VGA scales by fractions: sharp but uneven, or smooth. Whole-number scales stay pixel-exact either way |
+| `profile` | bool | `false` | Log, every 10 seconds, how often and why the OS made ReBIOS step in. A debugging aid |
+| `save_log` | `false`/`ram`/`efi` | `false` | Keep ReBIOS's log for the next start, which writes it to `rebios-last.log` beside `rebios.efi`. `ram` keeps it in 4 MiB of memory that the OS does not get: it survives a restart but not turning the machine off, so after a hang, use the reset button. `efi` keeps it in EFI variables, for machines whose firmware clears memory as they start: it survives turning the machine off, but each save writes the firmware's flash, which on some machines stops the OS for up to seconds, and the log stops early where the firmware's variable store is small. `true` means `ram`. A debugging aid |
+| `save_acpi` | bool | `false` | Write the firmware's ACPI tables to `rebios-acpi.txt` beside `rebios.efi`, and, at the next start after a restart, the tables ReBIOS gave the OS to `rebios-guest-acpi.txt`, both in acpidump's format. A debugging aid, which takes 4 MiB of memory from the OS |
+| `cpuid_limit` | bool | `false` | Report no CPUID basic leaf past 2, as firmware setups' "Limit CPUID Maxval" option does, for OSes that fail without it, such as Windows NT 4.0 |
+| `igpu_stolen_remap` | bool | `true` | Move an Intel integrated GPU's stolen memory into the OS's memory map. If the screen goes black on one once the OS starts, try `false` |
+| `legacy_usb` | bool | `true` | Legacy USB support, as a BIOS has: USB keyboards and mice work as PS/2 ones, and the BIOS boots USB disks, until the OS takes the controllers over. `false` leaves USB to the OS alone |
+| `pci_high_windows` | bool | `false` | Place 64-bit PCI BARs larger than 256 MiB above 4 GiB, as firmware setups' "Above 4G Decoding" option does. Off, the OS finds them between 3 and 4 GiB where they fit, a device whose BAR fits nowhere stops decoding, and the OS sees no PCI window above 4 GiB, which OSes such as Windows XP need |
+| `hpet` | bool | `false` | Give the OS the machine's HPET, as firmware setups' "HPET" option does, but for one whose timers can send their interrupts as messages, which stays hidden. Off, the OS keeps time with the other timers, which costs ReBIOS less |
+
+Boolean values accept `true`/`yes`/`1` and `false`/`no`/`0` (case-insensitive).
+Comments start with `;` or `#`.
+
+### Example
+
+```ini
+; ReBIOS configuration
+serial = true
+serial_port = 0x3f8
+serial_baud = 115200
+vgabios = \EFI\ReBIOS\vgabios.bin
+
+; Show the emulated VGA as a 4:3 monitor would.
+vga_scaling = aspect
+
+; Boot the drive whose model name has "WDC WD5000" in it first.
+boot_drive = WDC WD5000
+```
+
+## Frequently Asked Questions
+
+### Is this an emulator?
+
+No! At least not in the sense of it being a full-screened emulator window.
+ReBIOS uses the CPU's hardware virtualisation to run the legacy OS *natively*
+on the system: its code runs on the real CPU, and it drives the real disks, USB
+controllers, network cards, and so on. ReBIOS only steps in for what modern
+UEFI class 3 systems no longer have: the legacy interrupt controllers, the 8254
+timer, the keyboard controller, a VGA when the video card has no legacy Video
+BIOS, and the like.
+
+### I booted a multi-core capable OS with CSMWrap and was missing a logical processor (thread), what about ReBIOS?
+
+ReBIOS does not keep a logical processor for itself as CSMWrap does: every one
+of them is given to the OS, and systems with only one logical processor work
+too.
+
+### Can the OS run virtual machines of its own?
+
+Yes: ReBIOS gives the OS the processor's VMX on Intel processors and its SVM on
+AMD processors, so that hypervisors such as Linux's KVM run in it.
+
+### Does ReBIOS have any advantages over native CSM?
+
+Yes! Native CSM firmware is often riddled with issues and hardly tested against
+legacy OSes anymore. ReBIOS ships a reliable, free, and open-source legacy BIOS
+implementation - SeaBIOS - and it is tested against legacy OSes. Issues
+affecting modern, commonly shipped CSM implementations do not affect ReBIOS,
+like for example:
+
+- ACPI tables legacy OSes cannot use. Native CSM hands the OS the firmware's
+  own tables, written for modern Windows: Windows 2000 and XP stop on their AML
+  (STOP 0xA5), and Windows 98 and ME end up installed without ACPI. ReBIOS
+  gives the OS ACPI tables of its own, in AML that even Windows 98 understands,
+  whose methods call into ReBIOS, which runs the firmware's AML itself.
+- Dirty control register values at handoff. (This is something that
+  [cregfix](https://github.com/mintsuki/cregfix) was created to work around).
+  ReBIOS starts the legacy BIOS with the control registers in their reset
+  state.
+- Legacy BIOS routines failing to reliably run when called from Virtual 8086
+  Mode. EMM386, Windows 3.x under 386 enhanced mode, and more, are affected by
+  this issue and it results in crashes. ReBIOS is not affected.
+
+And when it comes to improvements that are not necessarily bugs in CSM
+implementations, ReBIOS, amongst other things:
+
+- Generates MP tables for legacy OSes that support the legacy Intel
+  MultiProcessor Specification standard but not ACPI, and a PCI IRQ routing
+  table ($PIR).
+- Allows one to select a non-primary video card for VGA output which native CSM
+  implementations do not allow. This is useful for multi-booting modern and
+  legacy OSes.
+
+### Does ReBIOS have any advantages over CSMWrap?
+
+Yes! CSMWrap starts SeaBIOS on the bare hardware as the UEFI firmware leaves
+it. ReBIOS runs it in a virtual machine that is the real machine, but for what
+it adds back of the legacy PC:
+
+- **ACPI for legacy OSes.** CSMWrap passes the firmware's ACPI tables on as
+  they are, and with them AML written for modern Windows, on which Windows 2000
+  and XP stop (STOP 0xA5) and without which Windows 98 and ME must be
+  installed. ReBIOS runs the firmware's ACPI itself and gives the OS ACPI
+  tables of its own, in AML that ACPI 1.0 interpreters such as Windows 98's
+  understand, whose methods call into ReBIOS to run the firmware's: the OS
+  still sees the machine's devices and gets their events, and the memory the
+  firmware keeps for its AML no longer breaks up the OS's. An OS without ACPI
+  gets what the firmware gives one outside ACPI mode: the power button powers
+  the machine off, and ReBIOS watches the thermal zones for it, powering the
+  machine off past their critical trip points, running their fans, and
+  slowing their processors down past their passive ones.
+- **A real VGA without a legacy Video BIOS.** Where CSMWrap has to fall back to
+  SeaVGABIOS, with which only text written through the BIOS shows, ReBIOS
+  emulates a complete VGA, with VBE modes up to the screen's resolution (see
+  [Video Card Considerations](#video-card-considerations)).
+- **Legacy interrupt controllers.** The 8259 PICs, the I/O APICs, and the local
+  APICs the OS sees are virtual, so DOS-era software works on machines whose
+  chipset lacks the 8259s or locks x2APIC mode on, and ReBIOS itself routes PCI
+  interrupts to free ISA IRQs for PIC mode, whatever the firmware's PIC mode
+  wiring.
+- **The PC's legacy devices on any machine.** The 8254, the 8042, the RTC with
+  its CMOS RAM, the 8237 DMA controllers, the x87 error report on IRQ13 with
+  port F0h, and the reset control register at CF9h that the OS sees are
+  virtual, and its ACPI describes them, so it does not matter whether the
+  chipset has them, or has them working: real ones only back the speaker,
+  where the firmware's ACPI describes the 8254 and port 61h and the 8254
+  counts, the clock, where the machine's RTC reads sanely, and the PS/2
+  devices actually plugged in. The machine's serial and parallel ports reach
+  the OS where the firmware's ACPI describes them, enabled or for the OS to
+  turn on, but for the one ReBIOS logs to; other legacy ports read as absent,
+  as on a board without those devices. The CMOS RAM lasts through restarts
+  and power offs, as a PC's battery keeps it: ReBIOS keeps it in the EFI
+  variable `ReBIOSCmos`, written before a reset, a power off, or S3 only where
+  the OS changed it, each such write being a write of the firmware's flash.
+- **USB as a BIOS's legacy support has it.** ReBIOS drives the USB controllers
+  itself, with [Tendril](https://github.com/Mintsuki/Tendril), until the OS
+  asks for them, as a BIOS's legacy USB support does: USB keyboards and mice
+  reach legacy OSes as PS/2 ones, and SeaBIOS boots from USB disks. An OS
+  without a USB driver keeps its keyboard, whichever USB controller it is on.
+- **One PCI host bridge.** On machines with several PCI host bridges or PCI
+  segments, the OS sees one host bridge, with the other root buses behind
+  ports on its bus 0, so OSes that know only one host bridge, or only segment
+  0, still find every device.
+- **A PC's memory map.** The OS gets memory from 1 MiB up to 4 GiB as
+  contiguous as the firmware's reserved ranges allow, wherever the machine's
+  memory actually is; its own copy of the SMBIOS tables; the option ROMs and
+  the BIOS write-protected, as a BIOS would leave them; and the upper memory
+  that no ROM uses free for memory managers to find (e.g. for JemmEx's UMBs and
+  EMS page frame).
+- **DMA from anywhere.** The IOMMU maps device DMA exactly as the OS sees
+  memory, so the BIOS's buffers in upper memory, and the buffers of legacy
+  drivers wherever they are, work.
+- **Virtual 8086 mode without a system thread.** SeaBIOS reaches its 32-bit
+  code from V86 mode through the hypervisor, and disk transfers into EMS pages
+  work.
+- **Every processor.** No logical processor is kept for ReBIOS itself.
+- **A boot drive of choice.** SeaBIOS boots first whichever drive the
+  configuration names, by model or device path, or picks one by itself, so
+  ReBIOS can also run from a USB stick of its own, sparing legacy OS
+  installations a FAT partition for it (see
+  [The ReBIOS USB stick](#the-rebios-usb-stick)).
+
+## Building
+
+Building requires `python3`, `git`, used to fetch the dependencies (see
+`get-deps`), and either GCC and GNU binutils or Clang, LLD, and LLVM's tools.
+`curl` is used to download the EDK2 OVMF firmware images for `make run`, which
+runs ReBIOS in [Nephrite](https://github.com/Nephrite-Project/Nephrite), the
+fork of QEMU that ReBIOS is tested on (on Arch Linux, the `nephrite` package in
+the AUR), as QEMU itself has bugs that ReBIOS runs into. Nephrite emulates for
+it an Intel processor with VMX behind VT-d or, with `QEMU_VIRT=svm`, an AMD one
+with SVM behind AMD-Vi.
+
+```sh
+./get-deps
+make
+```
+
+`make usb` also builds `bin/rebios-usb.img`, the image for
+[the ReBIOS USB stick](#the-rebios-usb-stick), which needs mtools.
+
+Release tarballs (`rebios-<version>.tar.gz` and `.tar.xz`) come with the
+dependencies, so they build without `./get-deps`. `make dist` creates them from
+the current commit. The source archives GitHub generates for each release lack
+the dependencies, and do not build.
+
+Assembly files with the `*.S` extension are built using the same toolchain as
+the C sources. Only `*.asm` files, of which ReBIOS ships none, require `nasm`.
+
+The `TOOLCHAIN` and `TOOLCHAIN_PREFIX` make variables can be used to set the
+toolchain. `TOOLCHAIN` can be set to `llvm` to use Clang, LLD, and LLVM's
+tools. For example:
+
+```sh
+make TOOLCHAIN=llvm
+```
+
+or:
+
+```sh
+make TOOLCHAIN_PREFIX=x86_64-elf-
+```
+
+The program is linked through the compiler driver, using its default linker
+for GCC and LLD for Clang. A different linker, such as gold, can be picked by
+adding a `-fuse-ld=` option to `LDFLAGS`, which goes for SeaBIOS too.
+
+Link-time optimisation can be enabled by adding `-flto` to `CFLAGS`:
+
+```sh
+make CFLAGS='-g -O2 -pipe -flto'
+```
+
+SeaBIOS is built with the tools named by `SEABIOS_TOOLCHAIN_PREFIX`, which
+follows `TOOLCHAIN_PREFIX`, or by `SEABIOS_CC`, `SEABIOS_LD`,
+`SEABIOS_OBJCOPY`, and `SEABIOS_STRIP` individually. `HOST_CC` builds its
+configuration tools.
+
+## Contributing
+
+Contributions are welcome! Whether it's reporting bugs, suggesting features,
+improving documentation, or submitting code changes, your help is appreciated.
+
+Additionally, one can join our [Discord server](https://discord.gg/t5nn4GKTcx)
+or our [Matrix room](https://matrix.to/#/#ReBIOS:matrix.org) for any
+project-related discussion, or to otherwise chat with likeminded people.
+
+## Credits & Acknowledgements
+
+*   The **[SeaBIOS project](https://www.seabios.org/)** for their CSM code.
+*   **[CSMWrap](https://github.com/CSMWrap/CSMWrap)**, which ReBIOS replaces,
+    for its SeaBIOS changes and its knowledge of firmware and hardware quirks.
+*   **[PicoEFI](https://github.com/PicoEFI/PicoEFI)** for the EFI C runtime,
+    build system, and headers.
+*   **[uACPI](https://github.com/uACPI/uACPI)** for ACPI table handling and AML
+    evaluation.
+*   **[nanoprintf](https://github.com/charlesnicholson/nanoprintf)** for
+    formatted output.
+*   **[Flanterm](https://github.com/Mintsuki/Flanterm)** for the console ReBIOS
+    shows its output on.
+*   **[Tendril](https://github.com/Mintsuki/Tendril)** for driving USB.
+*   **[QEMU](https://www.qemu.org/)**, whose VGA BIOS the emulated VGA's fonts
+    (public domain fonts from Joseph Gil's fntcol16 collection) and mode
+    register values were taken from.
+*   **[EDK2 (TianoCore)](https://github.com/tianocore/edk2)** for the OVMF
+    firmware ReBIOS is tested on.
+*   All contributors and testers from the community!
+
+## License
+
+ReBIOS is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License version 2 as published by the Free
+Software Foundation. See [LICENSE](LICENSE).
+
+ReBIOS builds in software of others, under their own licenses:
+
+- [SeaBIOS](https://www.seabios.org/), under the GNU LGPL, version 3: a
+  separate program, which ReBIOS carries and runs as the legacy BIOS of the
+  machine it virtualises.
+- [uACPI](https://github.com/uACPI/uACPI), by Daniil Tatianin, under the MIT
+  license.
+- [PicoEFI](https://github.com/PicoEFI/PicoEFI),
+  [freestanding-c-hdrs](https://github.com/osdev0/freestanding-c-hdrs), and
+  [freestanding-lgrt](https://github.com/osdev0/freestanding-lgrt), by Mintsuki
+  and contributors, under the 0BSD license.
+- [nanoprintf](https://github.com/charlesnicholson/nanoprintf), by Charles
+  Nicholson, under the Unlicense or the 0BSD license.
+- [Flanterm](https://github.com/Mintsuki/Flanterm), by Mintsuki and
+  contributors, under the BSD 2-Clause license.
+- [Tendril](https://github.com/Mintsuki/Tendril), by Mintsuki and contributors,
+  under the BSD 2-Clause license, with the notices of what it draws on in its
+  `3RDPARTY.md`.

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T10:57:15.605148+00:00",
+  "last_updated": "2026-12-30T10:57:32.901203+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263327,7 +263327,15 @@
         "pushed_at": "2026-12-27T22:41:20Z",
         "starred_at": "2026-12-30T05:18:35Z"
       },
-      "last_updated": "2026-12-30T10:47:29.869049+00:00"
+      "last_updated": "2026-12-30T10:47:29.869049+00:00",
+      "readme": {
+        "path": "readmes/kklemon+gpucc+README.md",
+        "etag": "W/\"44080f81abeb401ecd3ed0a45ab14d0a332d02bd\"",
+        "sha": "44080f81abeb401ecd3ed0a45ab14d0a332d02bd",
+        "size": 7331,
+        "fetched_at": "2026-12-30T10:57:32.894340+00:00",
+        "status": "ok"
+      }
     },
     "ReBIOS-Project/ReBIOS": {
       "lists": [
@@ -263349,7 +263357,15 @@
         "pushed_at": "2026-12-13T09:19:34Z",
         "starred_at": "2026-12-30T05:13:52Z"
       },
-      "last_updated": "2026-12-30T10:47:30.237361+00:00"
+      "last_updated": "2026-12-30T10:47:30.237361+00:00",
+      "readme": {
+        "path": "readmes/ReBIOS-Project+ReBIOS+README.md",
+        "etag": "W/\"91e05f510704ef93bef1a3b67ae2c5a068d0706c\"",
+        "sha": "91e05f510704ef93bef1a3b67ae2c5a068d0706c",
+        "size": 28428,
+        "fetched_at": "2026-12-30T10:57:32.383123+00:00",
+        "status": "ok"
+      }
     },
     "jentfoo/ajent": {
       "lists": [
@@ -263372,7 +263388,15 @@
         "pushed_at": "2026-12-30T02:31:10Z",
         "starred_at": "2026-12-29T23:47:50Z"
       },
-      "last_updated": "2026-12-30T10:47:30.631577+00:00"
+      "last_updated": "2026-12-30T10:47:30.631577+00:00",
+      "readme": {
+        "path": "readmes/jentfoo+ajent+README.md",
+        "etag": "W/\"4702ddfbeb0531d69f2588515619b3522b82e08c\"",
+        "sha": "4702ddfbeb0531d69f2588515619b3522b82e08c",
+        "size": 26181,
+        "fetched_at": "2026-12-30T10:57:32.651203+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
