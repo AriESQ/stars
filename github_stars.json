@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T10:57:37.852717+00:00",
+  "last_updated": "2026-12-31T11:07:31.880143+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -250216,9 +250216,7 @@
       }
     },
     "johnneerdael/ProjectM-Android": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1036756804,
         "name": "ProjectM-Android",
@@ -263399,7 +263397,9 @@
       }
     },
     "espressif/esp-brookesia": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 829241014,
         "name": "esp-brookesia",
@@ -263419,7 +263419,10 @@
       "last_updated": "2026-12-31T10:57:36.189522+00:00"
     },
     "AbsInt/CompCert": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "Infosec"
+      ],
       "metadata": {
         "id": 24187206,
         "name": "CompCert",
@@ -263439,7 +263442,9 @@
       "last_updated": "2026-12-31T10:57:36.577290+00:00"
     },
     "WasmCert/WasmCert-Isabelle": {
-      "lists": [],
+      "lists": [
+        "WASM"
+      ],
       "metadata": {
         "id": 278853981,
         "name": "WasmCert-Isabelle",
@@ -263459,7 +263464,9 @@
       "last_updated": "2026-12-31T10:57:36.956824+00:00"
     },
     "WasmCert/WasmCert-Rocq": {
-      "lists": [],
+      "lists": [
+        "WASM"
+      ],
       "metadata": {
         "id": 273323921,
         "name": "WasmCert-Rocq",
@@ -263479,7 +263486,9 @@
       "last_updated": "2026-12-31T10:57:37.361073+00:00"
     },
     "JohninNL1/ProjectM-Android": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1036756804,
         "name": "ProjectM-Android",
