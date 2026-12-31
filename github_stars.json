@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T10:57:32.901203+00:00",
+  "last_updated": "2026-12-31T10:57:37.852717+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263397,6 +263397,106 @@
         "fetched_at": "2026-12-30T10:57:32.651203+00:00",
         "status": "ok"
       }
+    },
+    "espressif/esp-brookesia": {
+      "lists": [],
+      "metadata": {
+        "id": 829241014,
+        "name": "esp-brookesia",
+        "full_name": "espressif/esp-brookesia",
+        "description": "ESP-Brookesia is a human-machine interaction development framework designed for AIoT devices.",
+        "url": "https://github.com/espressif/esp-brookesia",
+        "homepage": "",
+        "language": "C++",
+        "stars": 885,
+        "forks": 226,
+        "open_issues": 55,
+        "created_at": "2024-07-16T03:41:15Z",
+        "updated_at": "2026-12-31T04:03:39Z",
+        "pushed_at": "2026-12-31T10:45:14Z",
+        "starred_at": "2026-12-30T21:01:23Z"
+      },
+      "last_updated": "2026-12-31T10:57:36.189522+00:00"
+    },
+    "AbsInt/CompCert": {
+      "lists": [],
+      "metadata": {
+        "id": 24187206,
+        "name": "CompCert",
+        "full_name": "AbsInt/CompCert",
+        "description": "The CompCert formally-verified C compiler",
+        "url": "https://github.com/AbsInt/CompCert",
+        "homepage": "https://compcert.org",
+        "language": "Rocq Prover",
+        "stars": 2320,
+        "forks": 278,
+        "open_issues": 57,
+        "created_at": "2014-09-18T12:27:33Z",
+        "updated_at": "2026-12-30T20:13:11Z",
+        "pushed_at": "2026-12-30T16:29:12Z",
+        "starred_at": "2026-12-30T20:13:11Z"
+      },
+      "last_updated": "2026-12-31T10:57:36.577290+00:00"
+    },
+    "WasmCert/WasmCert-Isabelle": {
+      "lists": [],
+      "metadata": {
+        "id": 278853981,
+        "name": "WasmCert-Isabelle",
+        "full_name": "WasmCert/WasmCert-Isabelle",
+        "description": "A mechanisation of Wasm in Isabelle.",
+        "url": "https://github.com/WasmCert/WasmCert-Isabelle",
+        "homepage": "",
+        "language": "Isabelle",
+        "stars": 44,
+        "forks": 6,
+        "open_issues": 3,
+        "created_at": "2020-07-11T12:07:33Z",
+        "updated_at": "2026-12-30T20:12:05Z",
+        "pushed_at": "2026-11-26T08:15:54Z",
+        "starred_at": "2026-12-30T20:12:05Z"
+      },
+      "last_updated": "2026-12-31T10:57:36.956824+00:00"
+    },
+    "WasmCert/WasmCert-Rocq": {
+      "lists": [],
+      "metadata": {
+        "id": 273323921,
+        "name": "WasmCert-Rocq",
+        "full_name": "WasmCert/WasmCert-Rocq",
+        "description": "A mechanisation of Wasm in Rocq",
+        "url": "https://github.com/WasmCert/WasmCert-Rocq",
+        "homepage": "",
+        "language": "Rocq Prover",
+        "stars": 137,
+        "forks": 23,
+        "open_issues": 7,
+        "created_at": "2020-06-18T19:32:31Z",
+        "updated_at": "2026-12-30T20:11:50Z",
+        "pushed_at": "2026-12-18T11:42:44Z",
+        "starred_at": "2026-12-30T20:11:50Z"
+      },
+      "last_updated": "2026-12-31T10:57:37.361073+00:00"
+    },
+    "JohninNL1/ProjectM-Android": {
+      "lists": [],
+      "metadata": {
+        "id": 1036756804,
+        "name": "ProjectM-Android",
+        "full_name": "JohninNL1/ProjectM-Android",
+        "description": "ProjectM Android is a music visualizer for phones and TV's. Based on unreleased projectM 4.2 master, the engine combines upstream fixes with this project's large amount of patches, with 9,606 presets from Jason Fletcher's Cream of the Crop collection. ",
+        "url": "https://github.com/JohninNL1/ProjectM-Android",
+        "homepage": "https://projectm-android.neerdael.nl/",
+        "language": "Python",
+        "stars": 71,
+        "forks": 9,
+        "open_issues": 4,
+        "created_at": "2025-08-12T14:36:52Z",
+        "updated_at": "2026-12-30T06:11:19Z",
+        "pushed_at": "2026-10-18T11:04:29Z",
+        "starred_at": "2026-10-05T19:14:58Z"
+      },
+      "last_updated": "2026-12-31T10:57:37.852597+00:00"
     }
   },
   "last_processed_index": 0,
@@ -263406,5 +263506,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"347bea0c52a62c68aa002def45074fb9296cb79e29ad5c53646813c9708266a4\""
+  "profile_etag": "W/\"28f78749bd047c8016be3638c0550ae3f8056c6b5ebfb1be3da81698306ddf5b\""
 }
