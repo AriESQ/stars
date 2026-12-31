@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:07:31.880143+00:00",
+  "last_updated": "2026-12-31T11:07:54.820356+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263416,7 +263416,15 @@
         "pushed_at": "2026-12-31T10:45:14Z",
         "starred_at": "2026-12-30T21:01:23Z"
       },
-      "last_updated": "2026-12-31T10:57:36.189522+00:00"
+      "last_updated": "2026-12-31T10:57:36.189522+00:00",
+      "readme": {
+        "path": "readmes/espressif+esp-brookesia+README.md",
+        "etag": "W/\"d4d016228888b14cbe7a109ed99b98f434da7a50\"",
+        "sha": "d4d016228888b14cbe7a109ed99b98f434da7a50",
+        "size": 20624,
+        "fetched_at": "2026-12-31T11:07:54.814149+00:00",
+        "status": "ok"
+      }
     },
     "AbsInt/CompCert": {
       "lists": [
@@ -263439,7 +263447,15 @@
         "pushed_at": "2026-12-30T16:29:12Z",
         "starred_at": "2026-12-30T20:13:11Z"
       },
-      "last_updated": "2026-12-31T10:57:36.577290+00:00"
+      "last_updated": "2026-12-31T10:57:36.577290+00:00",
+      "readme": {
+        "path": "readmes/AbsInt+CompCert+README.md",
+        "etag": "W/\"e4d555305775191cfe5786acb745fbea7b089664\"",
+        "sha": "e4d555305775191cfe5786acb745fbea7b089664",
+        "size": 1449,
+        "fetched_at": "2026-12-31T11:07:53.887999+00:00",
+        "status": "ok"
+      }
     },
     "WasmCert/WasmCert-Isabelle": {
       "lists": [
@@ -263461,7 +263477,15 @@
         "pushed_at": "2026-11-26T08:15:54Z",
         "starred_at": "2026-12-30T20:12:05Z"
       },
-      "last_updated": "2026-12-31T10:57:36.956824+00:00"
+      "last_updated": "2026-12-31T10:57:36.956824+00:00",
+      "readme": {
+        "path": "readmes/WasmCert+WasmCert-Isabelle+README.md",
+        "etag": "W/\"1871f962284ee32bac90117863f5d2868235d509\"",
+        "sha": "1871f962284ee32bac90117863f5d2868235d509",
+        "size": 1907,
+        "fetched_at": "2026-12-31T11:07:54.392184+00:00",
+        "status": "ok"
+      }
     },
     "WasmCert/WasmCert-Rocq": {
       "lists": [
@@ -263483,7 +263507,15 @@
         "pushed_at": "2026-12-18T11:42:44Z",
         "starred_at": "2026-12-30T20:11:50Z"
       },
-      "last_updated": "2026-12-31T10:57:37.361073+00:00"
+      "last_updated": "2026-12-31T10:57:37.361073+00:00",
+      "readme": {
+        "path": "readmes/WasmCert+WasmCert-Rocq+README.md",
+        "etag": "W/\"1249dc124b4f417a102076e0954b78a277de0767\"",
+        "sha": "1249dc124b4f417a102076e0954b78a277de0767",
+        "size": 5742,
+        "fetched_at": "2026-12-31T11:07:54.605770+00:00",
+        "status": "ok"
+      }
     },
     "JohninNL1/ProjectM-Android": {
       "lists": [
@@ -263505,7 +263537,15 @@
         "pushed_at": "2026-10-18T11:04:29Z",
         "starred_at": "2026-10-05T19:14:58Z"
       },
-      "last_updated": "2026-12-31T10:57:37.852597+00:00"
+      "last_updated": "2026-12-31T10:57:37.852597+00:00",
+      "readme": {
+        "path": "readmes/JohninNL1+ProjectM-Android+README.md",
+        "etag": "W/\"61765d72cc72a8fd58ce06f3cb6eb33ade42d64b\"",
+        "sha": "61765d72cc72a8fd58ce06f3cb6eb33ade42d64b",
+        "size": 20246,
+        "fetched_at": "2026-12-31T11:07:54.114337+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
