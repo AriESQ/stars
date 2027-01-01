@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T11:06:20.354766+00:00",
+  "last_updated": "2027-01-01T11:16:16.232710+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -250965,9 +250965,7 @@
       }
     },
     "Trashsurgery/Thauma-Synth-Portable-Alpha": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1423058172,
         "name": "Thauma-Synth-Portable-Alpha",
@@ -252141,9 +252139,7 @@
       }
     },
     "mw00/project-maya": {
-      "lists": [
-        "Machine Learning"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1407997858,
         "name": "project-maya",
@@ -252986,9 +252982,7 @@
       }
     },
     "oosexgang/hakios-xnu-kernel": {
-      "lists": [
-        "Apple and M1 virtualization"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1429328794,
         "name": "hakios-xnu-kernel",
@@ -262120,9 +262114,7 @@
       }
     },
     "Trashsurgery/Quake3VJ-Blender-32": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1504175542,
         "name": "Quake3VJ-Blender-32",
@@ -262181,9 +262173,7 @@
       }
     },
     "Trashsurgery/vj-showcases": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1504082386,
         "name": "vj-showcases",
@@ -263518,9 +263508,7 @@
       }
     },
     "JohninNL1/ProjectM-Android": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1036756804,
         "name": "ProjectM-Android",
@@ -263548,7 +263536,10 @@
       }
     },
     "monteslu/box3d-wasm": {
-      "lists": [],
+      "lists": [
+        "Music and Video",
+        "WASM"
+      ],
       "metadata": {
         "id": 1287239931,
         "name": "box3d-wasm",
@@ -263568,7 +263559,9 @@
       "last_updated": "2027-01-01T11:06:17.306856+00:00"
     },
     "isaac-mason/box3d.js": {
-      "lists": [],
+      "lists": [
+        "WASM"
+      ],
       "metadata": {
         "id": 1286313655,
         "name": "box3d.js",
@@ -263588,7 +263581,9 @@
       "last_updated": "2027-01-01T11:06:17.652012+00:00"
     },
     "erincatto/box3d": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1234928623,
         "name": "box3d",
@@ -263608,7 +263603,9 @@
       "last_updated": "2027-01-01T11:06:17.973889+00:00"
     },
     "armdz/box3d_touchdesigner": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1289547930,
         "name": "box3d_touchdesigner",
@@ -263628,7 +263625,12 @@
       "last_updated": "2027-01-01T11:06:18.263024+00:00"
     },
     "CoreyKaylor/diffbandit": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "Github Actions",
+        "Linux CLI Tools",
+        "Rust"
+      ],
       "metadata": {
         "id": 1494138113,
         "name": "diffbandit",
@@ -263648,7 +263650,10 @@
       "last_updated": "2027-01-01T11:06:18.551704+00:00"
     },
     "virtualroot/canitf": {
-      "lists": [],
+      "lists": [
+        "Devops",
+        "Terraform"
+      ],
       "metadata": {
         "id": 871102527,
         "name": "canitf",
@@ -263668,7 +263673,9 @@
       "last_updated": "2027-01-01T11:06:18.907367+00:00"
     },
     "Samukashvili/LUMEN-PS": {
-      "lists": [],
+      "lists": [
+        "Python"
+      ],
       "metadata": {
         "id": 1298233271,
         "name": "LUMEN-PS",
@@ -263688,7 +263695,9 @@
       "last_updated": "2027-01-01T11:06:19.210349+00:00"
     },
     "sipeed/sipeed_wiki": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 188544857,
         "name": "sipeed_wiki",
@@ -263708,7 +263717,9 @@
       "last_updated": "2027-01-01T11:06:19.554311+00:00"
     },
     "mw00/MayaEngine": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 1407997858,
         "name": "MayaEngine",
@@ -263728,7 +263739,9 @@
       "last_updated": "2027-01-01T11:06:20.053952+00:00"
     },
     "oosexgang/hxnu-mainline-kernel": {
-      "lists": [],
+      "lists": [
+        "Apple and M1 virtualization"
+      ],
       "metadata": {
         "id": 1429328794,
         "name": "hxnu-mainline-kernel",
