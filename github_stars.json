@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:07:54.820356+00:00",
+  "last_updated": "2027-01-01T11:06:20.354766+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263546,6 +263546,206 @@
         "fetched_at": "2026-12-31T11:07:54.114337+00:00",
         "status": "ok"
       }
+    },
+    "monteslu/box3d-wasm": {
+      "lists": [],
+      "metadata": {
+        "id": 1287239931,
+        "name": "box3d-wasm",
+        "full_name": "monteslu/box3d-wasm",
+        "description": "Box3D (Erin Catto's 3D physics engine) compiled to WebAssembly with SIMD and wasm threads. npm: box3d",
+        "url": "https://github.com/monteslu/box3d-wasm",
+        "homepage": null,
+        "language": "C++",
+        "stars": 37,
+        "forks": 2,
+        "open_issues": 1,
+        "created_at": "2026-07-02T14:00:16Z",
+        "updated_at": "2027-01-01T03:05:18Z",
+        "pushed_at": "2026-07-31T03:38:33Z",
+        "starred_at": "2027-01-01T01:02:10Z"
+      },
+      "last_updated": "2027-01-01T11:06:17.306856+00:00"
+    },
+    "isaac-mason/box3d.js": {
+      "lists": [],
+      "metadata": {
+        "id": 1286313655,
+        "name": "box3d.js",
+        "full_name": "isaac-mason/box3d.js",
+        "description": null,
+        "url": "https://github.com/isaac-mason/box3d.js",
+        "homepage": "https://isaac-mason.github.io/box3d.js/",
+        "language": "C++",
+        "stars": 94,
+        "forks": 9,
+        "open_issues": 2,
+        "created_at": "2026-07-01T16:43:59Z",
+        "updated_at": "2027-01-01T01:00:49Z",
+        "pushed_at": "2026-08-12T10:49:47Z",
+        "starred_at": "2027-01-01T01:00:49Z"
+      },
+      "last_updated": "2027-01-01T11:06:17.652012+00:00"
+    },
+    "erincatto/box3d": {
+      "lists": [],
+      "metadata": {
+        "id": 1234928623,
+        "name": "box3d",
+        "full_name": "erincatto/box3d",
+        "description": "Box3D is a 3D physics engine for games",
+        "url": "https://github.com/erincatto/box3d",
+        "homepage": null,
+        "language": "C",
+        "stars": 6980,
+        "forks": 420,
+        "open_issues": 40,
+        "created_at": "2026-05-10T20:26:19Z",
+        "updated_at": "2027-01-01T10:50:35Z",
+        "pushed_at": "2027-01-01T05:00:48Z",
+        "starred_at": "2027-01-01T00:57:58Z"
+      },
+      "last_updated": "2027-01-01T11:06:17.973889+00:00"
+    },
+    "armdz/box3d_touchdesigner": {
+      "lists": [],
+      "metadata": {
+        "id": 1289547930,
+        "name": "box3d_touchdesigner",
+        "full_name": "armdz/box3d_touchdesigner",
+        "description": "Touchdesigner implementation of Box3D",
+        "url": "https://github.com/armdz/box3d_touchdesigner",
+        "homepage": null,
+        "language": "C++",
+        "stars": 5,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-07-04T22:33:07Z",
+        "updated_at": "2027-01-01T00:57:12Z",
+        "pushed_at": "2026-07-20T13:44:17Z",
+        "starred_at": "2027-01-01T00:57:12Z"
+      },
+      "last_updated": "2027-01-01T11:06:18.263024+00:00"
+    },
+    "CoreyKaylor/diffbandit": {
+      "lists": [],
+      "metadata": {
+        "id": 1494138113,
+        "name": "diffbandit",
+        "full_name": "CoreyKaylor/diffbandit",
+        "description": null,
+        "url": "https://github.com/CoreyKaylor/diffbandit",
+        "homepage": null,
+        "language": "Rust",
+        "stars": 172,
+        "forks": 5,
+        "open_issues": 5,
+        "created_at": "2026-12-12T16:51:56Z",
+        "updated_at": "2027-01-01T10:59:28Z",
+        "pushed_at": "2026-12-31T13:36:06Z",
+        "starred_at": "2027-01-01T00:17:29Z"
+      },
+      "last_updated": "2027-01-01T11:06:18.551704+00:00"
+    },
+    "virtualroot/canitf": {
+      "lists": [],
+      "metadata": {
+        "id": 871102527,
+        "name": "canitf",
+        "full_name": "virtualroot/canitf",
+        "description": "New features and parity between Terraform and OpenTofu",
+        "url": "https://github.com/virtualroot/canitf",
+        "homepage": "https://cani.tf/",
+        "language": "HTML",
+        "stars": 86,
+        "forks": 6,
+        "open_issues": 1,
+        "created_at": "2024-10-11T09:21:00Z",
+        "updated_at": "2026-12-31T23:35:11Z",
+        "pushed_at": "2026-10-24T18:04:57Z",
+        "starred_at": "2026-12-31T22:52:29Z"
+      },
+      "last_updated": "2027-01-01T11:06:18.907367+00:00"
+    },
+    "Samukashvili/LUMEN-PS": {
+      "lists": [],
+      "metadata": {
+        "id": 1298233271,
+        "name": "LUMEN-PS",
+        "full_name": "Samukashvili/LUMEN-PS",
+        "description": "Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.",
+        "url": "https://github.com/Samukashvili/LUMEN-PS",
+        "homepage": null,
+        "language": "Python",
+        "stars": 221,
+        "forks": 13,
+        "open_issues": 3,
+        "created_at": "2026-07-12T11:44:36Z",
+        "updated_at": "2026-12-31T16:52:30Z",
+        "pushed_at": "2026-12-27T16:05:12Z",
+        "starred_at": "2026-12-31T16:47:24Z"
+      },
+      "last_updated": "2027-01-01T11:06:19.210349+00:00"
+    },
+    "sipeed/sipeed_wiki": {
+      "lists": [],
+      "metadata": {
+        "id": 188544857,
+        "name": "sipeed_wiki",
+        "full_name": "sipeed/sipeed_wiki",
+        "description": "sipeed wiki\uff1ahttps://wiki.sipeed.com",
+        "url": "https://github.com/sipeed/sipeed_wiki",
+        "homepage": "",
+        "language": "JavaScript",
+        "stars": 197,
+        "forks": 185,
+        "open_issues": 534,
+        "created_at": "2019-05-25T09:10:27Z",
+        "updated_at": "2026-12-31T16:35:12Z",
+        "pushed_at": "2026-12-31T10:38:35Z",
+        "starred_at": "2026-12-31T16:35:12Z"
+      },
+      "last_updated": "2027-01-01T11:06:19.554311+00:00"
+    },
+    "mw00/MayaEngine": {
+      "lists": [],
+      "metadata": {
+        "id": 1407997858,
+        "name": "MayaEngine",
+        "full_name": "mw00/MayaEngine",
+        "description": "An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.",
+        "url": "https://github.com/mw00/MayaEngine",
+        "homepage": "https://mayaengine.dev",
+        "language": "C++",
+        "stars": 4629,
+        "forks": 719,
+        "open_issues": 575,
+        "created_at": "2026-10-06T22:55:13Z",
+        "updated_at": "2027-01-01T10:27:43Z",
+        "pushed_at": "2027-01-01T08:25:54Z",
+        "starred_at": "2026-10-27T04:09:09Z"
+      },
+      "last_updated": "2027-01-01T11:06:20.053952+00:00"
+    },
+    "oosexgang/hxnu-mainline-kernel": {
+      "lists": [],
+      "metadata": {
+        "id": 1429328794,
+        "name": "hxnu-mainline-kernel",
+        "full_name": "oosexgang/hxnu-mainline-kernel",
+        "description": null,
+        "url": "https://github.com/oosexgang/hxnu-mainline-kernel",
+        "homepage": "hackios.me",
+        "language": "C",
+        "stars": 3357,
+        "forks": 643,
+        "open_issues": 42,
+        "created_at": "2026-10-22T06:20:11Z",
+        "updated_at": "2027-01-01T04:33:05Z",
+        "pushed_at": "2026-12-31T14:11:03Z",
+        "starred_at": "2026-10-23T06:35:05Z"
+      },
+      "last_updated": "2027-01-01T11:06:20.354687+00:00"
     }
   },
   "last_processed_index": 0,
@@ -263555,5 +263755,5 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/19827230?v=4",
     "bio": null
   },
-  "profile_etag": "W/\"28f78749bd047c8016be3638c0550ae3f8056c6b5ebfb1be3da81698306ddf5b\""
+  "profile_etag": "W/\"66ce5dba2f096ad72eba6428d557390871988fdd56cbd0339ca35f694a81972b\""
 }
