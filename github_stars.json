@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T11:16:16.232710+00:00",
+  "last_updated": "2027-01-01T11:16:37.452873+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -263556,7 +263556,15 @@
         "pushed_at": "2026-07-31T03:38:33Z",
         "starred_at": "2027-01-01T01:02:10Z"
       },
-      "last_updated": "2027-01-01T11:06:17.306856+00:00"
+      "last_updated": "2027-01-01T11:06:17.306856+00:00",
+      "readme": {
+        "path": "readmes/monteslu+box3d-wasm+README.md",
+        "etag": "W/\"e374eb8fffdaa7f7316e20d68cf57e10f5548aee\"",
+        "sha": "e374eb8fffdaa7f7316e20d68cf57e10f5548aee",
+        "size": 7384,
+        "fetched_at": "2027-01-01T11:16:36.108243+00:00",
+        "status": "ok"
+      }
     },
     "isaac-mason/box3d.js": {
       "lists": [
@@ -263578,7 +263586,15 @@
         "pushed_at": "2026-08-12T10:49:47Z",
         "starred_at": "2027-01-01T01:00:49Z"
       },
-      "last_updated": "2027-01-01T11:06:17.652012+00:00"
+      "last_updated": "2027-01-01T11:06:17.652012+00:00",
+      "readme": {
+        "path": "readmes/isaac-mason+box3d.js+README.md",
+        "etag": "W/\"4084d4c97aa9f8f3b5b44f4a2c7dae2466ed7c8c\"",
+        "sha": "4084d4c97aa9f8f3b5b44f4a2c7dae2466ed7c8c",
+        "size": 53782,
+        "fetched_at": "2027-01-01T11:16:35.805917+00:00",
+        "status": "ok"
+      }
     },
     "erincatto/box3d": {
       "lists": [
@@ -263600,7 +263616,15 @@
         "pushed_at": "2027-01-01T05:00:48Z",
         "starred_at": "2027-01-01T00:57:58Z"
       },
-      "last_updated": "2027-01-01T11:06:17.973889+00:00"
+      "last_updated": "2027-01-01T11:06:17.973889+00:00",
+      "readme": {
+        "path": "readmes/erincatto+box3d+README.md",
+        "etag": "W/\"bbe6a017d4998f80e83f6f92e13093245ada328f\"",
+        "sha": "bbe6a017d4998f80e83f6f92e13093245ada328f",
+        "size": 5455,
+        "fetched_at": "2027-01-01T11:16:35.426373+00:00",
+        "status": "ok"
+      }
     },
     "armdz/box3d_touchdesigner": {
       "lists": [
@@ -263622,7 +263646,15 @@
         "pushed_at": "2026-07-20T13:44:17Z",
         "starred_at": "2027-01-01T00:57:12Z"
       },
-      "last_updated": "2027-01-01T11:06:18.263024+00:00"
+      "last_updated": "2027-01-01T11:06:18.263024+00:00",
+      "readme": {
+        "path": "readmes/armdz+box3d_touchdesigner+README.md",
+        "etag": "W/\"c73a50dab62f4e32814cbb079b04d3b7c4f870dc\"",
+        "sha": "c73a50dab62f4e32814cbb079b04d3b7c4f870dc",
+        "size": 22323,
+        "fetched_at": "2027-01-01T11:16:35.139945+00:00",
+        "status": "ok"
+      }
     },
     "CoreyKaylor/diffbandit": {
       "lists": [
@@ -263647,7 +263679,15 @@
         "pushed_at": "2026-12-31T13:36:06Z",
         "starred_at": "2027-01-01T00:17:29Z"
       },
-      "last_updated": "2027-01-01T11:06:18.551704+00:00"
+      "last_updated": "2027-01-01T11:06:18.551704+00:00",
+      "readme": {
+        "path": "readmes/CoreyKaylor+diffbandit+README.md",
+        "etag": "W/\"516157e6b7b5056506e4ad4d4830aaf6a4b7b72c\"",
+        "sha": "516157e6b7b5056506e4ad4d4830aaf6a4b7b72c",
+        "size": 27914,
+        "fetched_at": "2027-01-01T11:16:34.263296+00:00",
+        "status": "ok"
+      }
     },
     "virtualroot/canitf": {
       "lists": [
@@ -263670,7 +263710,15 @@
         "pushed_at": "2026-10-24T18:04:57Z",
         "starred_at": "2026-12-31T22:52:29Z"
       },
-      "last_updated": "2027-01-01T11:06:18.907367+00:00"
+      "last_updated": "2027-01-01T11:06:18.907367+00:00",
+      "readme": {
+        "path": "readmes/virtualroot+canitf+README.md",
+        "etag": "W/\"e47eda09aa551818b105f4f7ee5d23bf34b70e75\"",
+        "sha": "e47eda09aa551818b105f4f7ee5d23bf34b70e75",
+        "size": 2374,
+        "fetched_at": "2027-01-01T11:16:37.451749+00:00",
+        "status": "ok"
+      }
     },
     "Samukashvili/LUMEN-PS": {
       "lists": [
@@ -263692,7 +263740,15 @@
         "pushed_at": "2026-12-27T16:05:12Z",
         "starred_at": "2026-12-31T16:47:24Z"
       },
-      "last_updated": "2027-01-01T11:06:19.210349+00:00"
+      "last_updated": "2027-01-01T11:06:19.210349+00:00",
+      "readme": {
+        "path": "readmes/Samukashvili+LUMEN-PS+README.md",
+        "etag": "W/\"fa8eee57000f2e116938ce73b987cced1f335e72\"",
+        "sha": "fa8eee57000f2e116938ce73b987cced1f335e72",
+        "size": 22508,
+        "fetched_at": "2027-01-01T11:16:34.707062+00:00",
+        "status": "ok"
+      }
     },
     "sipeed/sipeed_wiki": {
       "lists": [
@@ -263714,7 +263770,15 @@
         "pushed_at": "2026-12-31T10:38:35Z",
         "starred_at": "2026-12-31T16:35:12Z"
       },
-      "last_updated": "2027-01-01T11:06:19.554311+00:00"
+      "last_updated": "2027-01-01T11:06:19.554311+00:00",
+      "readme": {
+        "path": "readmes/sipeed+sipeed_wiki+README.md",
+        "etag": "W/\"32e8a1bb81c9e0ec08032602729cdda743c7499c\"",
+        "sha": "32e8a1bb81c9e0ec08032602729cdda743c7499c",
+        "size": 2191,
+        "fetched_at": "2027-01-01T11:16:37.081742+00:00",
+        "status": "ok"
+      }
     },
     "mw00/MayaEngine": {
       "lists": [
@@ -263736,7 +263800,15 @@
         "pushed_at": "2027-01-01T08:25:54Z",
         "starred_at": "2026-10-27T04:09:09Z"
       },
-      "last_updated": "2027-01-01T11:06:20.053952+00:00"
+      "last_updated": "2027-01-01T11:06:20.053952+00:00",
+      "readme": {
+        "path": "readmes/mw00+MayaEngine+README.md",
+        "etag": "W/\"d351b9886f4be55e94399809fda33812f94eb1c6\"",
+        "sha": "d351b9886f4be55e94399809fda33812f94eb1c6",
+        "size": 84276,
+        "fetched_at": "2027-01-01T11:16:36.479569+00:00",
+        "status": "ok"
+      }
     },
     "oosexgang/hxnu-mainline-kernel": {
       "lists": [
@@ -263758,7 +263830,15 @@
         "pushed_at": "2026-12-31T14:11:03Z",
         "starred_at": "2026-10-23T06:35:05Z"
       },
-      "last_updated": "2027-01-01T11:06:20.354687+00:00"
+      "last_updated": "2027-01-01T11:06:20.354687+00:00",
+      "readme": {
+        "path": "readmes/oosexgang+hxnu-mainline-kernel+README.md",
+        "etag": "W/\"41def122a6fe52e39650abf486cae2bf504b51a8\"",
+        "sha": "41def122a6fe52e39650abf486cae2bf504b51a8",
+        "size": 8918,
+        "fetched_at": "2027-01-01T11:16:36.768422+00:00",
+        "status": "ok"
+      }
     }
   },
   "last_processed_index": 0,
