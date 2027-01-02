@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T10:25:13.633361+00:00",
+  "last_updated": "2027-01-02T10:34:50.806410+00:00",
   "repositories": {
     "lzap/ViscosityTouchID": {
       "lists": [
@@ -246039,9 +246039,7 @@
       }
     },
     "Aminiow/ESP32-HID-Web-Remote-Controller": {
-      "lists": [
-        "DIY"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1358830620,
         "name": "ESP32-HID-Web-Remote-Controller",
@@ -248487,9 +248485,7 @@
       }
     },
     "dotsimulate/TDFam": {
-      "lists": [
-        "Music and Video"
-      ],
+      "lists": [],
       "metadata": {
         "id": 1107317297,
         "name": "TDFam",
@@ -263841,7 +263837,9 @@
       }
     },
     "pipecat-ai/pipecat": {
-      "lists": [],
+      "lists": [
+        "Machine Learning"
+      ],
       "metadata": {
         "id": 736272311,
         "name": "pipecat",
@@ -263861,7 +263859,10 @@
       "last_updated": "2027-01-02T10:25:11.230864+00:00"
     },
     "CNCKitchen/ScanRuler": {
-      "lists": [],
+      "lists": [
+        "DIY",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1333252617,
         "name": "ScanRuler",
@@ -263881,7 +263882,10 @@
       "last_updated": "2027-01-02T10:25:11.575596+00:00"
     },
     "microsoft/TRELLIS.3": {
-      "lists": [],
+      "lists": [
+        "Machine Learning",
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1469782568,
         "name": "TRELLIS.3",
@@ -263901,7 +263905,9 @@
       "last_updated": "2027-01-02T10:25:11.976400+00:00"
     },
     "dotsimulate/TDXFam": {
-      "lists": [],
+      "lists": [
+        "Music and Video"
+      ],
       "metadata": {
         "id": 1107317297,
         "name": "TDXFam",
@@ -263921,7 +263927,9 @@
       "last_updated": "2027-01-02T10:25:12.576663+00:00"
     },
     "Aminiow/Web-ESP32-HID-Remote-Controller": {
-      "lists": [],
+      "lists": [
+        "DIY"
+      ],
       "metadata": {
         "id": 1358830620,
         "name": "Web-ESP32-HID-Remote-Controller",
